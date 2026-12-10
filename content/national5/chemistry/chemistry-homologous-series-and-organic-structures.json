@@ -1,0 +1,237 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Chemistry",
+  "topicId": "chemistry-homologous-series-and-organic-structures",
+  "topicTitle": "Homologous series and organic structures",
+  "contentId": "n5-chemistry-homologous-series-and-organic-structures-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Chemistry course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Define a homologous series and identify hydrocarbons.",
+    "Recognise alkanes, cycloalkanes and alkenes by formula and bonding.",
+    "Name and draw simple organic structures up to eight carbons.",
+    "Explain isomerism and addition reactions of alkenes."
+  ],
+  "prerequisiteKnowledge": [
+    "Use chemical symbols and formulae accurately.",
+    "Show working in calculations and include units.",
+    "Follow laboratory safety instructions and identify hazards."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Homologous series",
+      "definition": "A family of compounds with the same general formula and similar chemical properties."
+    },
+    {
+      "term": "Hydrocarbon",
+      "definition": "A compound containing only carbon and hydrogen."
+    },
+    {
+      "term": "Saturated",
+      "definition": "Containing only single carbon-carbon bonds."
+    },
+    {
+      "term": "Unsaturated",
+      "definition": "Containing at least one carbon-carbon double bond."
+    },
+    {
+      "term": "Isomer",
+      "definition": "A compound with the same molecular formula but a different structural formula."
+    },
+    {
+      "term": "Addition reaction",
+      "definition": "A reaction in which atoms add across a carbon-carbon double bond."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Homologous series",
+      "body": "Members of a homologous series have the same general formula and similar chemical properties. Physical properties such as melting and boiling points often show a trend as molecular size increases. A hydrocarbon contains only carbon and hydrogen. Structural formulae can be shown in full or shortened form."
+    },
+    {
+      "heading": "Alkanes and cycloalkanes",
+      "body": "Alkanes are saturated hydrocarbons with general formula CₙH₂ₙ₊₂. They are commonly used as fuels and are insoluble in water. Cycloalkanes are saturated cyclic hydrocarbons with general formula CₙH₂ₙ. They are used as fuels and solvents. Simple straight-chain and branched alkanes can be named from structures up to eight carbons in the longest chain."
+    },
+    {
+      "heading": "Alkenes and test for unsaturation",
+      "body": "Alkenes are unsaturated hydrocarbons containing a C=C double bond and have general formula CₙH₂ₙ. They can be distinguished from alkanes using bromine solution: an alkene decolourises bromine solution quickly. Alkenes undergo addition reactions with hydrogen, halogens and water."
+    },
+    {
+      "heading": "Isomers and naming",
+      "body": "Isomers have the same molecular formula but different structural formulae and may have different physical properties. Naming identifies the longest carbon chain and the position of functional groups or double bonds where required. A structural formula can be used to draw a valid isomer, provided the carbon valencies are correct. The carbon-chain prefixes for one to eight carbons are meth-, eth-, prop-, but-, pent-, hex-, hept- and oct-."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Write the molecular formula of an alkane with 4 carbon atoms.",
+      "steps": [
+        "Alkanes follow CₙH₂ₙ₊₂.",
+        "Substitute n = 4: C₄H₁₀."
+      ],
+      "answer": "Substitute n = 4: C₄H₁₀.",
+      "check": "The formula has 4 carbon atoms and 10 hydrogen atoms."
+    },
+    {
+      "prompt": "How can bromine solution distinguish an alkane from an alkene?",
+      "steps": [
+        "An alkene contains a C=C double bond.",
+        "When bromine solution is added, an alkene decolourises it quickly.",
+        "An alkane does not decolourise bromine solution quickly under the same test conditions."
+      ],
+      "answer": "An alkane does not decolourise bromine solution quickly under the same test conditions.",
+      "check": "The test identifies unsaturation."
+    },
+    {
+      "prompt": "Name the alkene CH₃CH=CHCH₃.",
+      "steps": [
+        "The longest chain contains four carbon atoms: but-.",
+        "It contains a double bond: -ene.",
+        "Number the chain to give the double bond the lowest position: position 2.",
+        "Name = but-2-ene."
+      ],
+      "answer": "Name = but-2-ene.",
+      "check": "The double bond begins at carbon 2."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Using the alkane formula for alkenes.",
+      "correction": "Alkanes use CₙH₂ₙ₊₂; alkenes and cycloalkanes use CₙH₂ₙ."
+    },
+    {
+      "mistake": "Calling an alkene saturated.",
+      "correction": "A C=C double bond makes an alkene unsaturated."
+    },
+    {
+      "mistake": "Saying bromine solution decolourises an alkane quickly.",
+      "correction": "The quick decolourisation test indicates an alkene."
+    },
+    {
+      "mistake": "Drawing an isomer with incorrect carbon valency.",
+      "correction": "Check each carbon has four covalent bonds."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "General formula of alkanes?",
+      "back": "CₙH₂ₙ₊₂."
+    },
+    {
+      "front": "General formula of alkenes?",
+      "back": "CₙH₂ₙ."
+    },
+    {
+      "front": "What functional feature makes an alkene unsaturated?",
+      "back": "A carbon-carbon double bond."
+    },
+    {
+      "front": "What happens to bromine solution with an alkene?",
+      "back": "It is decolourised quickly."
+    },
+    {
+      "front": "What is an isomer?",
+      "back": "Same molecular formula but different structural formula."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "chemistry-homologous-series-and-organic-structures-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Write the formula for cyclohexane.",
+      "expectedAnswer": "C₆H₁₂",
+      "hint": "Cycloalkanes use CₙH₂ₙ.",
+      "markingGuidance": "Award up to 1 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Cycloalkanes use CₙH₂ₙ."
+    },
+    {
+      "id": "chemistry-homologous-series-and-organic-structures-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State the difference between saturated and unsaturated hydrocarbons.",
+      "expectedAnswer": "Saturated have only single C–C bonds; unsaturated contain at least one C=C double bond.",
+      "hint": "Describe the bonding difference.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Describe the bonding difference."
+    },
+    {
+      "id": "chemistry-homologous-series-and-organic-structures-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Name CH₃CH₂CH=CH₂.",
+      "expectedAnswer": "but-1-ene",
+      "hint": "Four-carbon chain, double bond starts at carbon 1.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Four-carbon chain, double bond starts at carbon 1."
+    },
+    {
+      "id": "chemistry-homologous-series-and-organic-structures-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Describe the bromine solution test for an alkene.",
+      "expectedAnswer": "Bromine solution is decolourised quickly by an alkene because it reacts by addition across the C=C bond.",
+      "hint": "Mention colour loss and double bond.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Mention colour loss and double bond."
+    },
+    {
+      "id": "chemistry-homologous-series-and-organic-structures-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which formula represents an alkane?",
+      "options": [
+        "C₃H₈",
+        "C₃H₆",
+        "C₄H₈",
+        "C₂H₂"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "C₃H₈",
+      "hint": "Use CₙH₂ₙ₊₂.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "For n=3, the alkane formula is C₃H₈."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions, formulae and reaction patterns. Work through one calculation or equation without help, include units and check atoms, charges and significant figures.",
+  "curriculumAlignment": {
+    "specification": "National 5 Chemistry, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-chemistry.pdf",
+    "pageReferences": [
+      11,
+      12
+    ],
+    "scopeReferences": [
+      "Chemical changes and structure",
+      "Nature’s chemistry",
+      "Chemistry in society",
+      "Scientific inquiry and practical analysis"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "apparatusAndTechniques": [],
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed depth, apparatus and practical-skill coverage require review against the current specification and data booklet."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Chemistry, June 2026 version 5.0."
+  ]
+}

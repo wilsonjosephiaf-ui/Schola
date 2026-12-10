@@ -1,0 +1,226 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Biology",
+  "topicId": "biology-energy-in-ecosystems-and-food-production",
+  "topicTitle": "Energy in ecosystems and food production",
+  "contentId": "n5-biology-energy-in-ecosystems-and-food-production-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Biology course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Explain energy transfer through food chains.",
+    "Compare pyramids of numbers and energy.",
+    "Describe how fertilisers affect crop growth and aquatic ecosystems.",
+    "Evaluate pesticides, biological control and GM crops."
+  ],
+  "prerequisiteKnowledge": [
+    "Use accurate biological vocabulary.",
+    "Understand that biological processes involve structures, substances and changes.",
+    "Read diagrams, data and question command words carefully."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Trophic level",
+      "definition": "The feeding position of an organism in a food chain."
+    },
+    {
+      "term": "Pyramid of energy",
+      "definition": "A diagram showing energy available at each trophic level."
+    },
+    {
+      "term": "Fertiliser",
+      "definition": "A substance added to soil to supply mineral nutrients."
+    },
+    {
+      "term": "Leaching",
+      "definition": "Movement of dissolved substances through soil into water."
+    },
+    {
+      "term": "Eutrophication",
+      "definition": "Nutrient enrichment of water that can lead to algal blooms and oxygen depletion."
+    },
+    {
+      "term": "Bioaccumulation",
+      "definition": "Build-up of a substance in an organism over time."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Energy transfer in food chains",
+      "body": "Energy enters most ecosystems through photosynthesis. Producers store energy in organic molecules. Consumers obtain energy by feeding. At each trophic transfer, much energy is lost as heat, movement, waste and undigested material. Only a small amount is incorporated into growth and is available to the next trophic level."
+    },
+    {
+      "heading": "Pyramids of numbers and energy",
+      "body": "A pyramid of numbers shows the number of organisms at each trophic level and may not always be upright. A pyramid of energy shows the energy available at each level over a period and is upright because energy is lost at each transfer. Read labels and units before comparing pyramids."
+    },
+    {
+      "heading": "Fertilisers and eutrophication",
+      "body": "Fertilisers provide mineral nutrients such as nitrates, which plants use to make amino acids and proteins. Nitrates can leach into fresh water and cause rapid algal growth. Algal blooms reduce light, aquatic plants die, decomposers increase and use oxygen during respiration. Low oxygen levels can kill aquatic animals."
+    },
+    {
+      "heading": "Pesticides, biological control and GM crops",
+      "body": "Pesticides can kill organisms that reduce crop yield, but some can accumulate in organisms and become more concentrated along food chains. Biological control uses natural predators or pathogens to reduce pest populations. GM crops may increase yield or reduce pesticide use, but benefits and possible environmental or ethical concerns should be evaluated using evidence."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Explain how fertiliser runoff can reduce oxygen in a lake.",
+      "steps": [
+        "Nitrates enter the lake and increase algal growth.",
+        "The algal bloom blocks light, causing aquatic plants to die.",
+        "Decomposers break down dead material and respire, using dissolved oxygen.",
+        "Oxygen levels fall and aquatic animals may die."
+      ],
+      "answer": "Oxygen levels fall and aquatic animals may die.",
+      "check": "This sequence is called eutrophication."
+    },
+    {
+      "prompt": "Explain why energy decreases between trophic levels.",
+      "steps": [
+        "Organisms use energy for movement and cellular processes.",
+        "Energy is lost as heat and in waste or undigested material.",
+        "Only a small amount is stored in new biomass and passed to the next trophic level."
+      ],
+      "answer": "Only a small amount is stored in new biomass and passed to the next trophic level.",
+      "check": "A pyramid of energy therefore becomes narrower at higher trophic levels."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Saying energy is recycled in food chains.",
+      "correction": "Energy flows through ecosystems and is lost as heat; nutrients can be recycled."
+    },
+    {
+      "mistake": "Saying fertiliser directly removes oxygen.",
+      "correction": "Nutrient enrichment triggers algal blooms and decomposition, which use oxygen."
+    },
+    {
+      "mistake": "Confusing pyramid of numbers and pyramid of energy.",
+      "correction": "Numbers count organisms; energy shows energy available at each trophic level."
+    },
+    {
+      "mistake": "Assuming pesticides never affect non-target organisms.",
+      "correction": "Pesticides can affect non-target species and may accumulate in food chains."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is a trophic level?",
+      "back": "A feeding position in a food chain."
+    },
+    {
+      "front": "Which pyramid shows energy available?",
+      "back": "Pyramid of energy."
+    },
+    {
+      "front": "What nutrient in fertilisers supports amino acid production?",
+      "back": "Nitrates."
+    },
+    {
+      "front": "What process can follow nitrate enrichment of water?",
+      "back": "Eutrophication."
+    },
+    {
+      "front": "What is biological control?",
+      "back": "Using natural organisms to reduce pest populations."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "biology-energy-in-ecosystems-and-food-production-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Give two ways energy is lost between trophic levels.",
+      "expectedAnswer": "Heat from respiration/movement and waste or undigested material.",
+      "hint": "Any two valid energy-loss routes.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Any two valid energy-loss routes."
+    },
+    {
+      "id": "biology-energy-in-ecosystems-and-food-production-q2-v1",
+      "type": "short-answer",
+      "marks": 4,
+      "question": "Describe the sequence from nitrate leaching to low oxygen in water.",
+      "expectedAnswer": "Nitrates cause algal bloom; light is reduced; plants die; decomposers respire and use oxygen; oxygen levels fall.",
+      "hint": "Give a linked sequence.",
+      "markingGuidance": "Award up to 4 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Give a linked sequence."
+    },
+    {
+      "id": "biology-energy-in-ecosystems-and-food-production-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Why is a pyramid of energy always upright?",
+      "expectedAnswer": "Energy is lost at each transfer, so less energy is available at higher trophic levels.",
+      "hint": "Mention energy loss between levels.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Mention energy loss between levels."
+    },
+    {
+      "id": "biology-energy-in-ecosystems-and-food-production-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Give one advantage and one possible concern about GM crops.",
+      "expectedAnswer": "Advantage: higher yield or pest resistance. Concern: ecological effects or ethical issues.",
+      "hint": "A relevant benefit and a balanced concern.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "A relevant benefit and a balanced concern."
+    },
+    {
+      "id": "biology-energy-in-ecosystems-and-food-production-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "What does a pyramid of energy represent?",
+      "options": [
+        "Energy available at each trophic level",
+        "Number of individual organisms",
+        "The age of organisms",
+        "The amount of rainfall"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Energy available at each trophic level",
+      "hint": "It measures energy, not organism counts.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "A pyramid of energy shows energy available at each trophic level."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key terms and process sequence, then answer one question without help. Explain the biological reason for each step and check your answer against the evidence.",
+  "curriculumAlignment": {
+    "specification": "National 5 Biology, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/foi-26-27-178-2026-06-n5-course-spec-biology.pdf",
+    "pageReferences": [
+      11
+    ],
+    "scopeReferences": [
+      "Cell biology",
+      "Biology: multicellular organisms",
+      "Biology: life on Earth",
+      "Apparatus and techniques where relevant"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed scope, apparatus/technique coverage and depth require review against the current specification and course support notes."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Biology, June 2026 version 5.0."
+  ]
+}

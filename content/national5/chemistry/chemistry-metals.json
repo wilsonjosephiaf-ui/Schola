@@ -1,0 +1,231 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Chemistry",
+  "topicId": "chemistry-metals",
+  "topicTitle": "Metals",
+  "contentId": "n5-chemistry-metals-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Chemistry course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Explain metallic bonding and conductivity.",
+    "Describe reactions of metals with oxygen, water and dilute acids.",
+    "Use redox definitions and ion-electron equations.",
+    "Explain extraction of metals and electrochemical cells."
+  ],
+  "prerequisiteKnowledge": [
+    "Use chemical symbols and formulae accurately.",
+    "Show working in calculations and include units.",
+    "Follow laboratory safety instructions and identify hazards."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Metallic bonding",
+      "definition": "Electrostatic attraction between positive metal ions and delocalised electrons."
+    },
+    {
+      "term": "Oxidation",
+      "definition": "Loss of electrons."
+    },
+    {
+      "term": "Reduction",
+      "definition": "Gain of electrons."
+    },
+    {
+      "term": "Electrolysis",
+      "definition": "Decomposition of an ionic compound using electricity."
+    },
+    {
+      "term": "Electrolyte",
+      "definition": "An electrically conducting liquid or solution containing mobile ions."
+    },
+    {
+      "term": "Electrochemical cell",
+      "definition": "A device that produces electrical energy from a redox reaction."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Metallic bonding",
+      "body": "Metallic bonding is the electrostatic attraction between positively charged metal ions and delocalised electrons. The mobile delocalised electrons allow metals to conduct electricity. The layers of metal ions can move while the attraction to the electron sea remains, helping explain malleability."
+    },
+    {
+      "heading": "Reactions and reactivity",
+      "body": "Metals react with oxygen to form metal oxides. Some react with water to form metal hydroxides and hydrogen; metals reacting with dilute acids form a salt and hydrogen. The speed and vigour of reactions can be compared to arrange metals in a reactivity series."
+    },
+    {
+      "heading": "Redox and extraction",
+      "body": "Oxidation is loss of electrons; reduction is gain of electrons. Both occur together in a redox reaction. During metal extraction, metal ions are reduced to metal atoms. Less reactive metals such as silver, gold and mercury can be extracted by heating alone; some metals are extracted by heating with carbon or carbon monoxide; more reactive metals such as aluminium require electrolysis."
+    },
+    {
+      "heading": "Electrochemical cells",
+      "body": "A simple cell uses two different metals in an electrolyte. A cell can also use two half-cells containing metals in solutions of their ions, linked by a salt bridge. Electrons flow through the external circuit from the half-cell where oxidation occurs (the more readily oxidised metal) to the half-cell where reduction occurs. Ions move through the salt bridge to maintain charge balance. Oxidation is the electron source and reduction is the electron sink."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Write the ion-electron equation for magnesium forming Mg²⁺.",
+      "steps": [
+        "Magnesium loses two electrons.",
+        "Write the atom on the left and ion plus electrons on the right.",
+        "Mg → Mg²⁺ + 2e⁻."
+      ],
+      "answer": "Mg → Mg²⁺ + 2e⁻.",
+      "check": "Atoms and total charge balance."
+    },
+    {
+      "prompt": "Explain why aluminium is extracted by electrolysis rather than heating with carbon.",
+      "steps": [
+        "Aluminium is more reactive than carbon.",
+        "Carbon cannot remove oxygen from aluminium oxide effectively.",
+        "Electrolysis supplies energy to decompose the ionic compound and reduce aluminium ions."
+      ],
+      "answer": "Electrolysis supplies energy to decompose the ionic compound and reduce aluminium ions.",
+      "check": "The extraction method depends on the metal’s position in the reactivity series."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Reversing oxidation and reduction.",
+      "correction": "Oxidation is loss of electrons; reduction is gain."
+    },
+    {
+      "mistake": "Saying all metals react at the same rate.",
+      "correction": "Metals differ in reactivity and can be arranged in a series."
+    },
+    {
+      "mistake": "Saying electrons flow through the salt bridge.",
+      "correction": "Electrons travel through the external wire; ions move through the salt bridge."
+    },
+    {
+      "mistake": "Using carbon to extract very reactive metals.",
+      "correction": "Very reactive metals such as aluminium are extracted by electrolysis."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is metallic bonding?",
+      "back": "Attraction between positive metal ions and delocalised electrons."
+    },
+    {
+      "front": "Define oxidation.",
+      "back": "Loss of electrons."
+    },
+    {
+      "front": "Define reduction.",
+      "back": "Gain of electrons."
+    },
+    {
+      "front": "Where do electrons flow in an electrochemical cell?",
+      "back": "Through the external circuit."
+    },
+    {
+      "front": "What is electrolysis?",
+      "back": "Decomposition of an ionic compound using electricity."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "chemistry-metals-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Write the balanced equation for magnesium reacting with hydrochloric acid.",
+      "expectedAnswer": "Mg + 2HCl → MgCl₂ + H₂",
+      "hint": "Balance chlorine and hydrogen with coefficient 2 for HCl.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Balance chlorine and hydrogen with coefficient 2 for HCl."
+    },
+    {
+      "id": "chemistry-metals-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why metals conduct electricity.",
+      "expectedAnswer": "They contain delocalised electrons that can move and carry charge.",
+      "hint": "Mention mobile delocalised electrons.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Mention mobile delocalised electrons."
+    },
+    {
+      "id": "chemistry-metals-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State how a salt bridge helps an electrochemical cell operate.",
+      "expectedAnswer": "It allows ions to move between half-cells and completes the circuit while maintaining charge balance.",
+      "hint": "Mention ion movement and circuit completion.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Mention ion movement and circuit completion."
+    },
+    {
+      "id": "chemistry-metals-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Which extraction method is used for aluminium and why?",
+      "expectedAnswer": "Electrolysis, because aluminium is too reactive to be extracted by carbon reduction.",
+      "hint": "State method and reason.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "State method and reason."
+    },
+    {
+      "id": "chemistry-metals-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "What is reduction?",
+      "options": [
+        "Gain of electrons",
+        "Loss of electrons",
+        "Gain of protons",
+        "Loss of neutrons"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Gain of electrons",
+      "hint": "It is the opposite electron change to oxidation.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Reduction is gain of electrons."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions, formulae and reaction patterns. Work through one calculation or equation without help, include units and check atoms, charges and significant figures.",
+  "curriculumAlignment": {
+    "specification": "National 5 Chemistry, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-chemistry.pdf",
+    "pageReferences": [
+      15,
+      16
+    ],
+    "scopeReferences": [
+      "Chemical changes and structure",
+      "Nature’s chemistry",
+      "Chemistry in society",
+      "Scientific inquiry and practical analysis"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "apparatusAndTechniques": [
+    "Test electrical conductivity of solids and solutions.",
+    "Set up an electrochemical cell with a salt bridge and metal or carbon electrodes.",
+    "Electrolyse ionic solutions using a d.c. supply."
+  ],
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed depth, apparatus and practical-skill coverage require review against the current specification and data booklet."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Chemistry, June 2026 version 5.0."
+  ]
+}

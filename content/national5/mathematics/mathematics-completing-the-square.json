@@ -1,0 +1,234 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Mathematics",
+  "topicId": "mathematics-completing-the-square",
+  "topicTitle": "Completing the square",
+  "contentId": "n5-maths-completing-the-square-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content. Scope, terminology and depth require review against the current official National 5 Mathematics course specification by a qualified subject reviewer."
+  },
+  "learningObjectives": [
+    "Recognise a perfect-square quadratic expression.",
+    "Rewrite a monic quadratic in completed-square form.",
+    "Use completed-square form to identify a turning point.",
+    "Solve suitable quadratic equations by completing the square."
+  ],
+  "prerequisiteKnowledge": [
+    "Confident use of arithmetic and positive/negative numbers.",
+    "Read the question carefully and record units where relevant.",
+    "Show working clearly and check answers using an alternative method where possible."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Quadratic expression",
+      "definition": "An expression with highest power 2."
+    },
+    {
+      "term": "Perfect square",
+      "definition": "An expression such as (x + a)²."
+    },
+    {
+      "term": "Turning point",
+      "definition": "The maximum or minimum point of a quadratic graph."
+    },
+    {
+      "term": "Vertex form",
+      "definition": "A quadratic written as a(x − h)² + k."
+    },
+    {
+      "term": "Completing the square",
+      "definition": "Rewriting a quadratic as a square plus or minus a constant."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "The square pattern",
+      "body": "Expand (x + a)² to obtain x² + 2ax + a². Therefore, half the coefficient of x gives the number inside the bracket, and its square is the final term. For x² + bx, add and subtract (b/2)² to preserve the expression."
+    },
+    {
+      "heading": "Completing the square",
+      "body": "For x² + bx + c, write (x + b/2)² + c − (b/2)². This is an identity: expanding the bracket and simplifying returns the original expression. Keep the added and subtracted constant visible to avoid changing the value."
+    },
+    {
+      "heading": "Turning points and graphs",
+      "body": "In y = (x − h)² + k, the turning point is (h, k). The graph opens upwards because the coefficient of the squared bracket is positive. If the coefficient is negative, it opens downwards and the turning point is a maximum."
+    },
+    {
+      "heading": "Solving equations",
+      "body": "Set the completed-square expression equal to the required value. Isolate the squared bracket, then take the positive and negative square roots. Solve both resulting linear equations and check each solution in the original equation."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Write x² + 6x + 5 in completed-square form.",
+      "steps": [
+        "Half of 6 is 3.",
+        "Add and subtract 3²: x² + 6x + 9 − 9 + 5.",
+        "The first three terms form (x + 3)²; combine constants −9 + 5 = −4."
+      ],
+      "answer": "The first three terms form (x + 3)²; combine constants −9 + 5 = −4.",
+      "check": "The result (x + 3)² − 4 expands to x² + 6x + 5."
+    },
+    {
+      "prompt": "Find the turning point of y = x² − 8x + 11.",
+      "steps": [
+        "Half of −8 is −4.",
+        "Complete the square: y = (x − 4)² − 16 + 11.",
+        "Simplify: y = (x − 4)² − 5."
+      ],
+      "answer": "Simplify: y = (x − 4)² − 5.",
+      "check": "The turning point is (4, −5), a minimum because the squared term has a positive coefficient."
+    },
+    {
+      "prompt": "Solve x² + 4x − 5 = 0 by completing the square.",
+      "steps": [
+        "x² + 4x = 5.",
+        "Add 4 to both sides: (x + 2)² = 9.",
+        "Take square roots: x + 2 = ±3.",
+        "Therefore x = 1 or x = −5."
+      ],
+      "answer": "Therefore x = 1 or x = −5.",
+      "check": "Substitution gives 1 + 4 − 5 = 0 and 25 − 20 − 5 = 0."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Adding a square term without subtracting it.",
+      "correction": "Add and subtract the same value to preserve equality."
+    },
+    {
+      "mistake": "Using the full x coefficient inside the bracket.",
+      "correction": "Use half the coefficient of x."
+    },
+    {
+      "mistake": "Giving only one root when taking a square root.",
+      "correction": "Remember both positive and negative square roots."
+    },
+    {
+      "mistake": "Reading the turning point with the wrong sign.",
+      "correction": "For (x − h)² + k, the turning point is (h, k)."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is (x + a)² expanded?",
+      "back": "x² + 2ax + a²."
+    },
+    {
+      "front": "What number is used inside the square bracket?",
+      "back": "Half the coefficient of x."
+    },
+    {
+      "front": "Complete x² + 10x.",
+      "back": "(x + 5)² − 25."
+    },
+    {
+      "front": "Turning point of y = (x − 3)² + 2?",
+      "back": "(3, 2)."
+    },
+    {
+      "front": "Why add and subtract the same square?",
+      "back": "To form a perfect square without changing the expression."
+    },
+    {
+      "front": "How many roots can result from ±√k?",
+      "back": "Two, unless k = 0."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "completing-the-square-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Write x² + 10x + 7 in completed-square form.",
+      "expectedAnswer": "(x + 5)² − 18",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Half of 10 is 5; 25 + 7 − 25 = 7, so (x+5)²−18.",
+      "hint": "Half of 10 is 5; 25 + 7 − 25 = 7, so (x+5)²−18."
+    },
+    {
+      "id": "completing-the-square-q2-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Find the turning point of y = (x + 2)² − 7.",
+      "expectedAnswer": "(−2, −7)",
+      "markingGuidance": "Award up to 1 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Compare with y = (x − h)² + k.",
+      "hint": "Compare with y = (x − h)² + k."
+    },
+    {
+      "id": "completing-the-square-q3-v1",
+      "type": "short-answer",
+      "marks": 3,
+      "question": "Solve x² − 6x + 5 = 0 by completing the square.",
+      "expectedAnswer": "x = 1 or x = 5",
+      "markingGuidance": "Award up to 3 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "(x−3)²−4=0; (x−3)²=4; x−3=±2.",
+      "hint": "(x−3)²−4=0; (x−3)²=4; x−3=±2."
+    },
+    {
+      "id": "completing-the-square-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Expand (x − 4)² − 3.",
+      "expectedAnswer": "x² − 8x + 13",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Expand x²−8x+16, then subtract 3.",
+      "hint": "Expand x²−8x+16, then subtract 3."
+    },
+    {
+      "id": "mathematics-completing-the-square-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which expression is equivalent to x² + 8x?",
+      "options": [
+        "(x + 4)² − 16",
+        "(x + 8)² − 64",
+        "(x − 4)² + 16",
+        "(x + 4)² + 16"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "(x + 4)² − 16",
+      "hint": "Take half the coefficient of x, then compensate for the square added.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "(x + 4)² − 16 = x² + 8x + 16 − 16."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions and formulae, then solve one question without help. Explain each step and check the result. Revisit any point you could not explain clearly.",
+  "selfCheckReport": {
+    "arithmeticChecked": true,
+    "workedExamplesChecked": true,
+    "practiceAnswerKeysChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 6,
+    "limitations": [
+      "Original learning and practice content, not an official past paper or official marking instruction.",
+      "Topic mapping is inherited from the Schola manifest; complete syllabus coverage and required depth remain subject to independent curriculum review."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the Schola National 5 curriculum manifest.",
+    "Teaching explanations, worked examples, flashcards and practice questions are original Schola content.",
+    "No official past-paper questions or copyrighted commercial notes are reproduced."
+  ],
+  "curriculumAlignment": {
+    "specification": "National 5 Mathematics course specification, May 2023, version 3.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-mathematics.pdf",
+    "scopeReferences": [
+      "Topic-level mapping inherited from Schola curriculum manifest; detailed mapping requires reviewer confirmation."
+    ],
+    "status": "draft_mapping_for_reviewer",
+    "specificationEdition": "May 2023, version 3.0",
+    "pageReferences": [
+      5
+    ]
+  }
+}

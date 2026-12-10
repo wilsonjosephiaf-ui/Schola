@@ -1,0 +1,497 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Mathematics",
+  "topicId": "mathematics-surds-and-indices",
+  "topicTitle": "Surds and indices",
+  "contentId": "n5-maths-surds-indices-v1",
+  "contentVersion": "1.1.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content mapped provisionally to the National 5 Mathematics course specification, May 2023 version 3.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Apply index laws when multiplying and dividing powers with the same base.",
+    "Apply the power-of-a-power law and identify when a base must be non-zero.",
+    "Evaluate expressions involving zero and negative integer indices.",
+    "Interpret and evaluate simple fractional indices where the required roots are defined.",
+    "Simplify square-root surds by extracting square factors.",
+    "Rationalise a denominator containing a single square root."
+  ],
+  "prerequisiteKnowledge": [
+    "Know multiplication and division facts and the meaning of repeated multiplication.",
+    "Recognise square numbers such as 1, 4, 9, 16, 25, 36, 49, 64, 81 and 100.",
+    "Understand that a square root is a number which, when multiplied by itself, gives the number under the root.",
+    "Be confident simplifying fractions and multiplying a numerator and denominator by the same non-zero value."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Base",
+      "definition": "The number or variable being raised to a power."
+    },
+    {
+      "term": "Index (plural: indices)",
+      "definition": "The small raised number that tells you the power of the base."
+    },
+    {
+      "term": "Power",
+      "definition": "An expression made from a base and an index, such as 3⁴."
+    },
+    {
+      "term": "Surd",
+      "definition": "An exact root value that cannot be simplified to a rational number."
+    },
+    {
+      "term": "Square factor",
+      "definition": "A factor that is a perfect square, such as 4, 9, 16 or 25."
+    },
+    {
+      "term": "Rational number",
+      "definition": "A number that can be written as a fraction of two integers, with a non-zero denominator."
+    },
+    {
+      "term": "Rationalise",
+      "definition": "Rewrite a fraction so that its denominator is rational."
+    },
+    {
+      "term": "Reciprocal",
+      "definition": "The reciprocal of a non-zero number is 1 divided by that number."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "1. Understanding powers and index laws",
+      "body": "In 5³, the base is 5 and the index is 3. It means 5 × 5 × 5. When powers have the same base, use these laws: multiply powers by adding indices, aᵐ × aⁿ = aᵐ⁺ⁿ; divide powers by subtracting indices, aᵐ ÷ aⁿ = aᵐ⁻ⁿ, provided a is not zero; raise a power to another power by multiplying indices, (aᵐ)ⁿ = aᵐⁿ. The base must be the same for the multiplication and division laws. These laws do not mean that indices can be added when expressions are being added."
+    },
+    {
+      "heading": "2. Zero and negative integer indices",
+      "body": "For any non-zero base a, a⁰ = 1. A negative index tells you to take the reciprocal: a⁻ⁿ = 1/aⁿ, where a is not zero. For example, 2⁻³ = 1/2³ = 1/8. A negative index does not make the value negative. Remember that division by zero is undefined, so expressions such as 0⁻² are not defined."
+    },
+    {
+      "heading": "3. Fractional indices",
+      "body": "For a positive number a, a¹ᐟ² means √a. More generally, a¹ᐟⁿ means the nth root of a, where that root is defined in the number system being used. The expression aᵐᐟⁿ can be evaluated by finding the nth root and then raising the result to power m. For example, 16³ᐟ⁴ = (⁴√16)³ = 2³ = 8. For this course-level practice, use positive bases for fractional-index examples unless a question clearly states otherwise."
+    },
+    {
+      "heading": "4. Simplifying square-root surds",
+      "body": "A surd is an exact root which cannot be simplified to a rational number. To simplify a square-root surd, find the largest perfect-square factor inside the root. For example,  √98 = √(49 × 2) = √49 × √2 = 7√2. The number outside the root is multiplied by the remaining root. Keep the exact surd form unless the question asks for a decimal approximation. Do not split a square root over addition: √(a + b) is not generally equal to √a + √b."
+    },
+    {
+      "heading": "5. Rationalising a simple denominator",
+      "body": "A denominator is rationalised when the denominator no longer contains a surd. For a fraction with one square root in the denominator, multiply both the numerator and denominator by that square root. For example, 5/√2 × √2/√2 = 5√2/2. The value of the fraction has not changed because the fraction was multiplied by 1. Always multiply the top and bottom by the same non-zero factor."
+    },
+    {
+      "heading": "6. A reliable method for exam-style questions",
+      "body": "First identify what the question asks: simplify, evaluate or rationalise. Next identify the relevant rule. For index laws, check whether the bases match before combining indices. For surds, look for a perfect-square factor. For rationalising, multiply the numerator and denominator by the same surd. Finally, check the result: substitute a simple non-zero value for an algebraic index expression, square a simplified positive surd to check it, or confirm that a rationalised denominator contains no root."
+    },
+    {
+      "heading": "Scientific notation",
+      "body": "Scientific notation writes a number as a × 10ⁿ, where 1 ≤ |a| < 10 and n is an integer. Move the decimal point until one non-zero digit remains to its left; count the places moved to determine n. Large numbers have positive powers of ten and small positive numbers have negative powers. When multiplying, multiply the coefficients and add powers of ten; when dividing, divide coefficients and subtract powers of ten. Re-normalise the coefficient if it is outside the required range."
+    },
+    {
+      "heading": "Significant figures",
+      "body": "Significant figures begin at the first non-zero digit. To round to a stated number of significant figures, keep the required number of digits and inspect the next digit: 0–4 means leave the last kept digit unchanged; 5–9 means increase it by one. Use a zero placeholder where needed. Do not confuse significant figures with decimal places."
+    },
+    {
+      "heading": "Index laws with products",
+      "body": "For a non-zero base where the expression is defined, (ab)ᵐ = aᵐbᵐ and (aᵐ)ⁿ = aᵐⁿ. For fractional indices, aᵐ⁄ⁿ = ⁿ√(aᵐ) under the real-number domain conditions. State any restrictions needed for zero or negative bases, especially when denominators are involved."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Simplify x⁵ × x³.",
+      "steps": [
+        "The bases are both x, so the multiplication index law applies.",
+        "Add the indices: 5 + 3 = 8.",
+        "Write the simplified expression as x⁸."
+      ],
+      "answer": "x⁸",
+      "check": "For example, if x = 2, then 2⁵ × 2³ = 2⁸, which agrees with the rule."
+    },
+    {
+      "prompt": "Simplify 3⁴ ÷ 3².",
+      "steps": [
+        "The bases are the same and the denominator is non-zero.",
+        "Subtract the indices: 4 − 2 = 2.",
+        "The result is 3² = 9."
+      ],
+      "answer": "9",
+      "check": "81 ÷ 9 = 9."
+    },
+    {
+      "prompt": "Evaluate 5⁻².",
+      "steps": [
+        "A negative index means take the reciprocal of the corresponding positive power.",
+        "Write 5⁻² as 1/5².",
+        "Calculate 5² = 25."
+      ],
+      "answer": "1/25",
+      "check": "5⁻² × 5² = 5⁰ = 1."
+    },
+    {
+      "prompt": "Evaluate 16³ᐟ⁴.",
+      "steps": [
+        "The denominator of the fractional index is 4, so find the fourth root first.",
+        "The fourth root of 16 is 2.",
+        "Raise 2 to the power 3: 2³ = 8."
+      ],
+      "answer": "8",
+      "check": "8⁴ = 4096 = 16³."
+    },
+    {
+      "prompt": "Simplify √98.",
+      "steps": [
+        "Find a large square factor of 98: 98 = 49 × 2.",
+        "Separate the square root: √98 = √49 × √2.",
+        "Evaluate √49 as 7."
+      ],
+      "answer": "7√2",
+      "check": "(7√2)² = 49 × 2 = 98."
+    },
+    {
+      "prompt": "Rationalise 5/√2.",
+      "steps": [
+        "Multiply the numerator and denominator by √2.",
+        "The numerator becomes 5√2.",
+        "The denominator becomes √2 × √2 = 2."
+      ],
+      "answer": "5√2/2",
+      "check": "The denominator is the rational number 2, and the same factor was applied to the numerator and denominator."
+    },
+    {
+      "prompt": "Write 0.000072 in scientific notation.",
+      "steps": [
+        "Move the decimal point five places to the right to obtain 7.2.",
+        "Because the original number is less than 1, the power of ten is negative.",
+        "0.000072 = 7.2 × 10⁻⁵."
+      ],
+      "answer": "0.000072 = 7.2 × 10⁻⁵.",
+      "check": "Check: 7.2 × 0.00001 = 0.000072."
+    },
+    {
+      "prompt": "Round 0.006487 to 2 significant figures.",
+      "steps": [
+        "The first two significant digits are 6 and 4.",
+        "The next digit is 8, so round the 4 up to 5.",
+        "The result is 0.0065."
+      ],
+      "answer": "The result is 0.0065.",
+      "check": "The two significant digits are 6 and 5; leading zeros are placeholders."
+    },
+    {
+      "prompt": "Simplify (2x)³.",
+      "steps": [
+        "Apply (ab)ᵐ = aᵐbᵐ.",
+        "(2x)³ = 2³ × x³.",
+        "The simplified expression is 8x³."
+      ],
+      "answer": "The simplified expression is 8x³.",
+      "check": "Expanding (2x)(2x)(2x) also gives 8x³."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Adding indices when adding powers, for example writing a² + a³ = a⁵.",
+      "correction": "The index addition law applies to multiplication of powers with the same base, not addition."
+    },
+    {
+      "mistake": "Using the same-base multiplication law when the bases are different.",
+      "correction": "Check that the bases match before adding or subtracting indices."
+    },
+    {
+      "mistake": "Thinking 4⁻² is negative 16.",
+      "correction": "A negative index means reciprocal: 4⁻² = 1/16."
+    },
+    {
+      "mistake": "Writing a⁰ = 0.",
+      "correction": "For a non-zero base, a⁰ = 1."
+    },
+    {
+      "mistake": "Assuming √(a + b) = √a + √b.",
+      "correction": "Square roots do not generally distribute over addition. Test with numbers before applying a rule."
+    },
+    {
+      "mistake": "Leaving a square factor inside a surd, for example leaving √72 unchanged.",
+      "correction": "Look for the largest perfect-square factor: √72 = √(36 × 2) = 6√2."
+    },
+    {
+      "mistake": "Multiplying only the denominator when rationalising.",
+      "correction": "Multiply both numerator and denominator by the same non-zero factor so the value stays unchanged."
+    },
+    {
+      "mistake": "Rounding an exact surd when the question asks for a simplified exact answer.",
+      "correction": "Keep the root form, such as 6√2, unless a decimal approximation is requested."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "In 7⁴, what is the base?",
+      "back": "7 is the base."
+    },
+    {
+      "front": "What is the index law for multiplying powers with the same base?",
+      "back": "Add the indices: aᵐ × aⁿ = aᵐ⁺ⁿ."
+    },
+    {
+      "front": "What is the index law for dividing powers with the same non-zero base?",
+      "back": "Subtract the indices: aᵐ ÷ aⁿ = aᵐ⁻ⁿ."
+    },
+    {
+      "front": "How do you simplify a power raised to another power?",
+      "back": "Multiply the indices: (aᵐ)ⁿ = aᵐⁿ."
+    },
+    {
+      "front": "What is 9⁰?",
+      "back": "1, because any non-zero base raised to power zero equals 1."
+    },
+    {
+      "front": "What does a negative index mean?",
+      "back": "Take the reciprocal: a⁻ⁿ = 1/aⁿ for a non-zero base."
+    },
+    {
+      "front": "What does a¹ᐟ² mean for a positive number a?",
+      "back": "The square root of a."
+    },
+    {
+      "front": "Simplify √75.",
+      "back": "5√3, because 75 = 25 × 3."
+    },
+    {
+      "front": "What is a surd?",
+      "back": "An exact root which cannot be simplified to a rational number."
+    },
+    {
+      "front": "What does it mean to rationalise a denominator?",
+      "back": "Rewrite the fraction so that its denominator is rational."
+    },
+    {
+      "front": "Rationalise 1/√7.",
+      "back": "√7/7."
+    },
+    {
+      "front": "Is √(a + b) generally equal to √a + √b?",
+      "back": "No. A square root does not generally distribute over addition."
+    },
+    {
+      "front": "What is the standard form of scientific notation?",
+      "back": "a × 10ⁿ, where 1 ≤ |a| < 10."
+    },
+    {
+      "front": "What does a negative power of ten indicate?",
+      "back": "A small positive magnitude between 0 and 1."
+    },
+    {
+      "front": "How do you multiply powers of ten?",
+      "back": "Add their indices."
+    },
+    {
+      "front": "How do you divide powers of ten?",
+      "back": "Subtract their indices."
+    },
+    {
+      "front": "How do you round to significant figures?",
+      "back": "Keep the required digits; inspect the next digit."
+    },
+    {
+      "front": "How do you expand (ab)ᵐ?",
+      "back": "aᵐbᵐ."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "surds-q1-v2",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Simplify p⁴ × p⁶.",
+      "expectedAnswer": "p¹⁰",
+      "markingGuidance": "Award 1 mark for adding the indices 4 + 6 and giving p¹⁰.",
+      "explanation": "The bases match, so add the indices.",
+      "hint": "The bases match, so add the indices."
+    },
+    {
+      "id": "surds-q2-v2",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Simplify 7⁵ ÷ 7².",
+      "expectedAnswer": "7³ = 343",
+      "markingGuidance": "Award 1 mark for subtracting the indices; award 1 mark for the correct evaluated result if evaluation is given.",
+      "explanation": "Subtract the indices: 5 − 2 = 3. Then 7³ = 343.",
+      "hint": "Subtract the indices: 5 − 2 = 3. Then 7³ = 343."
+    },
+    {
+      "id": "surds-q3-v2",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Evaluate 2⁻⁴.",
+      "expectedAnswer": "1/16",
+      "markingGuidance": "Award 1 mark for writing the reciprocal correctly and evaluating 2⁴.",
+      "explanation": "2⁻⁴ = 1/2⁴ = 1/16.",
+      "hint": "2⁻⁴ = 1/2⁴ = 1/16."
+    },
+    {
+      "id": "surds-q4-v2",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Simplify (m³)⁴.",
+      "expectedAnswer": "m¹²",
+      "markingGuidance": "Award 1 mark for multiplying the indices; award 1 mark for the final expression m¹².",
+      "explanation": "For a power raised to a power, multiply the indices: 3 × 4 = 12.",
+      "hint": "For a power raised to a power, multiply the indices: 3 × 4 = 12."
+    },
+    {
+      "id": "surds-q5-v2",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Evaluate 81¹ᐟ².",
+      "expectedAnswer": "9",
+      "markingGuidance": "Award 2 marks for the correct square root, 9.",
+      "explanation": "81¹ᐟ² means √81, which is 9.",
+      "hint": "81¹ᐟ² means √81, which is 9."
+    },
+    {
+      "id": "surds-q6-v2",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Evaluate 27²ᐟ³.",
+      "expectedAnswer": "9",
+      "markingGuidance": "Award 1 mark for finding the cube root 3; award 1 mark for squaring 3 to obtain 9.",
+      "explanation": "27²ᐟ³ = (∛27)² = 3² = 9.",
+      "hint": "27²ᐟ³ = (∛27)² = 3² = 9."
+    },
+    {
+      "id": "surds-q7-v2",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Simplify √108.",
+      "expectedAnswer": "6√3",
+      "markingGuidance": "Award 1 mark for identifying 36 × 3; award 1 mark for the final answer 6√3.",
+      "explanation": "√108 = √(36 × 3) = 6√3.",
+      "hint": "√108 = √(36 × 3) = 6√3."
+    },
+    {
+      "id": "surds-q8-v2",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Simplify 3√8.",
+      "expectedAnswer": "6√2",
+      "markingGuidance": "Award 1 mark for simplifying √8 to 2√2; award 1 mark for multiplying by 3 to obtain 6√2.",
+      "explanation": "√8 = √(4 × 2) = 2√2, so 3√8 = 6√2.",
+      "hint": "√8 = √(4 × 2) = 2√2, so 3√8 = 6√2."
+    },
+    {
+      "id": "surds-q9-v2",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Rationalise 4/√3.",
+      "expectedAnswer": "4√3/3",
+      "markingGuidance": "Award 1 mark for multiplying top and bottom by √3; award 1 mark for the correct simplified fraction.",
+      "explanation": "(4/√3) × (√3/√3) = 4√3/3.",
+      "hint": "(4/√3) × (√3/√3) = 4√3/3."
+    },
+    {
+      "id": "surds-q10-v2",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "A learner says that √(9 + 16) = √9 + √16. Explain why this is incorrect and give the correct value.",
+      "expectedAnswer": "√(9 + 16) = √25 = 5. The learner's method gives 3 + 4 = 7, which is not equal to 5.",
+      "markingGuidance": "Award 1 mark for calculating √25 = 5; award 1 mark for explaining that the square root does not distribute over addition or identifying that 7 is incorrect.",
+      "explanation": "The expression under the root must be evaluated first: 9 + 16 = 25, then √25 = 5.",
+      "hint": "The expression under the root must be evaluated first: 9 + 16 = 25, then √25 = 5."
+    },
+    {
+      "id": "mathematics-surds-and-indices-extension-q1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Write 5,600,000 in scientific notation.",
+      "expectedAnswer": "5.6 × 10⁶",
+      "markingGuidance": "Award up to 1 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Move the decimal six places left.",
+      "hint": "Move the decimal six places left."
+    },
+    {
+      "id": "mathematics-surds-and-indices-extension-q2",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Write 0.000391 in scientific notation.",
+      "expectedAnswer": "3.91 × 10⁻⁴",
+      "markingGuidance": "Award up to 1 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Move the decimal four places right, so the exponent is −4.",
+      "hint": "Move the decimal four places right, so the exponent is −4."
+    },
+    {
+      "id": "mathematics-surds-and-indices-extension-q3",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Round 78,649 to 3 significant figures.",
+      "expectedAnswer": "78,600",
+      "markingGuidance": "Award up to 1 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "The first three significant digits are 7, 8, 6; next digit 4, so do not round up.",
+      "hint": "The first three significant digits are 7, 8, 6; next digit 4, so do not round up."
+    },
+    {
+      "id": "mathematics-surds-and-indices-extension-q4",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Simplify (3y)².",
+      "expectedAnswer": "9y²",
+      "markingGuidance": "Award up to 1 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "(3y)²=3²y²=9y².",
+      "hint": "(3y)²=3²y²=9y²."
+    },
+    {
+      "id": "mathematics-surds-and-indices-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "What is the value of 2⁻³?",
+      "options": [
+        "1/8",
+        "−8",
+        "8",
+        "1/6"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "1/8",
+      "hint": "A negative index means take the reciprocal of the positive power.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "2⁻³ = 1/2³ = 1/8."
+    }
+  ],
+  "revisionPrompt": "Without looking at the notes, write down the three main index laws. Then evaluate one zero or negative index, one fractional index, simplify two surds and rationalise one denominator. Check each answer and explain any correction.",
+  "selfCheckReport": {
+    "arithmeticChecked": true,
+    "workedExamplesChecked": true,
+    "practiceAnswerKeysChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionCount": 15,
+    "flashcardCount": 18,
+    "limitations": [
+      "This is original Schola teaching and practice content, not an official assessment or past paper.",
+      "The topic mapping title is inherited from the existing Schola manifest; complete syllabus scope and depth have not been independently verified against the current official specification.",
+      "The topic-level alignment is a draft mapping to the May 2023 National 5 Mathematics specification. A qualified reviewer must verify exact coverage, teaching depth and local course sequencing."
+    ]
+  },
+  "sourceNotes": [
+    "Topic title and mapping ID are preserved from Schola's existing v1.4.1 curriculum manifest.",
+    "The explanations, examples, flashcards and practice questions in this pack are original Schola learning content authored for v1.5.",
+    "This content pack is not an official past paper, official marking scheme or confirmation of complete specification coverage."
+  ],
+  "curriculumAlignment": {
+    "specification": "National 5 Mathematics course specification, May 2023, version 3.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-mathematics.pdf",
+    "scopeReferences": [
+      "Numerical skills: surd simplification and rationalising denominators",
+      "Index laws including positive, negative and fractional indices",
+      "(ab)^m and (a^m)^n",
+      "Scientific notation",
+      "Rounding to significant figures"
+    ],
+    "status": "draft_mapping_for_reviewer",
+    "specificationEdition": "May 2023, version 3.0",
+    "pageReferences": [
+      4
+    ]
+  }
+}

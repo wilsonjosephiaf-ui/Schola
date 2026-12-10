@@ -1,0 +1,228 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "English",
+  "topicId": "english-scottish-set-text-poetry-prose-or-drama",
+  "topicTitle": "Scottish set text: poetry, prose or drama",
+  "contentId": "n5-english-scottish-set-text-poetry-prose-or-drama-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to National 5 English course specification, September 2025 version 6.0. Qualified English teacher review remains required."
+  },
+  "learningObjectives": [
+    "Understand the central ideas and themes of a studied Scottish text.",
+    "Select accurate evidence from the studied text.",
+    "Analyse language, character, setting, structure and dramatic or poetic techniques.",
+    "Explain how evidence supports an interpretation."
+  ],
+  "prerequisiteKnowledge": [
+    "Read the task carefully and identify its purpose.",
+    "Use evidence from the text or task where appropriate.",
+    "Plan, structure and proofread responses."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Theme",
+      "definition": "A central idea explored in a text."
+    },
+    {
+      "term": "Characterisation",
+      "definition": "The methods used by a writer to present a character."
+    },
+    {
+      "term": "Setting",
+      "definition": "The time and place in which a text is set."
+    },
+    {
+      "term": "Speaker",
+      "definition": "The voice speaking in a poem; not automatically the poet."
+    },
+    {
+      "term": "Stage direction",
+      "definition": "An instruction in a play indicating action, movement or delivery."
+    },
+    {
+      "term": "Stanza",
+      "definition": "A grouped section of lines in a poem."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Approaching a Scottish set text",
+      "body": "Study the text selected by your centre from the current official Scottish set-text list. Know its key ideas, characters or speakers, relationships, conflicts and important moments. The exact text and extract may vary, so build revision around your own studied text rather than memorising an unrelated summary."
+    },
+    {
+      "heading": "Selecting evidence",
+      "body": "Choose a short, accurate quotation or detail that directly supports the question. For poetry, consider word choice, imagery, sound, structure and speaker. For prose, consider narration, characterisation, setting and structure. For drama, consider dialogue, stage directions, conflict and audience response."
+    },
+    {
+      "heading": "Analysing techniques",
+      "body": "Identify a relevant technique, explain its meaning in the extract and connect it to the wider text or question. Do not stop at naming a technique. Explain what it reveals about character, theme, mood or the writer’s purpose."
+    },
+    {
+      "heading": "Building a response",
+      "body": "Answer the question directly, use precise evidence and explain the connection to the question. In a Scottish text response, ensure every point is grounded in the text studied. Avoid inserting memorised information that does not answer the specific question."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Create a response plan for a question about how a character changes in your studied text.",
+      "steps": [
+        "Identify the character and the change named or implied by the question.",
+        "Choose an early moment and a later moment that show the difference.",
+        "Select a short quotation or precise detail from each moment.",
+        "Explain how each piece of evidence reveals the character’s development."
+      ],
+      "answer": "Explain how each piece of evidence reveals the character’s development.",
+      "check": "A strong plan compares at least two relevant moments and explains the change using accurate textual evidence."
+    },
+    {
+      "prompt": "Analyse an original dramatic stage direction: “[She pauses, then turns away without answering.]”",
+      "steps": [
+        "Identify the stage direction and the pause.",
+        "The pause may suggest hesitation or emotional difficulty.",
+        "Turning away without answering may reveal avoidance, anger or reluctance, depending on the surrounding dialogue."
+      ],
+      "answer": "Turning away without answering may reveal avoidance, anger or reluctance, depending on the surrounding dialogue.",
+      "check": "The analysis must connect the action to the character and context, not assume one fixed meaning."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Using evidence from a different text.",
+      "correction": "Use the exact Scottish text studied by your class."
+    },
+    {
+      "mistake": "Retelling the plot instead of analysing.",
+      "correction": "Select moments that answer the question and explain their significance."
+    },
+    {
+      "mistake": "Calling the speaker of a poem the poet automatically.",
+      "correction": "Distinguish the poetic speaker from the real author."
+    },
+    {
+      "mistake": "Naming a technique without linking it to theme or character.",
+      "correction": "Explain what the technique reveals in the context of the question."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is a theme?",
+      "back": "A central idea explored in a text."
+    },
+    {
+      "front": "What is characterisation?",
+      "back": "How a writer presents a character."
+    },
+    {
+      "front": "What is a stage direction?",
+      "back": "An instruction for action, movement or delivery in a play."
+    },
+    {
+      "front": "Who is the speaker in a poem?",
+      "back": "The voice speaking; not automatically the poet."
+    },
+    {
+      "front": "What should every analytical point include?",
+      "back": "Relevant evidence and explanation linked to the question."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "english-scottish-set-text-poetry-prose-or-drama-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Why should you use the Scottish text studied by your class?",
+      "expectedAnswer": "The question assesses understanding and analysis of that specific studied text.",
+      "hint": "Refer to accurate evidence from the chosen text.",
+      "markingGuidance": "Award up to 1 mark(s) for a clear and relevant answer.",
+      "explanation": "Refer to accurate evidence from the chosen text."
+    },
+    {
+      "id": "english-scottish-set-text-poetry-prose-or-drama-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State two features you might analyse in a poem.",
+      "expectedAnswer": "Any two: word choice, imagery, sound, structure, speaker or tone.",
+      "hint": "Give two relevant poetic features.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Give two relevant poetic features."
+    },
+    {
+      "id": "english-scottish-set-text-poetry-prose-or-drama-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why plot summary alone is insufficient in a critical response.",
+      "expectedAnswer": "It retells events but does not explain how evidence or techniques answer the question.",
+      "hint": "Distinguish retelling from analysis.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Distinguish retelling from analysis."
+    },
+    {
+      "id": "english-scottish-set-text-poetry-prose-or-drama-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which is the strongest evidence for a Scottish set-text answer?",
+      "options": [
+        "An accurate, relevant quotation from the studied text",
+        "A quotation from an unrelated poem",
+        "A plot detail remembered vaguely",
+        "A general statement about Scotland"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "An accurate, relevant quotation from the studied text",
+      "hint": "Evidence must come from the text studied and answer the question.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Use precise evidence from the Scottish text studied by your class."
+    },
+    {
+      "id": "english-scottish-set-text-poetry-prose-or-drama-extended-01",
+      "type": "extended-response",
+      "marks": 5,
+      "question": "Understand the central ideas and themes of a studied Scottish text. Apply this skill to a text or speaking task you have studied. Write a developed response.",
+      "expectedAnswer": "Self-review using the criteria shown.",
+      "hint": "Plan your main point, choose precise evidence or examples, then explain their significance.",
+      "markingGuidance": "Self-review: relevance to task; clear and developed ideas; precise textual evidence or examples; explanation of effects; coherent structure and accurate language. This is not automatically marked by Schola.",
+      "explanation": "Read your response aloud or review it against the task. Check that every point is relevant, supported and explained; improve any vague statement or unsupported judgement."
+    }
+  ],
+  "revisionPrompt": "Practise one skill without notes. Support each analytical point with precise evidence, explain its significance, and review your response for relevance, clarity, structure and accuracy.",
+  "curriculumAlignment": {
+    "specification": "National 5 English course specification, September 2025 version 6.0",
+    "specificationEdition": "September 2025, version 6.0",
+    "sourceUrl": "https://www.sqa.org.uk/files_ccc/n5-course-spec-english.pdf",
+    "pageReferences": [
+      6,
+      7
+    ],
+    "scopeReferences": [
+      "Reading for understanding, analysis and evaluation",
+      "Critical reading and Scottish literature",
+      "Writing portfolio: creative or discursive writing",
+      "Spoken language performance"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning content, not official specimen questions or marking instructions.",
+      "Extended responses are saved for learner self-review; they are not automatically scored.",
+      "The Scottish set-text pack is a generic analysis framework. Learners must use the exact text selected by their centre from the current official set-text list."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original examples and practice prompts authored for Schola.",
+    "Specification source: National 5 English course specification, September 2025 version 6.0."
+  ]
+}

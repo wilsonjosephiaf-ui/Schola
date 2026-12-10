@@ -1,0 +1,312 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Mathematics",
+  "topicId": "mathematics-volumes-of-solids",
+  "topicTitle": "Volumes of solids",
+  "contentId": "n5-maths-volumes-of-solids-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content mapped provisionally to the National 5 Mathematics course specification, May 2023 version 3.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Calculate the volume of a prism using cross-sectional area and length.",
+    "Use formulae for cylinders and other common solids where appropriate.",
+    "Convert between cubic units when required.",
+    "Distinguish volume from surface area and use correct units."
+  ],
+  "prerequisiteKnowledge": [
+    "Confident use of arithmetic and positive/negative numbers.",
+    "Read the question carefully and record units where relevant.",
+    "Show working clearly and check answers using an alternative method where possible."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Volume",
+      "definition": "The amount of three-dimensional space occupied by a solid."
+    },
+    {
+      "term": "Prism",
+      "definition": "A solid with a constant cross-section along its length."
+    },
+    {
+      "term": "Cross-sectional area",
+      "definition": "The area of the constant face repeated along a prism."
+    },
+    {
+      "term": "Cylinder",
+      "definition": "A solid with two parallel circular ends and a curved surface."
+    },
+    {
+      "term": "Cubic unit",
+      "definition": "A unit of volume such as cm³ or m³."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Volume of a prism",
+      "body": "For any prism, volume = area of cross-section × length. The cross-section is the same shape and size along the prism. Find its area first, then multiply by the perpendicular length."
+    },
+    {
+      "heading": "Cylinder",
+      "body": "A cylinder is a circular prism. Its volume is V = πr²h, where r is the radius and h is the perpendicular height. Check that the radius, not diameter, is used."
+    },
+    {
+      "heading": "Other solids",
+      "body": "For a cone, V = (1/3)πr²h; for a sphere, V = (4/3)πr³. Use these formulae only where they are part of the taught course content and identify the correct radius and perpendicular height."
+    },
+    {
+      "heading": "Units and conversions",
+      "body": "Volume uses cubic units. Since 1 cm = 10 mm, 1 cm³ = 1000 mm³. Convert all dimensions to a consistent unit before calculating. Do not confuse volume with surface area."
+    },
+    {
+      "heading": "Pyramid volume",
+      "body": "A pyramid has a base and triangular faces meeting at an apex. Its volume is V = (1/3) × area of base × perpendicular height. The perpendicular height is measured at 90° from the apex to the base plane; it is not necessarily the sloping edge."
+    },
+    {
+      "heading": "Sphere volume",
+      "body": "The volume of a sphere is V = (4/3)πr³. Cube the radius before multiplying by 4π/3. The result is in cubic units. Use the radius, which is half the diameter."
+    },
+    {
+      "heading": "Compound solids",
+      "body": "A compound solid can be separated into familiar solids. Add volumes for joined non-overlapping parts; subtract a removed part or hollow section. Draw a labelled sketch and ensure every dimension uses the same unit."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Find the volume of a triangular prism. The triangle has base 6 cm and height 4 cm; prism length is 10 cm.",
+      "steps": [
+        "Triangle cross-sectional area = 1/2 × 6 × 4 = 12 cm².",
+        "Volume = cross-sectional area × length.",
+        "Volume = 12 × 10 = 120 cm³."
+      ],
+      "answer": "Volume = 12 × 10 = 120 cm³.",
+      "check": "Area is in cm² and length in cm, giving cm³."
+    },
+    {
+      "prompt": "Find the volume of a cylinder with radius 3 cm and height 8 cm.",
+      "steps": [
+        "Use V = πr²h.",
+        "Substitute: V = π × 3² × 8.",
+        "V = 72π cm³, approximately 226.2 cm³."
+      ],
+      "answer": "V = 72π cm³, approximately 226.2 cm³.",
+      "check": "Check that the radius is 3 cm and the height is perpendicular."
+    },
+    {
+      "prompt": "Convert 2.4 cm³ to mm³.",
+      "steps": [
+        "1 cm = 10 mm.",
+        "For volume, cube the conversion: 1 cm³ = 10³ mm³ = 1000 mm³.",
+        "2.4 × 1000 = 2400 mm³."
+      ],
+      "answer": "2.4 × 1000 = 2400 mm³.",
+      "check": "Volume conversions use the cube of the length conversion factor."
+    },
+    {
+      "prompt": "Find the volume of a pyramid with base area 30 cm² and perpendicular height 9 cm.",
+      "steps": [
+        "Use V = (1/3) × base area × height.",
+        "V = (1/3) × 30 × 9.",
+        "V = 90 cm³."
+      ],
+      "answer": "V = 90 cm³.",
+      "check": "One third of the corresponding prism volume is 90 cm³."
+    },
+    {
+      "prompt": "Find the volume of a sphere with radius 3 cm.",
+      "steps": [
+        "Use V = (4/3)πr³.",
+        "V = (4/3)π × 3³ = (4/3)π × 27.",
+        "V = 36π cm³."
+      ],
+      "answer": "V = 36π cm³.",
+      "check": "The result is in cubic centimetres."
+    },
+    {
+      "prompt": "A solid is made from a cylinder of radius 2 cm and height 5 cm with a hemisphere of radius 2 cm on top. Find its exact volume.",
+      "steps": [
+        "Cylinder volume = π×2²×5 = 20π cm³.",
+        "Hemisphere volume = half of (4/3)π×2³ = 16π/3 cm³.",
+        "Total = 20π + 16π/3 = 76π/3 cm³."
+      ],
+      "answer": "Total = 20π + 16π/3 = 76π/3 cm³.",
+      "check": "The two parts meet without overlapping, so their volumes are added."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Using perimeter instead of cross-sectional area.",
+      "correction": "Calculate the area of the cross-section first."
+    },
+    {
+      "mistake": "Using diameter as radius in a cylinder formula.",
+      "correction": "Radius is half the diameter."
+    },
+    {
+      "mistake": "Writing cm² for a volume.",
+      "correction": "Volume is measured in cubic units, such as cm³."
+    },
+    {
+      "mistake": "Converting lengths but not cubing the conversion for volume.",
+      "correction": "Cube the scale factor when converting cubic units."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Volume of a prism?",
+      "back": "Cross-sectional area × length."
+    },
+    {
+      "front": "Volume of a cylinder?",
+      "back": "πr²h."
+    },
+    {
+      "front": "Volume of a cone?",
+      "back": "(1/3)πr²h."
+    },
+    {
+      "front": "Volume of a sphere?",
+      "back": "(4/3)πr³."
+    },
+    {
+      "front": "What unit is used for volume?",
+      "back": "Cubic units, such as cm³."
+    },
+    {
+      "front": "How many mm³ in 1 cm³?",
+      "back": "1000 mm³."
+    },
+    {
+      "front": "Pyramid volume formula?",
+      "back": "V = (1/3) × base area × perpendicular height."
+    },
+    {
+      "front": "Sphere volume formula?",
+      "back": "V = (4/3)πr³."
+    },
+    {
+      "front": "What height is used for a pyramid?",
+      "back": "Perpendicular height to the base plane."
+    },
+    {
+      "front": "How do you find a compound solid volume?",
+      "back": "Add or subtract volumes of familiar component solids."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "volumes-of-solids-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "A prism has cross-sectional area 15 cm² and length 7 cm. Find its volume.",
+      "expectedAnswer": "105 cm³",
+      "markingGuidance": "Award up to 1 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "V=15×7=105 cm³.",
+      "hint": "V=15×7=105 cm³."
+    },
+    {
+      "id": "volumes-of-solids-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Find the volume of a cylinder with radius 4 cm and height 5 cm.",
+      "expectedAnswer": "80π cm³",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "V=π×4²×5=80π.",
+      "hint": "V=π×4²×5=80π."
+    },
+    {
+      "id": "volumes-of-solids-q3-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Convert 0.75 cm³ to mm³.",
+      "expectedAnswer": "750 mm³",
+      "markingGuidance": "Award up to 1 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "0.75×1000=750.",
+      "hint": "0.75×1000=750."
+    },
+    {
+      "id": "volumes-of-solids-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "A cone has radius 3 cm and height 6 cm. Find its volume.",
+      "expectedAnswer": "18π cm³",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "V=(1/3)π×9×6=18π.",
+      "hint": "V=(1/3)π×9×6=18π."
+    },
+    {
+      "id": "mathematics-volumes-of-solids-extension-q1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "A pyramid has base area 48 cm² and height 5 cm. Find its volume.",
+      "expectedAnswer": "80 cm³",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "(1/3)×48×5=80.",
+      "hint": "(1/3)×48×5=80."
+    },
+    {
+      "id": "mathematics-volumes-of-solids-extension-q2",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Find the volume of a sphere of radius 2 cm.",
+      "expectedAnswer": "(32/3)π cm³",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "(4/3)π×2³=(32/3)π.",
+      "hint": "(4/3)π×2³=(32/3)π."
+    },
+    {
+      "id": "mathematics-volumes-of-solids-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "How is the volume of a prism calculated?",
+      "options": [
+        "Cross-sectional area × length",
+        "Perimeter × length",
+        "Base area ÷ height",
+        "Surface area × length"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Cross-sectional area × length",
+      "hint": "A prism has a constant cross-section along its length.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Volume = cross-sectional area × length."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions and formulae, then solve one question without help. Explain each step and check the result. Revisit any point you could not explain clearly.",
+  "selfCheckReport": {
+    "arithmeticChecked": true,
+    "workedExamplesChecked": true,
+    "practiceAnswerKeysChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionCount": 7,
+    "flashcardCount": 10,
+    "limitations": [
+      "Original learning and practice content, not an official past paper or official marking instruction.",
+      "The topic-level alignment is a draft mapping to the May 2023 National 5 Mathematics specification. A qualified reviewer must verify exact coverage, teaching depth and local course sequencing."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the Schola National 5 curriculum manifest.",
+    "Teaching explanations, worked examples, flashcards and practice questions are original Schola content.",
+    "No official past-paper questions or copyrighted commercial notes are reproduced."
+  ],
+  "curriculumAlignment": {
+    "specification": "National 5 Mathematics course specification, May 2023, version 3.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-mathematics.pdf",
+    "scopeReferences": [
+      "Volume of standard solids: sphere, cone and pyramid",
+      "Compound solids and contextual volume reasoning"
+    ],
+    "status": "draft_mapping_for_reviewer",
+    "specificationEdition": "May 2023, version 3.0",
+    "pageReferences": [
+      7
+    ]
+  }
+}

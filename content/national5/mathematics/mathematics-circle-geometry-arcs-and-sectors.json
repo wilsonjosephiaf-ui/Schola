@@ -1,0 +1,302 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Mathematics",
+  "topicId": "mathematics-circle-geometry-arcs-and-sectors",
+  "topicTitle": "Circle geometry: arcs and sectors",
+  "contentId": "n5-maths-circle-geometry-arcs-and-sectors-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content mapped provisionally to the National 5 Mathematics course specification, May 2023 version 3.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Use radius, diameter and circumference relationships.",
+    "Calculate circumference and area of a circle.",
+    "Calculate arc length and sector area using a central angle.",
+    "Use exact answers in terms of π where appropriate."
+  ],
+  "prerequisiteKnowledge": [
+    "Confident use of arithmetic and positive/negative numbers.",
+    "Read the question carefully and record units where relevant.",
+    "Show working clearly and check answers using an alternative method where possible."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Radius",
+      "definition": "The distance from the centre of a circle to its circumference."
+    },
+    {
+      "term": "Diameter",
+      "definition": "A chord through the centre; twice the radius."
+    },
+    {
+      "term": "Circumference",
+      "definition": "The distance around a circle."
+    },
+    {
+      "term": "Sector",
+      "definition": "A region bounded by two radii and an arc."
+    },
+    {
+      "term": "Arc",
+      "definition": "A part of a circle’s circumference."
+    },
+    {
+      "term": "Central angle",
+      "definition": "An angle with its vertex at the centre of a circle."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Circle measurements",
+      "body": "Diameter d = 2r. Circumference C = 2πr = πd. Area A = πr². Use the radius in the area formula; do not substitute the diameter as if it were the radius."
+    },
+    {
+      "heading": "Fractions of a circle",
+      "body": "A sector with central angle θ degrees is θ/360 of the full circle. Its arc length is (θ/360) × 2πr. Its area is (θ/360) × πr²."
+    },
+    {
+      "heading": "Exact and approximate answers",
+      "body": "If the question asks for an exact answer, leave π in the result. If a decimal is required, use the calculator value of π and round only at the end. Include units: circumference and arc length use units, area uses square units."
+    },
+    {
+      "heading": "Choosing the correct formula",
+      "body": "Identify whether the question asks for a distance around the circle, an area, an arc, or a sector. Sketch and label the radius and angle before substituting values."
+    },
+    {
+      "heading": "Choosing between arc and sector formulae",
+      "body": "Arc length measures only the curved boundary; sector area measures the region enclosed by two radii and the arc. Use the same fraction θ/360 for both, but multiply by circumference for arc length and by full-circle area for sector area. The angle must be the central angle in degrees."
+    },
+    {
+      "heading": "Exact values and compound shapes",
+      "body": "Keep answers in terms of π when exact form is requested. For a composite diagram, separate the required region into a full circle, sector or remaining part, calculate each area or length, then add or subtract carefully. Sketch and label what is included."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Find the circumference of a circle with radius 5 cm.",
+      "steps": [
+        "Use C = 2πr.",
+        "Substitute r = 5: C = 2π × 5.",
+        "C = 10π cm, approximately 31.4 cm."
+      ],
+      "answer": "C = 10π cm, approximately 31.4 cm.",
+      "check": "Circumference is a length, so the unit is cm."
+    },
+    {
+      "prompt": "Find the area of a sector with radius 6 cm and angle 90°.",
+      "steps": [
+        "The sector is 90/360 = 1/4 of the full circle.",
+        "Full circle area = π × 6² = 36π cm².",
+        "Sector area = 1/4 × 36π = 9π cm²."
+      ],
+      "answer": "Sector area = 1/4 × 36π = 9π cm².",
+      "check": "A quarter sector should have one quarter of the full circle area."
+    },
+    {
+      "prompt": "Find the arc length for radius 8 m and central angle 45°.",
+      "steps": [
+        "The angle fraction is 45/360 = 1/8.",
+        "Full circumference = 2π × 8 = 16π m.",
+        "Arc length = 1/8 × 16π = 2π m."
+      ],
+      "answer": "Arc length = 1/8 × 16π = 2π m.",
+      "check": "The arc is one eighth of the full circumference."
+    },
+    {
+      "prompt": "A sector has radius 10 cm and angle 72°. Find its arc length and area.",
+      "steps": [
+        "Angle fraction = 72/360 = 1/5.",
+        "Arc length = 1/5 × 2π × 10 = 4π cm.",
+        "Sector area = 1/5 × π × 10² = 20π cm²."
+      ],
+      "answer": "Sector area = 1/5 × π × 10² = 20π cm².",
+      "check": "Arc length uses linear units; sector area uses square units."
+    },
+    {
+      "prompt": "A circle has circumference 18π cm. Find its radius.",
+      "steps": [
+        "Use C = 2πr.",
+        "18π = 2πr.",
+        "Divide by 2π: r = 9 cm."
+      ],
+      "answer": "Divide by 2π: r = 9 cm.",
+      "check": "Substitution gives 2π×9 = 18π cm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Using diameter instead of radius in πr².",
+      "correction": "Halve the diameter to obtain the radius."
+    },
+    {
+      "mistake": "Using θ/180 rather than θ/360.",
+      "correction": "A full turn around a circle is 360°."
+    },
+    {
+      "mistake": "Giving area in linear units.",
+      "correction": "Area uses squared units, such as cm²."
+    },
+    {
+      "mistake": "Rounding π too early.",
+      "correction": "Keep exact π or full calculator precision until the final step."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Diameter in terms of radius?",
+      "back": "d = 2r."
+    },
+    {
+      "front": "Circumference formula?",
+      "back": "C = 2πr or πd."
+    },
+    {
+      "front": "Area of a circle?",
+      "back": "A = πr²."
+    },
+    {
+      "front": "Arc length formula?",
+      "back": "(θ/360) × 2πr."
+    },
+    {
+      "front": "Sector area formula?",
+      "back": "(θ/360) × πr²."
+    },
+    {
+      "front": "What units are used for area?",
+      "back": "Square units, such as cm²."
+    },
+    {
+      "front": "Does arc length use a linear or square unit?",
+      "back": "A linear unit."
+    },
+    {
+      "front": "Does sector area use a linear or square unit?",
+      "back": "A square unit."
+    },
+    {
+      "front": "What angle is used in sector formulae?",
+      "back": "The central angle in degrees."
+    },
+    {
+      "front": "If C = 18π, what is the radius?",
+      "back": "9 units."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "circle-geometry-arcs-and-sectors-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Find the circumference of a circle with diameter 12 cm.",
+      "expectedAnswer": "12π cm",
+      "markingGuidance": "Award up to 1 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "C=πd=12π cm.",
+      "hint": "C=πd=12π cm."
+    },
+    {
+      "id": "circle-geometry-arcs-and-sectors-q2-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Find the area of a circle with radius 7 m.",
+      "expectedAnswer": "49π m²",
+      "markingGuidance": "Award up to 1 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "A=π×7²=49π m².",
+      "hint": "A=π×7²=49π m²."
+    },
+    {
+      "id": "circle-geometry-arcs-and-sectors-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Find the area of a 60° sector with radius 9 cm.",
+      "expectedAnswer": "13.5π cm²",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "60/360 × π×81 = 13.5π.",
+      "hint": "60/360 × π×81 = 13.5π."
+    },
+    {
+      "id": "circle-geometry-arcs-and-sectors-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Find the arc length for 180° and radius 4 cm.",
+      "expectedAnswer": "4π cm",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Half of circumference 8π cm.",
+      "hint": "Half of circumference 8π cm."
+    },
+    {
+      "id": "mathematics-circle-geometry-arcs-and-sectors-extension-q1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Find the arc length for r=12 cm and θ=150°.",
+      "expectedAnswer": "10π cm",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "150/360 × 2π×12 = 10π.",
+      "hint": "150/360 × 2π×12 = 10π."
+    },
+    {
+      "id": "mathematics-circle-geometry-arcs-and-sectors-extension-q2",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Find the area of a 45° sector with radius 8 cm.",
+      "expectedAnswer": "8π cm²",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "45/360 × π×64 = 8π.",
+      "hint": "45/360 × π×64 = 8π."
+    },
+    {
+      "id": "mathematics-circle-geometry-arcs-and-sectors-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which formula gives the arc length for central angle θ in degrees?",
+      "options": [
+        "(θ/360) × 2πr",
+        "(θ/360) × πr²",
+        "2πr²",
+        "πd²"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "(θ/360) × 2πr",
+      "hint": "Arc length is the same fraction of the circumference as the angle is of 360°.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Arc length = (θ/360) × 2πr."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions and formulae, then solve one question without help. Explain each step and check the result. Revisit any point you could not explain clearly.",
+  "selfCheckReport": {
+    "arithmeticChecked": true,
+    "workedExamplesChecked": true,
+    "practiceAnswerKeysChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionCount": 7,
+    "flashcardCount": 10,
+    "limitations": [
+      "Original learning and practice content, not an official past paper or official marking instruction.",
+      "The topic-level alignment is a draft mapping to the May 2023 National 5 Mathematics specification. A qualified reviewer must verify exact coverage, teaching depth and local course sequencing."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the Schola National 5 curriculum manifest.",
+    "Teaching explanations, worked examples, flashcards and practice questions are original Schola content.",
+    "No official past-paper questions or copyrighted commercial notes are reproduced."
+  ],
+  "curriculumAlignment": {
+    "specification": "National 5 Mathematics course specification, May 2023, version 3.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-mathematics.pdf",
+    "scopeReferences": [
+      "Circle geometry: calculating arc length",
+      "Circle geometry: calculating sector area"
+    ],
+    "status": "draft_mapping_for_reviewer",
+    "specificationEdition": "May 2023, version 3.0",
+    "pageReferences": [
+      7
+    ]
+  }
+}

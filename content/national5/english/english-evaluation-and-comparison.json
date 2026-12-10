@@ -1,0 +1,227 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "English",
+  "topicId": "english-evaluation-and-comparison",
+  "topicTitle": "Evaluation and comparison",
+  "contentId": "n5-english-evaluation-and-comparison-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to National 5 English course specification, September 2025 version 6.0. Qualified English teacher review remains required."
+  },
+  "learningObjectives": [
+    "Evaluate how effectively a text achieves its purpose.",
+    "Compare viewpoints, ideas and language choices.",
+    "Select evidence that supports an evaluative judgement.",
+    "Use comparative connectives and a clear line of argument."
+  ],
+  "prerequisiteKnowledge": [
+    "Read the task carefully and identify its purpose.",
+    "Use evidence from the text or task where appropriate.",
+    "Plan, structure and proofread responses."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Evaluation",
+      "definition": "A judgement about effectiveness supported by evidence and explanation."
+    },
+    {
+      "term": "Purpose",
+      "definition": "The reason a text was created, such as to inform, persuade or entertain."
+    },
+    {
+      "term": "Audience",
+      "definition": "The people a text is intended to reach."
+    },
+    {
+      "term": "Viewpoint",
+      "definition": "The perspective or position expressed by a writer."
+    },
+    {
+      "term": "Comparative connective",
+      "definition": "A word or phrase linking similarities and differences."
+    },
+    {
+      "term": "Effectiveness",
+      "definition": "How successfully a choice achieves the writer’s purpose for the audience."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Evaluating effectiveness",
+      "body": "Evaluation goes beyond identifying a technique. Make a judgement about how successfully the writer communicates an idea or achieves a purpose. Support the judgement with a precise example and explain why it is effective for the intended audience."
+    },
+    {
+      "heading": "Comparing texts",
+      "body": "Compare like with like: viewpoints, evidence, tone, language or structure. Identify a clear similarity or difference, support it with evidence from both texts and explain the significance. Avoid writing two separate summaries with no direct comparison."
+    },
+    {
+      "heading": "Purpose and audience",
+      "body": "Consider why the writer created the text and who is likely to read it. Word choice, formality, examples and structure may be selected to suit a particular audience. Explain how a choice helps achieve the purpose."
+    },
+    {
+      "heading": "A clear comparative response",
+      "body": "Use connectives such as similarly, whereas, however, in contrast and both. Organise the response around points of comparison. Each point should identify the shared issue, compare the writers’ approaches and use evidence from both texts."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Compare two original viewpoints: Text A says “The new cycle lane makes the journey safer”; Text B says “The lane removes space from already busy roads.”",
+      "steps": [
+        "Identify the shared topic: the cycle lane.",
+        "Text A focuses on safety benefits; Text B focuses on road-space concerns.",
+        "The viewpoints differ because the writers prioritise different groups and outcomes."
+      ],
+      "answer": "The viewpoints differ because the writers prioritise different groups and outcomes.",
+      "check": "Text A is supportive and safety-focused, whereas Text B is critical and concerned about congestion."
+    },
+    {
+      "prompt": "Evaluate the effectiveness of a statistic in a persuasive text.",
+      "steps": [
+        "Identify the statistic and what it measures.",
+        "Explain how a precise figure can make an argument appear informed or credible.",
+        "Consider whether the source and context are clear; an unexplained statistic may be less convincing."
+      ],
+      "answer": "Consider whether the source and context are clear; an unexplained statistic may be less convincing.",
+      "check": "A statistic is effective when it is relevant, credible and clearly connected to the argument."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Writing separate summaries of each text.",
+      "correction": "Organise around direct points of comparison."
+    },
+    {
+      "mistake": "Saying a text is effective without explaining why.",
+      "correction": "Link the evidence to purpose and audience."
+    },
+    {
+      "mistake": "Comparing different issues rather than the same point.",
+      "correction": "Choose a shared focus before comparing viewpoints."
+    },
+    {
+      "mistake": "Treating a statistic as automatically reliable.",
+      "correction": "Consider source, relevance and context."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is evaluation?",
+      "back": "A judgement about effectiveness supported by evidence."
+    },
+    {
+      "front": "What should a comparison include?",
+      "back": "A similarity or difference supported by evidence from both texts."
+    },
+    {
+      "front": "What does purpose mean?",
+      "back": "The reason a text was created."
+    },
+    {
+      "front": "Name two comparative connectives.",
+      "back": "Similarly and whereas (or however/in contrast)."
+    },
+    {
+      "front": "Why consider audience?",
+      "back": "To explain why language and structure choices may be effective."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "english-evaluation-and-comparison-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Give one comparative connective that signals contrast.",
+      "expectedAnswer": "Whereas (or however/in contrast).",
+      "hint": "Use a connective that clearly signals difference.",
+      "markingGuidance": "Award up to 1 mark(s) for a clear and relevant answer.",
+      "explanation": "Use a connective that clearly signals difference."
+    },
+    {
+      "id": "english-evaluation-and-comparison-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why a statistic may strengthen an argument.",
+      "expectedAnswer": "A relevant, credible statistic can provide specific evidence and make a claim more convincing.",
+      "hint": "Link evidence to credibility and purpose.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Link evidence to credibility and purpose."
+    },
+    {
+      "id": "english-evaluation-and-comparison-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "What is the difference between comparison and evaluation?",
+      "expectedAnswer": "Comparison identifies similarities/differences; evaluation judges effectiveness using evidence.",
+      "hint": "Define both processes.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Define both processes."
+    },
+    {
+      "id": "english-evaluation-and-comparison-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which answer best demonstrates evaluation?",
+      "options": [
+        "A judgement supported by a quotation and explanation",
+        "A list of techniques",
+        "A summary of the plot",
+        "A personal opinion without evidence"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "A judgement supported by a quotation and explanation",
+      "hint": "Evaluation requires a supported judgement.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Evaluation combines judgement, evidence and explanation."
+    },
+    {
+      "id": "english-evaluation-and-comparison-extended-01",
+      "type": "extended-response",
+      "marks": 5,
+      "question": "Evaluate how effectively a text achieves its purpose. Apply this skill to a text or speaking task you have studied. Write a developed response.",
+      "expectedAnswer": "Self-review using the criteria shown.",
+      "hint": "Plan your main point, choose precise evidence or examples, then explain their significance.",
+      "markingGuidance": "Self-review: relevance to task; clear and developed ideas; precise textual evidence or examples; explanation of effects; coherent structure and accurate language. This is not automatically marked by Schola.",
+      "explanation": "Read your response aloud or review it against the task. Check that every point is relevant, supported and explained; improve any vague statement or unsupported judgement."
+    }
+  ],
+  "revisionPrompt": "Practise one skill without notes. Support each analytical point with precise evidence, explain its significance, and review your response for relevance, clarity, structure and accuracy.",
+  "curriculumAlignment": {
+    "specification": "National 5 English course specification, September 2025 version 6.0",
+    "specificationEdition": "September 2025, version 6.0",
+    "sourceUrl": "https://www.sqa.org.uk/files_ccc/n5-course-spec-english.pdf",
+    "pageReferences": [
+      5,
+      6
+    ],
+    "scopeReferences": [
+      "Reading for understanding, analysis and evaluation",
+      "Critical reading and Scottish literature",
+      "Writing portfolio: creative or discursive writing",
+      "Spoken language performance"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning content, not official specimen questions or marking instructions.",
+      "Extended responses are saved for learner self-review; they are not automatically scored.",
+      "The Scottish set-text pack is a generic analysis framework. Learners must use the exact text selected by their centre from the current official set-text list."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original examples and practice prompts authored for Schola.",
+    "Specification source: National 5 English course specification, September 2025 version 6.0."
+  ]
+}

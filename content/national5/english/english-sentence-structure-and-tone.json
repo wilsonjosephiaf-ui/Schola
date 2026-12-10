@@ -1,0 +1,227 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "English",
+  "topicId": "english-sentence-structure-and-tone",
+  "topicTitle": "Sentence structure and tone",
+  "contentId": "n5-english-sentence-structure-and-tone-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to National 5 English course specification, September 2025 version 6.0. Qualified English teacher review remains required."
+  },
+  "learningObjectives": [
+    "Identify sentence structures and punctuation choices.",
+    "Explain how sentence length and order influence pace and emphasis.",
+    "Identify tone and support it with language evidence.",
+    "Analyse repetition, contrast and rhetorical questions."
+  ],
+  "prerequisiteKnowledge": [
+    "Read the task carefully and identify its purpose.",
+    "Use evidence from the text or task where appropriate.",
+    "Plan, structure and proofread responses."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Tone",
+      "definition": "The writer’s attitude or feeling towards the subject."
+    },
+    {
+      "term": "Syntax",
+      "definition": "The arrangement of words, phrases and clauses in sentences."
+    },
+    {
+      "term": "Minor sentence",
+      "definition": "A sentence fragment used deliberately for effect."
+    },
+    {
+      "term": "Rhetorical question",
+      "definition": "A question asked to make a point rather than obtain an answer."
+    },
+    {
+      "term": "Repetition",
+      "definition": "Deliberate reuse of a word, phrase or structure for emphasis."
+    },
+    {
+      "term": "Contrast",
+      "definition": "A clear difference placed between ideas or images."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Sentence length and pace",
+      "body": "Short sentences can create urgency, shock or emphasis. Longer sentences can develop detail, build a flowing description or delay the main point. The effect depends on context. Explain how the sentence structure guides the reader through the idea."
+    },
+    {
+      "heading": "Syntax and punctuation",
+      "body": "A writer may use lists, questions, exclamations, parenthesis, dashes or colons to control emphasis and pace. A colon can introduce an explanation or list; a dash can interrupt or add emphasis; brackets can add extra information. Always explain the actual effect in the passage."
+    },
+    {
+      "heading": "Tone",
+      "body": "Tone is the writer’s attitude, such as humorous, critical, reflective, angry, celebratory or persuasive. Identify tone from a pattern of words and sentence choices, not from one isolated word. Support the label with a quotation and explanation."
+    },
+    {
+      "heading": "Repetition and contrast",
+      "body": "Repetition can reinforce a key idea or create rhythm. Contrast places different ideas side by side to highlight a difference. Rhetorical questions can challenge the reader or encourage reflection. Explain why the writer uses the technique at that point in the text."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Analyse the structure: “The lights failed. Silence. Then a crash.”",
+      "steps": [
+        "The first sentence is short and direct.",
+        "The minor sentence “Silence.” creates a pause.",
+        "The final short sentence introduces a sudden event, creating suspense and shock."
+      ],
+      "answer": "The final short sentence introduces a sudden event, creating suspense and shock.",
+      "check": "The short sentences and pause control pace and build tension."
+    },
+    {
+      "prompt": "Identify the tone in: “Of course, the council promises change every year, yet the broken pavement remains.”",
+      "steps": [
+        "The phrase “of course” may suggest sarcasm.",
+        "The contrast between promises and the unchanged pavement shows criticism.",
+        "The tone is sceptical or critical."
+      ],
+      "answer": "The tone is sceptical or critical.",
+      "check": "The writer questions the council’s reliability through sarcastic wording and contrast."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Saying short sentences always create tension.",
+      "correction": "Explain the effect in the specific context; short sentences can also create clarity or emphasis."
+    },
+    {
+      "mistake": "Identifying tone without evidence.",
+      "correction": "Support tone with a pattern of words, punctuation or structure."
+    },
+    {
+      "mistake": "Describing punctuation but not its effect.",
+      "correction": "Explain how the punctuation changes pace, emphasis or meaning."
+    },
+    {
+      "mistake": "Confusing tone with mood.",
+      "correction": "Tone is the writer’s attitude; mood is the atmosphere created for the reader."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is tone?",
+      "back": "The writer’s attitude towards the subject."
+    },
+    {
+      "front": "What is syntax?",
+      "back": "The arrangement of words and clauses in sentences."
+    },
+    {
+      "front": "What is a rhetorical question?",
+      "back": "A question asked to make a point, not seek an answer."
+    },
+    {
+      "front": "What can a minor sentence create?",
+      "back": "A pause, emphasis or change in pace."
+    },
+    {
+      "front": "What is contrast?",
+      "back": "Placing different ideas side by side to highlight difference."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "english-sentence-structure-and-tone-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Identify the tone in “This so-called solution has made matters worse”.",
+      "expectedAnswer": "Critical or sarcastic.",
+      "hint": "The phrase “so-called” signals doubt or criticism.",
+      "markingGuidance": "Award up to 1 mark(s) for a clear and relevant answer.",
+      "explanation": "The phrase “so-called” signals doubt or criticism."
+    },
+    {
+      "id": "english-sentence-structure-and-tone-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain one possible effect of a very short sentence after a long description.",
+      "expectedAnswer": "It can create a pause, emphasise a key point or increase impact.",
+      "hint": "Link the change in sentence length to pace or emphasis.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Link the change in sentence length to pace or emphasis."
+    },
+    {
+      "id": "english-sentence-structure-and-tone-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Distinguish tone from mood.",
+      "expectedAnswer": "Tone is the writer’s attitude; mood is the atmosphere experienced by the reader.",
+      "hint": "Define both terms.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Define both terms."
+    },
+    {
+      "id": "english-sentence-structure-and-tone-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which term describes the writer’s attitude?",
+      "options": [
+        "Tone",
+        "Mood",
+        "Setting",
+        "Plot"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Tone",
+      "hint": "It may be critical, humorous or reflective.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Tone describes the writer’s attitude."
+    },
+    {
+      "id": "english-sentence-structure-and-tone-extended-01",
+      "type": "extended-response",
+      "marks": 5,
+      "question": "Identify sentence structures and punctuation choices. Apply this skill to a text or speaking task you have studied. Write a developed response.",
+      "expectedAnswer": "Self-review using the criteria shown.",
+      "hint": "Plan your main point, choose precise evidence or examples, then explain their significance.",
+      "markingGuidance": "Self-review: relevance to task; clear and developed ideas; precise textual evidence or examples; explanation of effects; coherent structure and accurate language. This is not automatically marked by Schola.",
+      "explanation": "Read your response aloud or review it against the task. Check that every point is relevant, supported and explained; improve any vague statement or unsupported judgement."
+    }
+  ],
+  "revisionPrompt": "Practise one skill without notes. Support each analytical point with precise evidence, explain its significance, and review your response for relevance, clarity, structure and accuracy.",
+  "curriculumAlignment": {
+    "specification": "National 5 English course specification, September 2025 version 6.0",
+    "specificationEdition": "September 2025, version 6.0",
+    "sourceUrl": "https://www.sqa.org.uk/files_ccc/n5-course-spec-english.pdf",
+    "pageReferences": [
+      5,
+      6
+    ],
+    "scopeReferences": [
+      "Reading for understanding, analysis and evaluation",
+      "Critical reading and Scottish literature",
+      "Writing portfolio: creative or discursive writing",
+      "Spoken language performance"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning content, not official specimen questions or marking instructions.",
+      "Extended responses are saved for learner self-review; they are not automatically scored.",
+      "The Scottish set-text pack is a generic analysis framework. Learners must use the exact text selected by their centre from the current official set-text list."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original examples and practice prompts authored for Schola.",
+    "Specification source: National 5 English course specification, September 2025 version 6.0."
+  ]
+}

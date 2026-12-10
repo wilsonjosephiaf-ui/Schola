@@ -1,0 +1,242 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Biology",
+  "topicId": "biology-proteins-and-enzymes",
+  "topicTitle": "Proteins and enzymes",
+  "contentId": "n5-biology-proteins-and-enzymes-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Biology course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Describe how amino acid sequence affects protein shape and function.",
+    "Explain how enzymes act as biological catalysts.",
+    "Explain the effects of temperature and pH on enzyme activity."
+  ],
+  "prerequisiteKnowledge": [
+    "Use accurate biological vocabulary.",
+    "Understand that biological processes involve structures, substances and changes.",
+    "Read diagrams, data and question command words carefully."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Amino acid",
+      "definition": "A small molecule that joins with others to form a protein."
+    },
+    {
+      "term": "Enzyme",
+      "definition": "A protein that acts as a biological catalyst."
+    },
+    {
+      "term": "Substrate",
+      "definition": "The substance an enzyme acts on."
+    },
+    {
+      "term": "Active site",
+      "definition": "The region of an enzyme that binds its specific substrate."
+    },
+    {
+      "term": "Optimum",
+      "definition": "The condition at which an enzyme works at its highest rate."
+    },
+    {
+      "term": "Denaturation",
+      "definition": "A change in protein shape that prevents normal function."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Protein structure and function",
+      "body": "Proteins are made from chains of amino acids. The sequence of amino acids determines how the chain folds into a particular three-dimensional shape. Shape is important for function. Proteins have many roles, including structural support, enzymes, hormones, antibodies and receptors."
+    },
+    {
+      "heading": "Enzymes as catalysts",
+      "body": "Enzymes are biological catalysts made by cells. They speed up reactions and are not used up in the process. Each enzyme has an active site with a shape complementary to its specific substrate. The substrate binds, the reaction occurs and product(s) are released."
+    },
+    {
+      "heading": "Enzyme reactions",
+      "body": "Enzymes can catalyse degradation reactions, which break larger molecules into smaller products, and synthesis reactions, which join smaller molecules. The enzyme is unchanged and can be used again. Examples must name the enzyme, substrate and product accurately."
+    },
+    {
+      "heading": "Temperature and pH",
+      "body": "Each enzyme has optimum conditions. Increasing temperature initially increases reaction rate because particles move faster and collisions occur more often. Above the optimum, bonds maintaining the enzyme’s shape can be disrupted; the active site changes and the enzyme may denature. Extreme pH can also alter the active site and reduce activity."
+    },
+    {
+      "heading": "Investigating enzyme activity",
+      "body": "Enzyme activity can be measured by recording how quickly substrate disappears or product forms. For example, an investigation of starch breakdown can use iodine to test samples at timed intervals. Change one independent variable, such as temperature or pH, while keeping other variables controlled. Use repeats, a consistent sample volume and a clear end-point rule. A water bath helps maintain temperature."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Explain why an enzyme works slowly at a low temperature.",
+      "steps": [
+        "Particles have less kinetic energy and move more slowly.",
+        "There are fewer successful collisions between enzyme and substrate each second.",
+        "Fewer enzyme-substrate complexes form, so the reaction rate is lower."
+      ],
+      "answer": "Fewer enzyme-substrate complexes form, so the reaction rate is lower.",
+      "check": "Low temperature usually slows activity without permanently denaturing the enzyme."
+    },
+    {
+      "prompt": "Explain why a high temperature can stop an enzyme working.",
+      "steps": [
+        "High temperature disrupts bonds that maintain the protein’s shape.",
+        "The active site changes shape and is no longer complementary to the substrate.",
+        "The substrate binds less effectively and the reaction rate falls."
+      ],
+      "answer": "The substrate binds less effectively and the reaction rate falls.",
+      "check": "This change in shape is called denaturation."
+    },
+    {
+      "prompt": "Plan a fair test of how temperature affects amylase activity.",
+      "steps": [
+        "Use the same amylase concentration and volume and the same starch concentration and volume in each trial.",
+        "Place reaction mixtures at different controlled temperatures using water baths.",
+        "Take samples at fixed time intervals and test with iodine, recording the time until starch is no longer detected.",
+        "Repeat each temperature and calculate a mean time or rate."
+      ],
+      "answer": "Change temperature only; keep enzyme/substrate amounts, pH, volumes and sampling intervals constant. Repeat and calculate a mean.",
+      "check": "A valid plan identifies the independent variable, dependent measure and key control variables."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Saying enzymes are used up in a reaction.",
+      "correction": "Enzymes are catalysts and remain unchanged after product release."
+    },
+    {
+      "mistake": "Saying every enzyme works best at the same pH.",
+      "correction": "Each enzyme has its own optimum pH."
+    },
+    {
+      "mistake": "Confusing substrate with product.",
+      "correction": "The substrate is the molecule acted on; products are formed by the reaction."
+    },
+    {
+      "mistake": "Saying low temperature always denatures enzymes.",
+      "correction": "Low temperature generally slows activity; high temperature or extreme pH can denature proteins."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is an enzyme?",
+      "back": "A biological catalyst."
+    },
+    {
+      "front": "What binds to an enzyme’s active site?",
+      "back": "Its specific substrate."
+    },
+    {
+      "front": "What does optimum temperature mean?",
+      "back": "The temperature at which enzyme activity is highest."
+    },
+    {
+      "front": "What is denaturation?",
+      "back": "A change in protein shape that disrupts function."
+    },
+    {
+      "front": "Are enzymes used up in reactions?",
+      "back": "No; they remain unchanged."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "biology-proteins-and-enzymes-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Define substrate.",
+      "expectedAnswer": "The substance an enzyme acts on.",
+      "hint": "The substrate binds to the enzyme’s active site.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "The substrate binds to the enzyme’s active site."
+    },
+    {
+      "id": "biology-proteins-and-enzymes-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why enzyme activity increases as temperature rises towards the optimum.",
+      "expectedAnswer": "Particles gain kinetic energy; successful collisions and enzyme-substrate complexes occur more frequently.",
+      "hint": "Link temperature to kinetic energy, collisions and rate.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Link temperature to kinetic energy, collisions and rate."
+    },
+    {
+      "id": "biology-proteins-and-enzymes-q3-v1",
+      "type": "short-answer",
+      "marks": 3,
+      "question": "Explain why an enzyme may be denatured at high temperature.",
+      "expectedAnswer": "Bonds maintaining its shape are disrupted; the active site changes shape and the substrate no longer fits.",
+      "hint": "Link protein structure to active-site shape and loss of activity.",
+      "markingGuidance": "Award up to 3 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Link protein structure to active-site shape and loss of activity."
+    },
+    {
+      "id": "biology-proteins-and-enzymes-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Name two functions of proteins other than acting as enzymes.",
+      "expectedAnswer": "Any two: structural proteins, hormones, antibodies or receptors.",
+      "hint": "Accept two distinct valid functions.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Accept two distinct valid functions."
+    },
+    {
+      "id": "biology-proteins-and-enzymes-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "What happens to an enzyme when it is denatured?",
+      "options": [
+        "Its active site changes shape",
+        "It is used up",
+        "It becomes a carbohydrate",
+        "Its substrate changes into DNA"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Its active site changes shape",
+      "hint": "Think about the enzyme’s protein structure.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Denaturation changes the protein shape, including its active site."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key terms and process sequence, then answer one question without help. Explain the biological reason for each step and check your answer against the evidence.",
+  "curriculumAlignment": {
+    "specification": "National 5 Biology, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/foi-26-27-178-2026-06-n5-course-spec-biology.pdf",
+    "pageReferences": [
+      6
+    ],
+    "scopeReferences": [
+      "Cell biology",
+      "Biology: multicellular organisms",
+      "Biology: life on Earth",
+      "Apparatus and techniques where relevant"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed scope, apparatus/technique coverage and depth require review against the current specification and course support notes."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Biology, June 2026 version 5.0."
+  ],
+  "apparatusAndTechniques": [
+    "Water bath, test tubes, pipettes and stopwatch: measure enzyme activity while controlling temperature, pH and substrate concentration."
+  ]
+}

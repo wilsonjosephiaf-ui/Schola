@@ -1,0 +1,227 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Biology",
+  "topicId": "biology-cell-structure",
+  "topicTitle": "Cell structure",
+  "contentId": "n5-biology-cell-structure-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Biology course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Compare typical plant, animal, fungal and bacterial cells.",
+    "Identify key cell structures and relate each structure to its function.",
+    "Explain the organisation of cells into tissues, organs and organ systems."
+  ],
+  "prerequisiteKnowledge": [
+    "Use accurate biological vocabulary.",
+    "Understand that biological processes involve structures, substances and changes.",
+    "Read diagrams, data and question command words carefully."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Nucleus",
+      "definition": "Contains genetic material and controls cell activities."
+    },
+    {
+      "term": "Mitochondrion",
+      "definition": "Site where aerobic respiration releases energy for ATP production."
+    },
+    {
+      "term": "Ribosome",
+      "definition": "Site of protein synthesis."
+    },
+    {
+      "term": "Chloroplast",
+      "definition": "Contains chlorophyll and is the site of photosynthesis."
+    },
+    {
+      "term": "Plasmid",
+      "definition": "Small circular DNA molecule found in many bacteria."
+    },
+    {
+      "term": "Ultrastructure",
+      "definition": "The detailed internal structure of a cell."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Common cell structures",
+      "body": "The cell membrane controls movement of substances into and out of the cell. Cytoplasm is where many chemical reactions occur. The nucleus contains chromosomes made of DNA. Ribosomes make proteins. Mitochondria are associated with aerobic respiration. Plant cells also have a cellulose cell wall, a large permanent vacuole and, in photosynthetic tissues, chloroplasts."
+    },
+    {
+      "heading": "Comparing cell types",
+      "body": "Animal cells have a membrane, cytoplasm, nucleus, mitochondria and ribosomes. Typical plant cells also have a cellulose wall, large vacuole and chloroplasts in photosynthetic cells. Fungal cells have a cell wall made of chitin and may have vacuoles; they do not have chloroplasts. Bacterial cells are prokaryotic: they have no nucleus or membrane-bound organelles; DNA is in the cytoplasm and may include plasmids."
+    },
+    {
+      "heading": "Cell walls and support",
+      "body": "Plant cell walls are made of cellulose. Fungal cell walls contain chitin, while bacterial cell walls contain different materials. A cell wall supports and protects the cell and helps maintain its shape. The cell membrane remains inside the wall and controls exchange."
+    },
+    {
+      "heading": "Levels of organisation",
+      "body": "In multicellular organisms, specialised cells carry out particular functions. Similar cells form tissues; tissues combine to form organs; organs work together in organ systems. Organ systems together make the organism. Specialisation allows different tasks to be carried out efficiently."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Identify a cell type with a cell wall, chloroplasts and a large vacuole.",
+      "steps": [
+        "A cell wall and large vacuole are characteristic of plant cells.",
+        "Chloroplasts indicate that the cell can carry out photosynthesis.",
+        "The cell is a typical photosynthetic plant cell."
+      ],
+      "answer": "The cell is a typical photosynthetic plant cell.",
+      "check": "A fungal cell has a wall but does not have chloroplasts."
+    },
+    {
+      "prompt": "Explain why a muscle cell contains many mitochondria.",
+      "steps": [
+        "Muscle cells need energy for repeated contraction.",
+        "Mitochondria are associated with aerobic respiration.",
+        "Many mitochondria support a high rate of ATP production."
+      ],
+      "answer": "Many mitochondria support a high rate of ATP production.",
+      "check": "Link the organelle to the cell’s energy demand."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Assuming every plant cell contains chloroplasts.",
+      "correction": "Chloroplasts occur in photosynthetic plant cells; many plant cells, such as root cells, do not contain them."
+    },
+    {
+      "mistake": "Calling bacteria cells animal cells because they have a membrane.",
+      "correction": "Bacteria are prokaryotes and lack a nucleus and membrane-bound organelles."
+    },
+    {
+      "mistake": "Confusing cell wall with cell membrane.",
+      "correction": "The wall provides support; the membrane controls movement of substances."
+    },
+    {
+      "mistake": "Mixing up tissue and organ.",
+      "correction": "A tissue is a group of similar cells; an organ contains different tissues working together."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Where is most cellular DNA found in a typical animal cell?",
+      "back": "Nucleus."
+    },
+    {
+      "front": "What is the function of ribosomes?",
+      "back": "Protein synthesis."
+    },
+    {
+      "front": "What is the plant cell wall made from?",
+      "back": "Cellulose."
+    },
+    {
+      "front": "Which cell type has plasmids and no nucleus?",
+      "back": "Bacterial cell."
+    },
+    {
+      "front": "Order levels of organisation.",
+      "back": "Cells → tissues → organs → organ systems."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "biology-cell-structure-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Which structure is the main site of protein synthesis?",
+      "expectedAnswer": "Ribosome",
+      "hint": "Ribosomes assemble amino acids into proteins.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Ribosomes assemble amino acids into proteins."
+    },
+    {
+      "id": "biology-cell-structure-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State two structures found in a typical plant cell but not a typical animal cell.",
+      "expectedAnswer": "Cellulose cell wall and large permanent vacuole (chloroplasts in photosynthetic cells).",
+      "hint": "Compare the standard structures; award credit for any two valid differences.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Compare the standard structures; award credit for any two valid differences."
+    },
+    {
+      "id": "biology-cell-structure-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why a bacterial cell is described as prokaryotic.",
+      "expectedAnswer": "It has no nucleus; its DNA is in the cytoplasm and it lacks membrane-bound organelles.",
+      "hint": "Contrast its DNA location and internal organisation with a eukaryotic cell.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Contrast its DNA location and internal organisation with a eukaryotic cell."
+    },
+    {
+      "id": "biology-cell-structure-q4-v1",
+      "type": "short-answer",
+      "marks": 3,
+      "question": "Describe the levels of organisation from cell to organ system.",
+      "expectedAnswer": "Cells form tissues; tissues form organs; organs work together in organ systems.",
+      "hint": "Give the sequence and explain each level briefly.",
+      "markingGuidance": "Award up to 3 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Give the sequence and explain each level briefly."
+    },
+    {
+      "id": "biology-cell-structure-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which structure is found in bacterial cells and may carry additional genes?",
+      "options": [
+        "Plasmid",
+        "Chloroplast",
+        "Nucleus",
+        "Large permanent vacuole"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Plasmid",
+      "hint": "Think of small circular DNA in bacteria.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "A plasmid is a small circular DNA molecule found in many bacteria."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key terms and process sequence, then answer one question without help. Explain the biological reason for each step and check your answer against the evidence.",
+  "curriculumAlignment": {
+    "specification": "National 5 Biology, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/foi-26-27-178-2026-06-n5-course-spec-biology.pdf",
+    "pageReferences": [
+      5
+    ],
+    "scopeReferences": [
+      "Cell biology",
+      "Biology: multicellular organisms",
+      "Biology: life on Earth",
+      "Apparatus and techniques where relevant"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed scope, apparatus/technique coverage and depth require review against the current specification and course support notes."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Biology, June 2026 version 5.0."
+  ],
+  "apparatusAndTechniques": [
+    "Microscope and prepared slides: observe and compare cell structures."
+  ]
+}

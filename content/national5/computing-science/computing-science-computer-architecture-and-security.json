@@ -1,0 +1,218 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Computing Science",
+  "topicId": "computing-science-computer-architecture-and-security",
+  "topicTitle": "Computer architecture and security",
+  "contentId": "n5-computing-science-computer-architecture-and-security-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to the National 5 Computing Science course specification, May 2023 version 3.0, and January 2026 course-support mapping version 4. Qualified Computing Science teacher review remains required."
+  },
+  "learningObjectives": [
+    "Describe the roles of CPU components and buses.",
+    "Explain memory addressing and the fetch-decode-execute cycle.",
+    "Compare compilers and interpreters.",
+    "Describe firewalls, encryption and energy-saving measures."
+  ],
+  "prerequisiteKnowledge": [
+    "Use precise computing terminology.",
+    "Trace program statements in execution order.",
+    "Follow safe and responsible computing practices."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "ALU",
+      "definition": "The arithmetic logic unit performs arithmetic and logical operations."
+    },
+    {
+      "term": "Control unit",
+      "definition": "Coordinates and controls the operations of the processor."
+    },
+    {
+      "term": "Register",
+      "definition": "A small, fast storage location inside the CPU."
+    },
+    {
+      "term": "Bus",
+      "definition": "A communication pathway carrying data, addresses or control signals."
+    },
+    {
+      "term": "Firewall",
+      "definition": "A security system that monitors and filters network traffic."
+    },
+    {
+      "term": "Encryption",
+      "definition": "Transforming readable data into coded data using a key."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "CPU components",
+      "body": "The processor contains the ALU, control unit and registers. The ALU performs arithmetic and logic operations. The control unit coordinates instruction execution. Registers hold small amounts of data or instructions temporarily, such as the current instruction or memory address."
+    },
+    {
+      "heading": "Memory and buses",
+      "body": "Each memory location has a unique address. The address bus carries the address of the location being accessed. The data bus carries data between the CPU and memory. The control bus carries control signals. During the fetch-decode-execute cycle, an instruction is fetched from memory, decoded and then executed."
+    },
+    {
+      "heading": "Compilers and interpreters",
+      "body": "A compiler translates a program into machine code before execution, often producing an executable file. An interpreter translates and executes code statement by statement. Both allow high-level language programs to be run by a processor that executes machine instructions."
+    },
+    {
+      "heading": "Security and environmental impact",
+      "body": "A firewall monitors incoming and outgoing network traffic and applies rules to block unauthorised access. Encryption makes intercepted data unreadable without the correct key. Energy use can be reduced through monitor power settings, automatic power-down and avoiding unnecessary standby or always-on operation."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Match CPU components to tasks.",
+      "steps": [
+        "The ALU performs arithmetic and logical operations.",
+        "The control unit directs the sequence of operations.",
+        "Registers hold data, addresses or instructions temporarily."
+      ],
+      "answer": "Registers hold data, addresses or instructions temporarily.",
+      "check": "Each component has a distinct role in instruction processing."
+    },
+    {
+      "prompt": "Explain how a firewall protects a network.",
+      "steps": [
+        "It monitors network traffic entering and leaving the system.",
+        "It applies security rules to decide which traffic is allowed or blocked.",
+        "It can prevent unauthorised connections while allowing legitimate traffic."
+      ],
+      "answer": "It can prevent unauthorised connections while allowing legitimate traffic.",
+      "check": "A firewall filters traffic; it does not replace all other security measures."
+    }
+  ],
+  "codeExamples": [],
+  "commonMistakes": [
+    {
+      "mistake": "Calling the data bus the address bus.",
+      "correction": "Address bus carries addresses; data bus carries data."
+    },
+    {
+      "mistake": "Saying the ALU fetches instructions.",
+      "correction": "The control unit coordinates the fetch-decode-execute cycle; the ALU processes arithmetic/logic."
+    },
+    {
+      "mistake": "Saying encryption prevents all cyber attacks.",
+      "correction": "Encryption protects confidentiality but does not stop every attack."
+    },
+    {
+      "mistake": "Confusing compiler and interpreter.",
+      "correction": "A compiler translates before execution; an interpreter processes statements during execution."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What does the ALU do?",
+      "back": "Arithmetic and logical operations."
+    },
+    {
+      "front": "What does the address bus carry?",
+      "back": "Memory addresses."
+    },
+    {
+      "front": "What does a firewall do?",
+      "back": "Monitors and filters network traffic."
+    },
+    {
+      "front": "What does encryption do?",
+      "back": "Transforms readable data into coded data using a key."
+    },
+    {
+      "front": "What are the three stages of the instruction cycle?",
+      "back": "Fetch, decode and execute."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "computing-science-computer-architecture-and-security-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "State the function of the control unit.",
+      "expectedAnswer": "Coordinates and controls processor operations.",
+      "hint": "Describe control/coordination.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Describe control/coordination."
+    },
+    {
+      "id": "computing-science-computer-architecture-and-security-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain the difference between the data bus and address bus.",
+      "expectedAnswer": "The data bus carries data; the address bus carries the address of a memory location.",
+      "hint": "Correctly distinguish both buses.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Correctly distinguish both buses."
+    },
+    {
+      "id": "computing-science-computer-architecture-and-security-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Give two ways to reduce energy use by computer systems.",
+      "expectedAnswer": "Use monitor power settings and power-down settings; avoid leaving systems on standby unnecessarily.",
+      "hint": "Any two valid measures.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Any two valid measures."
+    },
+    {
+      "id": "computing-science-computer-architecture-and-security-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which CPU component performs arithmetic and logical operations?",
+      "options": [
+        "ALU",
+        "Control unit",
+        "Address bus",
+        "Hard drive"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "ALU",
+      "hint": "Its full name identifies the task.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "The ALU performs arithmetic and logic operations."
+    }
+  ],
+  "revisionPrompt": "Practise by tracing an algorithm, explaining a design choice or writing a short code/query fragment. Check syntax, data types, test cases, expected output and the requirements of the problem.",
+  "curriculumAlignment": {
+    "specification": "National 5 Computing Science Course Specification, May 2023 version 3.0; course support mapping January 2026 version 4",
+    "specificationEdition": "May 2023 version 3.0; support mapping January 2026 version 4",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/56919.html",
+    "pageReferences": [
+      9
+    ],
+    "scopeReferences": [
+      "Software design and development",
+      "Computer systems",
+      "Database design and development",
+      "Web design and development"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 4,
+    "flashcardCount": 5,
+    "codeExampleCount": 0,
+    "limitations": [
+      "Original Schola learning and practice content, not official past-paper questions or marking instructions.",
+      "Code examples are instructional snippets and have not been executed as a complete production application.",
+      "Topic-level mapping is provisional and requires teacher review against the current specification and support mapping."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, code snippets, flashcards and questions authored for Schola.",
+    "Specification source: National 5 Computing Science Course Specification, May 2023 version 3.0; course-support mapping January 2026 version 4."
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Biology",
+  "topicId": "biology-variation-and-inheritance",
+  "topicTitle": "Variation and inheritance",
+  "contentId": "n5-biology-variation-and-inheritance-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Biology course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Compare discrete and continuous variation.",
+    "Use genetic vocabulary accurately.",
+    "Complete simple monohybrid crosses from parental to F₂ generations.",
+    "Explain why observed offspring ratios may differ from predictions."
+  ],
+  "prerequisiteKnowledge": [
+    "Use accurate biological vocabulary.",
+    "Understand that biological processes involve structures, substances and changes.",
+    "Read diagrams, data and question command words carefully."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Gene",
+      "definition": "A section of DNA that codes for a protein."
+    },
+    {
+      "term": "Allele",
+      "definition": "An alternative form of a gene."
+    },
+    {
+      "term": "Genotype",
+      "definition": "The alleles an organism has for a gene."
+    },
+    {
+      "term": "Phenotype",
+      "definition": "The observable characteristics of an organism."
+    },
+    {
+      "term": "Homozygous",
+      "definition": "Having two identical alleles for a gene."
+    },
+    {
+      "term": "Heterozygous",
+      "definition": "Having two different alleles for a gene."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Types of variation",
+      "body": "Discrete variation has distinct categories with no intermediate forms and is commonly associated with a single gene, such as a particular inherited trait. Continuous variation shows a range of values, such as height, and is often influenced by several genes and environmental factors."
+    },
+    {
+      "heading": "Inheritance vocabulary",
+      "body": "A gene is a section of DNA; an allele is an alternative form of a gene. Genotype describes the alleles an organism carries. Phenotype describes the observable characteristic. Dominant alleles are expressed in a heterozygote; recessive alleles are expressed only when no dominant allele is present. Homozygous means two identical alleles; heterozygous means two different alleles."
+    },
+    {
+      "heading": "Monohybrid crosses",
+      "body": "A monohybrid cross follows inheritance of one gene. Use a letter to represent alleles, with a capital letter for a dominant allele and lower case for a recessive allele. Show parental (P) genotypes, gametes, F₁ offspring and, where required, an F₁ × F₁ cross to predict F₂ genotypes and phenotypes."
+    },
+    {
+      "heading": "Predicted and observed ratios",
+      "body": "A Punnett square predicts probabilities, not guaranteed numbers. Small sample sizes, chance, unequal survival or reproductive success and environmental influences can cause observed phenotype ratios to differ from predicted ratios. Larger samples often produce results closer to expected probabilities."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Cross two heterozygous plants, Tt × Tt, where T is dominant.",
+      "steps": [
+        "Each parent can produce gametes T or t.",
+        "The combinations are TT, Tt, Tt and tt.",
+        "Genotype ratio = 1 TT : 2 Tt : 1 tt; phenotype ratio = 3 dominant : 1 recessive."
+      ],
+      "answer": "Genotype ratio = 1 TT : 2 Tt : 1 tt; phenotype ratio = 3 dominant : 1 recessive.",
+      "check": "The recessive phenotype appears only in tt offspring."
+    },
+    {
+      "prompt": "A family has 3 dominant-phenotype offspring and 1 recessive-phenotype offspring. Explain the likely ratio.",
+      "steps": [
+        "A heterozygous monohybrid cross can produce three dominant genotypes for each recessive genotype.",
+        "The expected phenotype ratio is 3:1.",
+        "The observed result is consistent with this prediction but does not prove the parental genotypes by itself."
+      ],
+      "answer": "The observed result is consistent with this prediction but does not prove the parental genotypes by itself.",
+      "check": "Observed ratios are affected by chance and sample size."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Using phenotype when the question asks for genotype.",
+      "correction": "Genotype is the allele combination; phenotype is the observable trait."
+    },
+    {
+      "mistake": "Using two capital letters for a recessive genotype.",
+      "correction": "A recessive phenotype requires two recessive alleles, for example tt."
+    },
+    {
+      "mistake": "Treating a 3:1 ratio as guaranteed.",
+      "correction": "It is a probability prediction; actual offspring numbers can vary."
+    },
+    {
+      "mistake": "Calling height discrete variation.",
+      "correction": "Height is continuous because it varies across a range."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is an allele?",
+      "back": "An alternative form of a gene."
+    },
+    {
+      "front": "What is genotype?",
+      "back": "The alleles an organism carries."
+    },
+    {
+      "front": "What is phenotype?",
+      "back": "The observable characteristic."
+    },
+    {
+      "front": "What does heterozygous mean?",
+      "back": "Two different alleles."
+    },
+    {
+      "front": "Expected phenotype ratio for Tt × Tt with complete dominance?",
+      "back": "3 dominant : 1 recessive."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "biology-variation-and-inheritance-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Distinguish discrete from continuous variation.",
+      "expectedAnswer": "Discrete has separate categories; continuous shows a range of values.",
+      "hint": "Give a clear difference and an example if possible.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Give a clear difference and an example if possible."
+    },
+    {
+      "id": "biology-variation-and-inheritance-q2-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "What genotype is heterozygous?",
+      "expectedAnswer": "Two different alleles, for example Tt.",
+      "hint": "State the definition or a valid example.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "State the definition or a valid example."
+    },
+    {
+      "id": "biology-variation-and-inheritance-q3-v1",
+      "type": "short-answer",
+      "marks": 3,
+      "question": "For Aa × Aa, give the genotype and phenotype ratios if A is dominant.",
+      "expectedAnswer": "Genotype 1 AA : 2 Aa : 1 aa; phenotype 3 dominant : 1 recessive.",
+      "hint": "Show the four combinations and count each outcome.",
+      "markingGuidance": "Award up to 3 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Show the four combinations and count each outcome."
+    },
+    {
+      "id": "biology-variation-and-inheritance-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Give two reasons observed offspring ratios may differ from predicted ratios.",
+      "expectedAnswer": "Chance/small sample size; unequal survival or reproductive success; environmental effects.",
+      "hint": "Any two valid reasons.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Any two valid reasons."
+    },
+    {
+      "id": "biology-variation-and-inheritance-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which term describes the alleles an organism carries?",
+      "options": [
+        "Genotype",
+        "Phenotype",
+        "Species",
+        "Niche"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Genotype",
+      "hint": "It refers to the genetic combination.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Genotype describes the alleles an organism carries."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key terms and process sequence, then answer one question without help. Explain the biological reason for each step and check your answer against the evidence.",
+  "curriculumAlignment": {
+    "specification": "National 5 Biology, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/foi-26-27-178-2026-06-n5-course-spec-biology.pdf",
+    "pageReferences": [
+      8
+    ],
+    "scopeReferences": [
+      "Cell biology",
+      "Biology: multicellular organisms",
+      "Biology: life on Earth",
+      "Apparatus and techniques where relevant"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed scope, apparatus/technique coverage and depth require review against the current specification and course support notes."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Biology, June 2026 version 5.0."
+  ]
+}

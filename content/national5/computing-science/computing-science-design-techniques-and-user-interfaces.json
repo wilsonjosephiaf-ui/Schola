@@ -1,0 +1,219 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Computing Science",
+  "topicId": "computing-science-design-techniques-and-user-interfaces",
+  "topicTitle": "Design techniques and user interfaces",
+  "contentId": "n5-computing-science-design-techniques-and-user-interfaces-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to the National 5 Computing Science course specification, May 2023 version 3.0, and January 2026 course-support mapping version 4. Qualified Computing Science teacher review remains required."
+  },
+  "learningObjectives": [
+    "Read and interpret structure diagrams, flowcharts and pseudocode.",
+    "Use one design technique to describe an algorithm.",
+    "Design a user interface using input and output requirements.",
+    "Explain how a wireframe supports usability."
+  ],
+  "prerequisiteKnowledge": [
+    "Use precise computing terminology.",
+    "Trace program statements in execution order.",
+    "Follow safe and responsible computing practices."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Algorithm",
+      "definition": "A finite sequence of steps for solving a problem."
+    },
+    {
+      "term": "Pseudocode",
+      "definition": "A structured, language-independent way to describe an algorithm."
+    },
+    {
+      "term": "Flowchart",
+      "definition": "A diagram using standard symbols and arrows to show program logic."
+    },
+    {
+      "term": "Structure diagram",
+      "definition": "A diagram showing how a problem is broken into smaller modules."
+    },
+    {
+      "term": "Wireframe",
+      "definition": "A low-detail layout showing interface structure and content placement."
+    },
+    {
+      "term": "Usability",
+      "definition": "How easily and effectively a user can operate a system."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Choosing a design technique",
+      "body": "Pseudocode describes steps using structured statements. A flowchart shows the sequence and decisions with symbols and arrows. A structure diagram breaks a large problem into smaller modules. Choose the technique that communicates the solution clearly."
+    },
+    {
+      "heading": "Flowchart conventions",
+      "body": "An oval represents start/end, a parallelogram represents input/output, a rectangle represents a process and a diamond represents a decision. Arrows show control flow. A decision normally has labelled branches such as Yes/No."
+    },
+    {
+      "heading": "Structure and decomposition",
+      "body": "Decomposition divides a complex problem into manageable sub-problems or modules. Each module has a clear purpose and can be designed, implemented and tested separately. A structure diagram shows the relationship between the main program and its modules."
+    },
+    {
+      "heading": "User-interface wireframes",
+      "body": "A wireframe shows where inputs, outputs, buttons, labels and navigation will appear. It should reflect user requirements, use clear labels and maintain a consistent layout. A low-fidelity prototype can be reviewed with users before full implementation."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Design a simple algorithm to calculate the total cost of three items.",
+      "steps": [
+        "Input the price of item 1, item 2 and item 3.",
+        "Calculate total = price1 + price2 + price3.",
+        "Output total."
+      ],
+      "answer": "Output total.",
+      "check": "The algorithm has three inputs, one calculation and one output."
+    },
+    {
+      "prompt": "Describe a wireframe for a booking form.",
+      "steps": [
+        "Place a clear page title at the top.",
+        "Include labelled input fields for date, time and contact details.",
+        "Add a visible submit button and a confirmation area.",
+        "Use consistent spacing and an error-message area."
+      ],
+      "answer": "Use consistent spacing and an error-message area.",
+      "check": "The wireframe shows input and output elements before the page is coded."
+    }
+  ],
+  "codeExamples": [],
+  "commonMistakes": [
+    {
+      "mistake": "Using a flowchart diamond for a calculation.",
+      "correction": "Use a rectangle for a process; a diamond is for a decision."
+    },
+    {
+      "mistake": "Designing an interface without considering users.",
+      "correction": "Base layout and input/output choices on end-user requirements."
+    },
+    {
+      "mistake": "Putting every task in one module.",
+      "correction": "Use decomposition to separate responsibilities."
+    },
+    {
+      "mistake": "Treating a wireframe as final visual design.",
+      "correction": "A wireframe is a low-fidelity layout used to plan structure."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Which flowchart symbol represents a decision?",
+      "back": "Diamond."
+    },
+    {
+      "front": "What does a structure diagram show?",
+      "back": "How a problem is decomposed into modules."
+    },
+    {
+      "front": "What is pseudocode?",
+      "back": "Structured, language-independent algorithm description."
+    },
+    {
+      "front": "What is a wireframe?",
+      "back": "A low-detail interface layout."
+    },
+    {
+      "front": "Why use decomposition?",
+      "back": "To break a complex problem into manageable modules."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "computing-science-design-techniques-and-user-interfaces-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Name the flowchart symbols for input/output and decision.",
+      "expectedAnswer": "Parallelogram for input/output; diamond for decision.",
+      "hint": "Both correctly matched.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Both correctly matched."
+    },
+    {
+      "id": "computing-science-design-techniques-and-user-interfaces-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State two features of an effective booking-form wireframe.",
+      "expectedAnswer": "Clearly labelled fields and visible submit/confirmation controls (or consistent layout/navigation).",
+      "hint": "Any two relevant interface features.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Any two relevant interface features."
+    },
+    {
+      "id": "computing-science-design-techniques-and-user-interfaces-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain one benefit of decomposition.",
+      "expectedAnswer": "It breaks a complex problem into smaller modules that are easier to design, implement and test.",
+      "hint": "Mention manageable modules and a benefit.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Mention manageable modules and a benefit."
+    },
+    {
+      "id": "computing-science-design-techniques-and-user-interfaces-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which flowchart symbol represents a decision?",
+      "options": [
+        "Diamond",
+        "Rectangle",
+        "Oval",
+        "Parallelogram"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Diamond",
+      "hint": "It normally has Yes/No branches.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "A diamond represents a decision."
+    }
+  ],
+  "revisionPrompt": "Practise by tracing an algorithm, explaining a design choice or writing a short code/query fragment. Check syntax, data types, test cases, expected output and the requirements of the problem.",
+  "curriculumAlignment": {
+    "specification": "National 5 Computing Science Course Specification, May 2023 version 3.0; course support mapping January 2026 version 4",
+    "specificationEdition": "May 2023 version 3.0; support mapping January 2026 version 4",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/56919.html",
+    "pageReferences": [
+      5
+    ],
+    "scopeReferences": [
+      "Software design and development",
+      "Computer systems",
+      "Database design and development",
+      "Web design and development"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 4,
+    "flashcardCount": 5,
+    "codeExampleCount": 0,
+    "limitations": [
+      "Original Schola learning and practice content, not official past-paper questions or marking instructions.",
+      "Code examples are instructional snippets and have not been executed as a complete production application.",
+      "Topic-level mapping is provisional and requires teacher review against the current specification and support mapping."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, code snippets, flashcards and questions authored for Schola.",
+    "Specification source: National 5 Computing Science Course Specification, May 2023 version 3.0; course-support mapping January 2026 version 4."
+  ]
+}

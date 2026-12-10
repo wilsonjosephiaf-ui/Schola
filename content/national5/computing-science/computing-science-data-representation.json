@@ -1,0 +1,219 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Computing Science",
+  "topicId": "computing-science-data-representation",
+  "topicTitle": "Data representation",
+  "contentId": "n5-computing-science-data-representation-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to the National 5 Computing Science course specification, May 2023 version 3.0, and January 2026 course-support mapping version 4. Qualified Computing Science teacher review remains required."
+  },
+  "learningObjectives": [
+    "Convert positive integers between binary and denary.",
+    "Explain floating-point representation using mantissa and exponent.",
+    "Describe 8-bit extended ASCII.",
+    "Compare vector and bit-mapped graphics."
+  ],
+  "prerequisiteKnowledge": [
+    "Use precise computing terminology.",
+    "Trace program statements in execution order.",
+    "Follow safe and responsible computing practices."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Binary",
+      "definition": "A base-2 number system using 0 and 1."
+    },
+    {
+      "term": "Denary",
+      "definition": "The base-10 number system."
+    },
+    {
+      "term": "Mantissa",
+      "definition": "The significant digits in a floating-point representation."
+    },
+    {
+      "term": "Exponent",
+      "definition": "The value that determines the scale of a floating-point number."
+    },
+    {
+      "term": "Resolution",
+      "definition": "The number of pixels used to represent a bitmap image."
+    },
+    {
+      "term": "Colour depth",
+      "definition": "The number of bits used to represent the colour of each pixel."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Binary and denary",
+      "body": "Binary is base 2 and uses place values 1, 2, 4, 8, 16, 32, 64 and 128 in an 8-bit positive integer. To convert binary to denary, add the place values where a 1 appears. To convert denary to binary, express the value as a sum of powers of two."
+    },
+    {
+      "heading": "Floating point",
+      "body": "A positive real number can be represented using a mantissa and exponent. The mantissa stores significant digits and the exponent stores the scale. Limited bits can cause rounding and range limitations. Increasing mantissa length improves precision; increasing exponent length increases the range."
+    },
+    {
+      "heading": "Character representation",
+      "body": "Extended ASCII uses 8 bits to represent a character code, allowing up to 256 code values. Each character is stored as a binary number. Unicode supports a much wider range of characters and symbols than a single 8-bit character set."
+    },
+    {
+      "heading": "Graphics representation",
+      "body": "Vector graphics represent objects such as lines, rectangles, ellipses and polygons using coordinates, fill colour and line colour. Bitmap graphics store pixels in a grid. Bitmap file size is affected by resolution and colour depth. Vector graphics can be scaled without pixelation for supported objects; bitmap images can lose quality when enlarged."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Convert binary 00001101 to denary.",
+      "steps": [
+        "Place values are 8, 4, 2 and 1 for the final four bits.",
+        "The 8, 4 and 1 positions are set.",
+        "8 + 4 + 1 = 13."
+      ],
+      "answer": "8 + 4 + 1 = 13.",
+      "check": "00001101₂ = 13₁₀."
+    },
+    {
+      "prompt": "Calculate the uncompressed bitmap data size for 100 pixels at 8 bits per pixel.",
+      "steps": [
+        "Data bits = number of pixels × colour depth.",
+        "100 × 8 = 800 bits.",
+        "800 ÷ 8 = 100 bytes."
+      ],
+      "answer": "800 ÷ 8 = 100 bytes.",
+      "check": "The pixel data is 100 bytes, excluding file headers and metadata."
+    }
+  ],
+  "codeExamples": [],
+  "commonMistakes": [
+    {
+      "mistake": "Reading binary place values from right to left incorrectly.",
+      "correction": "The rightmost bit has value 1 and values double moving left."
+    },
+    {
+      "mistake": "Confusing mantissa and exponent.",
+      "correction": "Mantissa stores significant digits; exponent scales the value."
+    },
+    {
+      "mistake": "Saying vector graphics are made of pixels.",
+      "correction": "Vector graphics use mathematical objects; bitmap graphics use pixels."
+    },
+    {
+      "mistake": "Ignoring colour depth in bitmap size.",
+      "correction": "More bits per pixel increase the uncompressed data size."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What base is binary?",
+      "back": "Base 2."
+    },
+    {
+      "front": "What does the mantissa store?",
+      "back": "Significant digits."
+    },
+    {
+      "front": "What does the exponent determine?",
+      "back": "The scale of the floating-point value."
+    },
+    {
+      "front": "How many bits are in extended ASCII?",
+      "back": "8 bits."
+    },
+    {
+      "front": "What is bitmap resolution?",
+      "back": "The number of pixels in the image."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "computing-science-data-representation-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Convert 00001010₂ to denary.",
+      "expectedAnswer": "10",
+      "hint": "8 + 2 = 10.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "8 + 2 = 10."
+    },
+    {
+      "id": "computing-science-data-representation-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "How many bytes are needed for 200 pixels at 4 bits per pixel?",
+      "expectedAnswer": "100 bytes",
+      "hint": "200×4=800 bits; 800÷8=100 bytes.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "200×4=800 bits; 800÷8=100 bytes."
+    },
+    {
+      "id": "computing-science-data-representation-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State one difference between vector and bitmap graphics.",
+      "expectedAnswer": "Vector uses mathematical objects; bitmap uses a grid of pixels.",
+      "hint": "Describe the representation difference.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Describe the representation difference."
+    },
+    {
+      "id": "computing-science-data-representation-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which representation stores an image as a grid of pixels?",
+      "options": [
+        "Bitmap",
+        "Vector",
+        "Audio waveform",
+        "Text encoding"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Bitmap",
+      "hint": "Each pixel has a colour value.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Bitmap graphics store images as pixels."
+    }
+  ],
+  "revisionPrompt": "Practise by tracing an algorithm, explaining a design choice or writing a short code/query fragment. Check syntax, data types, test cases, expected output and the requirements of the problem.",
+  "curriculumAlignment": {
+    "specification": "National 5 Computing Science Course Specification, May 2023 version 3.0; course support mapping January 2026 version 4",
+    "specificationEdition": "May 2023 version 3.0; support mapping January 2026 version 4",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/56919.html",
+    "pageReferences": [
+      8,
+      9
+    ],
+    "scopeReferences": [
+      "Software design and development",
+      "Computer systems",
+      "Database design and development",
+      "Web design and development"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 4,
+    "flashcardCount": 5,
+    "codeExampleCount": 0,
+    "limitations": [
+      "Original Schola learning and practice content, not official past-paper questions or marking instructions.",
+      "Code examples are instructional snippets and have not been executed as a complete production application.",
+      "Topic-level mapping is provisional and requires teacher review against the current specification and support mapping."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, code snippets, flashcards and questions authored for Schola.",
+    "Specification source: National 5 Computing Science Course Specification, May 2023 version 3.0; course-support mapping January 2026 version 4."
+  ]
+}

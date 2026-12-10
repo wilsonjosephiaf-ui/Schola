@@ -1,0 +1,227 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Biology",
+  "topicId": "biology-transport-across-cell-membranes",
+  "topicTitle": "Transport across cell membranes",
+  "contentId": "n5-biology-transport-across-cell-membranes-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Biology course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Describe the selectively permeable cell membrane.",
+    "Compare diffusion, osmosis and active transport.",
+    "Predict how animal and plant cells respond to different solution concentrations."
+  ],
+  "prerequisiteKnowledge": [
+    "Use accurate biological vocabulary.",
+    "Understand that biological processes involve structures, substances and changes.",
+    "Read diagrams, data and question command words carefully."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Selectively permeable",
+      "definition": "Allows some substances to cross but restricts others."
+    },
+    {
+      "term": "Diffusion",
+      "definition": "Net movement of particles from higher to lower concentration."
+    },
+    {
+      "term": "Osmosis",
+      "definition": "Net movement of water through a selectively permeable membrane from higher to lower water concentration."
+    },
+    {
+      "term": "Active transport",
+      "definition": "Movement of substances against a concentration gradient using energy."
+    },
+    {
+      "term": "Turgid",
+      "definition": "A plant cell swollen with water and firm because of pressure against the cell wall."
+    },
+    {
+      "term": "Plasmolysed",
+      "definition": "A plant cell whose membrane has pulled away from the cell wall after water loss."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Cell membrane structure",
+      "body": "The cell membrane is made mainly of a phospholipid bilayer with proteins. It is selectively permeable, so some substances cross more readily than others. Membrane proteins can form channels or act as carriers. The membrane helps maintain the internal conditions needed for cell reactions."
+    },
+    {
+      "heading": "Diffusion and osmosis",
+      "body": "Diffusion is the net movement of particles down a concentration gradient, from higher concentration to lower concentration. Osmosis is the net movement of water molecules through a selectively permeable membrane from a region of higher water concentration to lower water concentration. Both are passive processes and do not require cellular energy."
+    },
+    {
+      "heading": "Active transport",
+      "body": "Active transport moves substances against a concentration gradient, from lower to higher concentration. It requires energy and uses membrane proteins. Cells use it when they need to absorb or retain substances even when the concentration gradient does not favour movement."
+    },
+    {
+      "heading": "Effects on cells",
+      "body": "An animal cell in a very dilute solution may gain water and burst; in a concentrated solution it loses water and shrinks. A plant cell gaining water becomes turgid because the cell wall resists expansion. If a plant cell loses water, the membrane may pull away from the wall and the cell becomes plasmolysed. The direction of water movement depends on relative water concentrations."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "A plant cell is placed in a dilute solution. Predict the change.",
+      "steps": [
+        "The solution has a higher water concentration than the cell contents.",
+        "Water moves into the cell by osmosis through the selectively permeable membrane.",
+        "The vacuole expands and the cell becomes turgid; the wall resists further expansion."
+      ],
+      "answer": "The vacuole expands and the cell becomes turgid; the wall resists further expansion.",
+      "check": "The cell wall helps prevent a plant cell from bursting."
+    },
+    {
+      "prompt": "Explain why root hair cells use active transport to absorb some mineral ions.",
+      "steps": [
+        "Mineral ions may be at a lower concentration in the soil than inside the root hair cell.",
+        "Movement into the cell is against the concentration gradient.",
+        "Energy is required and membrane carrier proteins move the ions."
+      ],
+      "answer": "Energy is required and membrane carrier proteins move the ions.",
+      "check": "Active transport allows uptake even when diffusion would move ions in the opposite direction."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Describing osmosis as movement of solute.",
+      "correction": "Osmosis is the movement of water molecules through a selectively permeable membrane."
+    },
+    {
+      "mistake": "Saying diffusion requires energy.",
+      "correction": "Diffusion is passive; active transport requires energy."
+    },
+    {
+      "mistake": "Assuming water always moves into cells.",
+      "correction": "Water moves down its water concentration gradient; direction depends on the surrounding solution."
+    },
+    {
+      "mistake": "Saying plant cells burst when turgid.",
+      "correction": "The cellulose wall resists expansion and helps prevent bursting."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Does diffusion require energy?",
+      "back": "No; it is passive."
+    },
+    {
+      "front": "What moves during osmosis?",
+      "back": "Water molecules."
+    },
+    {
+      "front": "What is active transport against?",
+      "back": "The concentration gradient."
+    },
+    {
+      "front": "What happens to an animal cell in a concentrated solution?",
+      "back": "It loses water and shrinks."
+    },
+    {
+      "front": "What is a turgid plant cell?",
+      "back": "A water-filled firm cell pressing against its cell wall."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "biology-transport-across-cell-membranes-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Which process moves particles down a concentration gradient without energy?",
+      "expectedAnswer": "Diffusion",
+      "hint": "Diffusion is passive movement from high to low concentration.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Diffusion is passive movement from high to low concentration."
+    },
+    {
+      "id": "biology-transport-across-cell-membranes-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain osmosis in one complete sentence.",
+      "expectedAnswer": "Net movement of water through a selectively permeable membrane from higher to lower water concentration.",
+      "hint": "Include water, membrane and direction of movement.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Include water, membrane and direction of movement."
+    },
+    {
+      "id": "biology-transport-across-cell-membranes-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "A plant cell is placed in a concentrated sugar solution. Describe what happens.",
+      "expectedAnswer": "Water leaves by osmosis; the vacuole shrinks and the cell may become plasmolysed.",
+      "hint": "Water moves towards the lower water concentration outside the cell.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Water moves towards the lower water concentration outside the cell."
+    },
+    {
+      "id": "biology-transport-across-cell-membranes-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why active transport needs energy.",
+      "expectedAnswer": "It moves substances against the concentration gradient using membrane proteins.",
+      "hint": "Movement against the gradient does not occur by passive diffusion.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Movement against the gradient does not occur by passive diffusion."
+    },
+    {
+      "id": "biology-transport-across-cell-membranes-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which transport process moves ions against their concentration gradient?",
+      "options": [
+        "Active transport",
+        "Diffusion",
+        "Osmosis",
+        "Evaporation"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Active transport",
+      "hint": "Look for the process that needs energy.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Active transport uses energy to move substances against a concentration gradient."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key terms and process sequence, then answer one question without help. Explain the biological reason for each step and check your answer against the evidence.",
+  "curriculumAlignment": {
+    "specification": "National 5 Biology, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/foi-26-27-178-2026-06-n5-course-spec-biology.pdf",
+    "pageReferences": [
+      5
+    ],
+    "scopeReferences": [
+      "Cell biology",
+      "Biology: multicellular organisms",
+      "Biology: life on Earth",
+      "Apparatus and techniques where relevant"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed scope, apparatus/technique coverage and depth require review against the current specification and course support notes."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Biology, June 2026 version 5.0."
+  ],
+  "apparatusAndTechniques": [
+    "Beakers, pipettes and balance: investigate the effect of solution concentration on cell mass or appearance."
+  ]
+}

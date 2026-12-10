@@ -1,0 +1,240 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Biology",
+  "topicId": "biology-transport-in-animals-and-absorption",
+  "topicTitle": "Transport in animals and absorption",
+  "contentId": "n5-biology-transport-in-animals-and-absorption-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Biology course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Describe the components and functions of blood.",
+    "Explain how the heart and blood vessels support circulation.",
+    "Relate blood cell and vessel structure to function.",
+    "Explain how lungs and small intestine are adapted for absorption."
+  ],
+  "prerequisiteKnowledge": [
+    "Use accurate biological vocabulary.",
+    "Understand that biological processes involve structures, substances and changes.",
+    "Read diagrams, data and question command words carefully."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Plasma",
+      "definition": "The liquid component of blood that transports dissolved substances."
+    },
+    {
+      "term": "Haemoglobin",
+      "definition": "A protein in red blood cells that binds oxygen."
+    },
+    {
+      "term": "Phagocyte",
+      "definition": "A white blood cell that engulfs pathogens."
+    },
+    {
+      "term": "Lymphocyte",
+      "definition": "A white blood cell that can produce specific antibodies."
+    },
+    {
+      "term": "Alveolus",
+      "definition": "A small air sac in the lung where gas exchange occurs."
+    },
+    {
+      "term": "Villus",
+      "definition": "A projection in the small intestine that increases surface area for absorption."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Blood components",
+      "body": "Blood contains plasma, red blood cells and white blood cells. Plasma transports dissolved nutrients, hormones, carbon dioxide, urea and heat. Red blood cells contain haemoglobin, which binds oxygen. White blood cells defend the body against pathogens."
+    },
+    {
+      "heading": "Blood cells and immunity",
+      "body": "Red blood cells are biconcave, have no nucleus and contain haemoglobin, giving a large surface area and space for oxygen transport. Phagocytes engulf pathogens by phagocytosis. Lymphocytes produce antibodies that are specific to particular antigens on pathogens."
+    },
+    {
+      "heading": "Heart and vessels",
+      "body": "The heart has right and left atria and right and left ventricles. The right atrium receives deoxygenated blood from the vena cava; it passes through a valve to the right ventricle, which pumps it through the pulmonary artery to the lungs. Oxygenated blood returns by the pulmonary veins to the left atrium, passes through a valve to the left ventricle and is pumped through the aorta to the body. Valves prevent backflow. Coronary arteries supply the heart muscle. Arteries carry blood away from the heart under high pressure and have thick muscular walls. Veins return blood at lower pressure and have valves. Capillaries have thin walls and large networks for exchange."
+    },
+    {
+      "heading": "Absorption surfaces",
+      "body": "Alveoli in the lungs provide a large surface area, thin walls and a rich capillary supply for gas exchange. Villi in the small intestine provide a large surface area and thin walls. Capillaries absorb glucose and amino acids; lacteals absorb fatty acids and glycerol. These adaptations increase absorption efficiency."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Explain how red blood cells are adapted for oxygen transport.",
+      "steps": [
+        "Their biconcave shape gives a large surface area for gas exchange.",
+        "They contain haemoglobin, which binds oxygen to form oxyhaemoglobin.",
+        "They have no nucleus, leaving more space for haemoglobin."
+      ],
+      "answer": "They have no nucleus, leaving more space for haemoglobin.",
+      "check": "Structure supports efficient oxygen transport."
+    },
+    {
+      "prompt": "Compare arteries and veins.",
+      "steps": [
+        "Arteries carry blood away from the heart under high pressure and have thick muscular walls.",
+        "Veins carry blood back to the heart under lower pressure and have thinner walls and a wider lumen.",
+        "Veins contain valves to prevent backflow."
+      ],
+      "answer": "Veins contain valves to prevent backflow.",
+      "check": "Always describe direction relative to the heart."
+    },
+    {
+      "prompt": "Trace the route of blood from the vena cava to the aorta.",
+      "steps": [
+        "Blood enters the right atrium from the vena cava.",
+        "It passes through a valve to the right ventricle, then travels in the pulmonary artery to the lungs.",
+        "Oxygenated blood returns in the pulmonary veins to the left atrium.",
+        "It passes through a valve to the left ventricle, which pumps it into the aorta."
+      ],
+      "answer": "Vena cava → right atrium → right ventricle → pulmonary artery → lungs → pulmonary veins → left atrium → left ventricle → aorta.",
+      "check": "The right side sends blood to the lungs; the left side sends oxygenated blood to the body."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Saying arteries always carry oxygenated blood.",
+      "correction": "Arteries carry blood away from the heart; the pulmonary artery carries deoxygenated blood."
+    },
+    {
+      "mistake": "Saying veins carry blood away from the heart.",
+      "correction": "Veins return blood towards the heart."
+    },
+    {
+      "mistake": "Confusing phagocytes and lymphocytes.",
+      "correction": "Phagocytes engulf pathogens; lymphocytes produce specific antibodies."
+    },
+    {
+      "mistake": "Saying villi absorb oxygen.",
+      "correction": "Villi absorb digested nutrients; alveoli exchange oxygen and carbon dioxide."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is the liquid part of blood?",
+      "back": "Plasma."
+    },
+    {
+      "front": "What protein binds oxygen in red blood cells?",
+      "back": "Haemoglobin."
+    },
+    {
+      "front": "Which white blood cells engulf pathogens?",
+      "back": "Phagocytes."
+    },
+    {
+      "front": "What prevents backflow in veins?",
+      "back": "Valves."
+    },
+    {
+      "front": "What do lacteals absorb?",
+      "back": "Fatty acids and glycerol."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "biology-transport-in-animals-and-absorption-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State two adaptations of alveoli for gas exchange.",
+      "expectedAnswer": "Large surface area, thin walls and rich capillary supply (any two).",
+      "hint": "Link adaptations to rapid diffusion.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Link adaptations to rapid diffusion."
+    },
+    {
+      "id": "biology-transport-in-animals-and-absorption-q2-v1",
+      "type": "short-answer",
+      "marks": 3,
+      "question": "Describe the pathway of blood from the right ventricle to the left atrium.",
+      "expectedAnswer": "Right ventricle → pulmonary artery → lungs → pulmonary veins → left atrium.",
+      "hint": "Correct sequence through lungs.",
+      "markingGuidance": "Award up to 3 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Correct sequence through lungs."
+    },
+    {
+      "id": "biology-transport-in-animals-and-absorption-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain how lymphocytes help defend the body.",
+      "expectedAnswer": "They produce antibodies specific to antigens on pathogens.",
+      "hint": "Include specificity of antibodies.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Include specificity of antibodies."
+    },
+    {
+      "id": "biology-transport-in-animals-and-absorption-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Name the substances absorbed by blood capillaries in villi and those absorbed by lacteals.",
+      "expectedAnswer": "Capillaries: glucose and amino acids. Lacteals: fatty acids and glycerol.",
+      "hint": "Correctly match both routes.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Correctly match both routes."
+    },
+    {
+      "id": "biology-transport-in-animals-and-absorption-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which blood vessel contains valves to reduce backflow?",
+      "options": [
+        "Vein",
+        "Artery",
+        "Capillary",
+        "Aorta"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Vein",
+      "hint": "Valves are particularly important where blood pressure is lower.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Veins contain valves to prevent backflow."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key terms and process sequence, then answer one question without help. Explain the biological reason for each step and check your answer against the evidence.",
+  "curriculumAlignment": {
+    "specification": "National 5 Biology, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/foi-26-27-178-2026-06-n5-course-spec-biology.pdf",
+    "pageReferences": [
+      8,
+      9
+    ],
+    "scopeReferences": [
+      "Cell biology",
+      "Biology: multicellular organisms",
+      "Biology: life on Earth",
+      "Apparatus and techniques where relevant"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed scope, apparatus/technique coverage and depth require review against the current specification and course support notes."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Biology, June 2026 version 5.0."
+  ],
+  "apparatusAndTechniques": [
+    "Microscope and prepared slides: observe specialised exchange surfaces such as alveoli or villi where appropriate."
+  ]
+}

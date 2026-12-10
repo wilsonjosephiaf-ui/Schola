@@ -1,0 +1,224 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Biology",
+  "topicId": "biology-dna-and-protein-production",
+  "topicTitle": "DNA and protein production",
+  "contentId": "n5-biology-dna-and-protein-production-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Biology course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Describe the structure of DNA and complementary base pairing.",
+    "Explain how a gene carries information for a protein.",
+    "Describe the role of mRNA and ribosomes in protein production."
+  ],
+  "prerequisiteKnowledge": [
+    "Use accurate biological vocabulary.",
+    "Understand that biological processes involve structures, substances and changes.",
+    "Read diagrams, data and question command words carefully."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "DNA",
+      "definition": "A double-stranded molecule that stores genetic information."
+    },
+    {
+      "term": "Gene",
+      "definition": "A section of DNA that codes for a protein."
+    },
+    {
+      "term": "Base pair",
+      "definition": "Complementary bases joined across the two DNA strands."
+    },
+    {
+      "term": "mRNA",
+      "definition": "A messenger molecule carrying a complementary copy of a gene’s code to a ribosome."
+    },
+    {
+      "term": "Amino acid",
+      "definition": "A building block used to make proteins."
+    },
+    {
+      "term": "Ribosome",
+      "definition": "The site where amino acids are assembled into a protein."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "DNA structure",
+      "body": "DNA is a double helix made of two strands. The strands are held together by complementary base pairs. Adenine (A) pairs with thymine (T), and cytosine (C) pairs with guanine (G). The order of bases stores genetic information."
+    },
+    {
+      "heading": "Genes and proteins",
+      "body": "A gene is a section of DNA that contains the code for making a particular protein. The sequence of bases in the gene determines the sequence of amino acids in the protein. Different amino acid sequences produce proteins with different shapes and functions."
+    },
+    {
+      "heading": "Messenger RNA",
+      "body": "A complementary copy of the genetic code is made as messenger RNA (mRNA). mRNA carries the code from DNA in the nucleus to a ribosome. RNA uses uracil (U) in place of thymine (T)."
+    },
+    {
+      "heading": "Protein assembly",
+      "body": "At the ribosome, the mRNA code is read and amino acids are joined in the order specified by the code. The amino acid chain folds into a protein. A change in the DNA base sequence can alter the amino acid sequence and may affect protein structure and function."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Give the complementary DNA sequence to A C T G.",
+      "steps": [
+        "A pairs with T.",
+        "C pairs with G.",
+        "The complementary sequence is T G A C."
+      ],
+      "answer": "The complementary sequence is T G A C.",
+      "check": "Check each base in the same left-to-right order."
+    },
+    {
+      "prompt": "Explain how a gene influences a protein.",
+      "steps": [
+        "A gene is a section of DNA with a particular base sequence.",
+        "The sequence is copied into mRNA and carried to a ribosome.",
+        "The mRNA code determines the order of amino acids joined to form a protein."
+      ],
+      "answer": "The mRNA code determines the order of amino acids joined to form a protein.",
+      "check": "The order of amino acids affects the protein’s final shape and function."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Pairing A with C.",
+      "correction": "In DNA, A pairs with T and C pairs with G."
+    },
+    {
+      "mistake": "Saying a gene is a whole chromosome.",
+      "correction": "A gene is a section of DNA; a chromosome contains many genes."
+    },
+    {
+      "mistake": "Saying mRNA is made at the ribosome.",
+      "correction": "The mRNA copy is made from DNA and then travels to a ribosome."
+    },
+    {
+      "mistake": "Confusing base sequence with amino acid sequence.",
+      "correction": "The base sequence carries the code that determines amino acid order."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Which DNA bases pair together?",
+      "back": "A with T; C with G."
+    },
+    {
+      "front": "What is a gene?",
+      "back": "A section of DNA that codes for a protein."
+    },
+    {
+      "front": "What carries a copied gene code to a ribosome?",
+      "back": "mRNA."
+    },
+    {
+      "front": "Where are proteins assembled?",
+      "back": "At ribosomes."
+    },
+    {
+      "front": "Which base is used in RNA instead of thymine?",
+      "back": "Uracil (U)."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "biology-dna-and-protein-production-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State the complementary base-pairing rules in DNA.",
+      "expectedAnswer": "A pairs with T; C pairs with G.",
+      "hint": "Both pairings are required.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Both pairings are required."
+    },
+    {
+      "id": "biology-dna-and-protein-production-q2-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "A DNA sequence is C G T A. Give its complementary sequence.",
+      "expectedAnswer": "G C A T",
+      "hint": "Apply C–G and A–T pairing to each base.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Apply C–G and A–T pairing to each base."
+    },
+    {
+      "id": "biology-dna-and-protein-production-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Describe the role of mRNA in protein production.",
+      "expectedAnswer": "mRNA carries a complementary copy of the genetic code from DNA to a ribosome.",
+      "hint": "Mention the copy, movement from nucleus and ribosome.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Mention the copy, movement from nucleus and ribosome."
+    },
+    {
+      "id": "biology-dna-and-protein-production-q4-v1",
+      "type": "short-answer",
+      "marks": 3,
+      "question": "Explain why a change in DNA sequence may alter a protein.",
+      "expectedAnswer": "It may change the amino acid sequence, which can alter folding, shape and function.",
+      "hint": "Link base sequence to amino acid order and then protein structure.",
+      "markingGuidance": "Award up to 3 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Link base sequence to amino acid order and then protein structure."
+    },
+    {
+      "id": "biology-dna-and-protein-production-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which DNA base pairs with cytosine?",
+      "options": [
+        "Guanine",
+        "Adenine",
+        "Thymine",
+        "Uracil"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Guanine",
+      "hint": "Recall the C–G pair.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Cytosine pairs with guanine."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key terms and process sequence, then answer one question without help. Explain the biological reason for each step and check your answer against the evidence.",
+  "curriculumAlignment": {
+    "specification": "National 5 Biology, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/foi-26-27-178-2026-06-n5-course-spec-biology.pdf",
+    "pageReferences": [
+      5
+    ],
+    "scopeReferences": [
+      "Cell biology",
+      "Biology: multicellular organisms",
+      "Biology: life on Earth",
+      "Apparatus and techniques where relevant"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed scope, apparatus/technique coverage and depth require review against the current specification and course support notes."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Biology, June 2026 version 5.0."
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "English",
+  "topicId": "english-talking-and-listening-skills",
+  "topicTitle": "Talking and listening skills",
+  "contentId": "n5-english-talking-and-listening-skills-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to National 5 English course specification, September 2025 version 6.0. Qualified English teacher review remains required."
+  },
+  "learningObjectives": [
+    "Plan spoken communication for a clear purpose and audience.",
+    "Present ideas in a logical and engaging way.",
+    "Use appropriate verbal and non-verbal communication.",
+    "Demonstrate active listening and respond constructively."
+  ],
+  "prerequisiteKnowledge": [
+    "Read the task carefully and identify its purpose.",
+    "Use evidence from the text or task where appropriate.",
+    "Plan, structure and proofread responses."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Audience",
+      "definition": "The people a speaker is communicating with."
+    },
+    {
+      "term": "Purpose",
+      "definition": "The reason for speaking, such as to inform, persuade or discuss."
+    },
+    {
+      "term": "Active listening",
+      "definition": "Giving attention to a speaker and responding thoughtfully."
+    },
+    {
+      "term": "Non-verbal communication",
+      "definition": "Communication through gesture, posture, facial expression and eye contact."
+    },
+    {
+      "term": "Turn-taking",
+      "definition": "Sharing speaking time appropriately in a discussion."
+    },
+    {
+      "term": "Clarification",
+      "definition": "A question or statement used to check understanding."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Planning a spoken contribution",
+      "body": "Identify the purpose, audience and context. Select a few clear points and organise them logically. Use examples or evidence to support important ideas. A presentation should have an opening, a developed middle and a clear ending."
+    },
+    {
+      "heading": "Verbal delivery",
+      "body": "Speak clearly at a suitable pace and volume. Use emphasis and pauses to highlight key points. Choose vocabulary and register appropriate to the audience. Avoid reading every word from notes; use prompts to maintain natural delivery."
+    },
+    {
+      "heading": "Non-verbal communication",
+      "body": "Posture, facial expression, gesture and eye contact can support meaning and help maintain audience engagement. Non-verbal choices should be natural and appropriate to the context. Visual aids should support the spoken message rather than distract from it."
+    },
+    {
+      "heading": "Listening and discussion",
+      "body": "Listen without interrupting, identify the speaker’s main point and respond to what was actually said. Ask relevant questions, seek clarification when needed and build on or respectfully challenge ideas with reasons. Share speaking time and help the discussion remain focused."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Prepare a one-minute presentation about a school improvement.",
+      "steps": [
+        "State the improvement and why it is needed.",
+        "Give two supporting reasons or examples.",
+        "Acknowledge one practical concern and suggest a solution.",
+        "Finish with a clear recommendation."
+      ],
+      "answer": "Finish with a clear recommendation.",
+      "check": "A concise presentation has a clear purpose, logical points and a conclusion."
+    },
+    {
+      "prompt": "Respond constructively when a group member disagrees.",
+      "steps": [
+        "Acknowledge the point they have made.",
+        "Ask a clarifying question if their reasoning is unclear.",
+        "Give your own view with a reason or evidence.",
+        "Look for common ground or explain the remaining difference respectfully."
+      ],
+      "answer": "Look for common ground or explain the remaining difference respectfully.",
+      "check": "A constructive response shows listening, respect and reasoned communication."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Speaking for too long without structure.",
+      "correction": "Plan a clear opening, a few main points and a conclusion."
+    },
+    {
+      "mistake": "Interrupting or dismissing another speaker.",
+      "correction": "Listen, acknowledge the point and respond respectfully."
+    },
+    {
+      "mistake": "Reading slides word for word.",
+      "correction": "Use brief prompts and speak naturally to the audience."
+    },
+    {
+      "mistake": "Using eye contact or gestures in a forced way.",
+      "correction": "Use natural non-verbal communication appropriate to the situation."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is active listening?",
+      "back": "Giving attention and responding thoughtfully to a speaker."
+    },
+    {
+      "front": "Name two forms of non-verbal communication.",
+      "back": "Gesture, posture, facial expression or eye contact."
+    },
+    {
+      "front": "What should a presentation opening do?",
+      "back": "Introduce the topic and purpose."
+    },
+    {
+      "front": "What is turn-taking?",
+      "back": "Sharing speaking time appropriately."
+    },
+    {
+      "front": "When should you ask for clarification?",
+      "back": "When a point is unclear or needs checking."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "english-talking-and-listening-skills-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State two ways to show active listening.",
+      "expectedAnswer": "Do not interrupt; acknowledge the point; ask relevant questions; summarise or respond to what was said.",
+      "hint": "Any two valid behaviours.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Any two valid behaviours."
+    },
+    {
+      "id": "english-talking-and-listening-skills-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Why should a speaker consider audience and purpose?",
+      "expectedAnswer": "They influence content, language, tone and level of detail.",
+      "hint": "Link audience/purpose to communication choices.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Link audience/purpose to communication choices."
+    },
+    {
+      "id": "english-talking-and-listening-skills-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Give one respectful way to challenge an idea in a discussion.",
+      "expectedAnswer": "Acknowledge the point, then explain a different view with a reason or evidence.",
+      "hint": "Show respect and provide reasoning.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Show respect and provide reasoning."
+    },
+    {
+      "id": "english-talking-and-listening-skills-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which behaviour best demonstrates active listening?",
+      "options": [
+        "Responding directly to the speaker’s point",
+        "Interrupting before they finish",
+        "Looking only at your notes",
+        "Changing the topic immediately"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Responding directly to the speaker’s point",
+      "hint": "Listening involves attending to and responding to what was said.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Active listening means paying attention and responding thoughtfully."
+    },
+    {
+      "id": "english-talking-and-listening-skills-extended-01",
+      "type": "extended-response",
+      "marks": 5,
+      "question": "Plan spoken communication for a clear purpose and audience. Apply this skill to a text or speaking task you have studied. Write a developed response.",
+      "expectedAnswer": "Self-review using the criteria shown.",
+      "hint": "Plan your main point, choose precise evidence or examples, then explain their significance.",
+      "markingGuidance": "Self-review: relevance to task; clear and developed ideas; precise textual evidence or examples; explanation of effects; coherent structure and accurate language. This is not automatically marked by Schola.",
+      "explanation": "Read your response aloud or review it against the task. Check that every point is relevant, supported and explained; improve any vague statement or unsupported judgement."
+    }
+  ],
+  "revisionPrompt": "Practise one skill without notes. Support each analytical point with precise evidence, explain its significance, and review your response for relevance, clarity, structure and accuracy.",
+  "curriculumAlignment": {
+    "specification": "National 5 English course specification, September 2025 version 6.0",
+    "specificationEdition": "September 2025, version 6.0",
+    "sourceUrl": "https://www.sqa.org.uk/files_ccc/n5-course-spec-english.pdf",
+    "pageReferences": [
+      5,
+      6,
+      7
+    ],
+    "scopeReferences": [
+      "Reading for understanding, analysis and evaluation",
+      "Critical reading and Scottish literature",
+      "Writing portfolio: creative or discursive writing",
+      "Spoken language performance"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning content, not official specimen questions or marking instructions.",
+      "Extended responses are saved for learner self-review; they are not automatically scored.",
+      "The Scottish set-text pack is a generic analysis framework. Learners must use the exact text selected by their centre from the current official set-text list."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original examples and practice prompts authored for Schola.",
+    "Specification source: National 5 English course specification, September 2025 version 6.0."
+  ]
+}

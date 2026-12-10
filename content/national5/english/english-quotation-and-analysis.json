@@ -1,0 +1,227 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "English",
+  "topicId": "english-quotation-and-analysis",
+  "topicTitle": "Quotation and analysis",
+  "contentId": "n5-english-quotation-and-analysis-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to National 5 English course specification, September 2025 version 6.0. Qualified English teacher review remains required."
+  },
+  "learningObjectives": [
+    "Select short, accurate quotations.",
+    "Embed quotations grammatically into your own sentences.",
+    "Analyse specific words and techniques.",
+    "Explain how evidence supports the point and question."
+  ],
+  "prerequisiteKnowledge": [
+    "Read the task carefully and identify its purpose.",
+    "Use evidence from the text or task where appropriate.",
+    "Plan, structure and proofread responses."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Embedded quotation",
+      "definition": "A quotation integrated smoothly into a sentence."
+    },
+    {
+      "term": "Analysis",
+      "definition": "Explanation of how language or a technique creates meaning."
+    },
+    {
+      "term": "Reference",
+      "definition": "A precise quotation or detail from a text."
+    },
+    {
+      "term": "Connotation",
+      "definition": "Associations or feelings suggested by a word."
+    },
+    {
+      "term": "Technique",
+      "definition": "A deliberate language, structural or literary choice."
+    },
+    {
+      "term": "Relevance",
+      "definition": "The direct connection between evidence and the question."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Selecting quotations",
+      "body": "Choose a short quotation that directly supports your point. A single word can be more useful than a long sentence if it carries the key meaning. Check the wording carefully and avoid changing the meaning by removing context."
+    },
+    {
+      "heading": "Embedding evidence",
+      "body": "Integrate a quotation into your own sentence so that it reads naturally. Introduce the quotation with a clear point and use punctuation accurately. Avoid dropping a quotation into a paragraph without explaining why it matters."
+    },
+    {
+      "heading": "Analysing a quotation",
+      "body": "Focus on a specific word, image or structural choice. Explain its literal meaning and connotations, then connect the effect to character, theme, mood or purpose. A strong analysis is precise rather than generic."
+    },
+    {
+      "heading": "Linking to the question",
+      "body": "After analysing evidence, explain how it supports the point and answers the question. This link should be explicit, not left for the reader to infer. Use a range of evidence rather than repeating the same quotation."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Improve the evidence sentence: “The writer says ‘cold room’.”",
+      "steps": [
+        "Make a point about the setting or character first.",
+        "Embed the quotation: “The description of the room as ‘cold’ suggests an unwelcoming atmosphere.”",
+        "Explain that “cold” can imply discomfort or emotional distance."
+      ],
+      "answer": "Explain that “cold” can imply discomfort or emotional distance.",
+      "check": "The improved sentence integrates evidence and explains its connotations."
+    },
+    {
+      "prompt": "Analyse the verb in the original phrase “He snatched the letter.”",
+      "steps": [
+        "Select the verb “snatched”.",
+        "It suggests a quick, forceful action rather than a calm taking.",
+        "This may imply urgency, anger or desperation depending on the context."
+      ],
+      "answer": "This may imply urgency, anger or desperation depending on the context.",
+      "check": "The analysis explains the verb’s associations and connects them to the character’s behaviour."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Using a long quotation without analysis.",
+      "correction": "Select the most relevant phrase and explain it."
+    },
+    {
+      "mistake": "Changing a quotation so it no longer matches the text.",
+      "correction": "Quote accurately and use ellipses only when appropriate."
+    },
+    {
+      "mistake": "Writing “this makes the reader want to read on” for every quotation.",
+      "correction": "Explain the specific idea, mood or character detail created."
+    },
+    {
+      "mistake": "Forgetting to link evidence to the question.",
+      "correction": "State how the quotation supports the point being made."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is an embedded quotation?",
+      "back": "A quotation integrated smoothly into your own sentence."
+    },
+    {
+      "front": "Why choose a short quotation?",
+      "back": "It focuses analysis on the most relevant evidence."
+    },
+    {
+      "front": "What should analysis explain?",
+      "back": "Meaning, technique and effect in context."
+    },
+    {
+      "front": "What is relevance?",
+      "back": "The direct connection between evidence and the question."
+    },
+    {
+      "front": "What follows a quotation in an analytical paragraph?",
+      "back": "An explanation of how it supports the point."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "english-quotation-and-analysis-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Why is a short quotation often useful?",
+      "expectedAnswer": "It focuses the response on the most significant word or phrase.",
+      "hint": "Explain precision and relevance.",
+      "markingGuidance": "Award up to 1 mark(s) for a clear and relevant answer.",
+      "explanation": "Explain precision and relevance."
+    },
+    {
+      "id": "english-quotation-and-analysis-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Embed “the silent street” into a sentence about setting.",
+      "expectedAnswer": "The writer describes the setting as “the silent street”, creating an impression of isolation.",
+      "hint": "Use the quotation naturally within your own sentence.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Use the quotation naturally within your own sentence."
+    },
+    {
+      "id": "english-quotation-and-analysis-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain one connotation of the verb “snatched”.",
+      "expectedAnswer": "It suggests a quick, forceful or urgent action.",
+      "hint": "Focus on the verb’s associations.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Focus on the verb’s associations."
+    },
+    {
+      "id": "english-quotation-and-analysis-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which response best analyses a quotation?",
+      "options": [
+        "It explains a specific word’s meaning and effect in context.",
+        "It repeats the quotation.",
+        "It names a technique only.",
+        "It gives an unrelated opinion."
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "It explains a specific word’s meaning and effect in context.",
+      "hint": "Analysis explains how evidence creates meaning.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "A strong analysis explains a specific language choice and its effect."
+    },
+    {
+      "id": "english-quotation-and-analysis-extended-01",
+      "type": "extended-response",
+      "marks": 5,
+      "question": "Select short, accurate quotations. Apply this skill to a text or speaking task you have studied. Write a developed response.",
+      "expectedAnswer": "Self-review using the criteria shown.",
+      "hint": "Plan your main point, choose precise evidence or examples, then explain their significance.",
+      "markingGuidance": "Self-review: relevance to task; clear and developed ideas; precise textual evidence or examples; explanation of effects; coherent structure and accurate language. This is not automatically marked by Schola.",
+      "explanation": "Read your response aloud or review it against the task. Check that every point is relevant, supported and explained; improve any vague statement or unsupported judgement."
+    }
+  ],
+  "revisionPrompt": "Practise one skill without notes. Support each analytical point with precise evidence, explain its significance, and review your response for relevance, clarity, structure and accuracy.",
+  "curriculumAlignment": {
+    "specification": "National 5 English course specification, September 2025 version 6.0",
+    "specificationEdition": "September 2025, version 6.0",
+    "sourceUrl": "https://www.sqa.org.uk/files_ccc/n5-course-spec-english.pdf",
+    "pageReferences": [
+      6,
+      7
+    ],
+    "scopeReferences": [
+      "Reading for understanding, analysis and evaluation",
+      "Critical reading and Scottish literature",
+      "Writing portfolio: creative or discursive writing",
+      "Spoken language performance"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning content, not official specimen questions or marking instructions.",
+      "Extended responses are saved for learner self-review; they are not automatically scored.",
+      "The Scottish set-text pack is a generic analysis framework. Learners must use the exact text selected by their centre from the current official set-text list."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original examples and practice prompts authored for Schola.",
+    "Specification source: National 5 English course specification, September 2025 version 6.0."
+  ]
+}

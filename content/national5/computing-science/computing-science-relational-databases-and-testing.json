@@ -1,0 +1,218 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Computing Science",
+  "topicId": "computing-science-relational-databases-and-testing",
+  "topicTitle": "Relational databases and testing",
+  "contentId": "n5-computing-science-relational-databases-and-testing-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to the National 5 Computing Science course specification, May 2023 version 3.0, and January 2026 course-support mapping version 4. Qualified Computing Science teacher review remains required."
+  },
+  "learningObjectives": [
+    "Implement linked relational tables with primary and foreign keys.",
+    "Explain referential integrity.",
+    "Test SQL operations using suitable data.",
+    "Evaluate database solutions for accuracy and fitness for purpose."
+  ],
+  "prerequisiteKnowledge": [
+    "Use precise computing terminology.",
+    "Trace program statements in execution order.",
+    "Follow safe and responsible computing practices."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Relationship",
+      "definition": "A link between records in related tables."
+    },
+    {
+      "term": "Referential integrity",
+      "definition": "A rule ensuring a foreign key refers to an existing primary-key record."
+    },
+    {
+      "term": "Test data",
+      "definition": "Input values used to check whether a database operation works correctly."
+    },
+    {
+      "term": "Query result",
+      "definition": "The records returned by a database query."
+    },
+    {
+      "term": "Accuracy",
+      "definition": "The extent to which stored and returned data is correct."
+    },
+    {
+      "term": "Fitness for purpose",
+      "definition": "How well a database solution meets user requirements."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Linked tables",
+      "body": "A relational database can split related information into separate tables to reduce duplication. A primary key identifies each record. A foreign key in one table refers to the primary key in another. For a one-to-many relationship, the foreign key is stored in the table on the many side."
+    },
+    {
+      "heading": "Referential integrity",
+      "body": "Referential integrity prevents a foreign key from referring to a record that does not exist in the parent table. It helps maintain valid relationships when records are inserted, updated or deleted."
+    },
+    {
+      "heading": "Testing database operations",
+      "body": "Test SQL SELECT, INSERT, UPDATE, DELETE and join operations using suitable records. Check that expected records are returned or changed and that unrelated records remain unchanged. Use normal, boundary and exceptional values where appropriate."
+    },
+    {
+      "heading": "Evaluation",
+      "body": "Evaluate whether the database meets the end-user requirements, returns accurate results and is easy to use. Check that queries retrieve the correct records, linked data remains consistent and updates do not damage relationships."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "A database has Customer(CustomerID) and Order(OrderID, CustomerID). Explain how to prevent an order referring to a non-existent customer.",
+      "steps": [
+        "CustomerID is the primary key in Customer.",
+        "CustomerID is a foreign key in Order.",
+        "Enforce referential integrity so the foreign key must match an existing customer."
+      ],
+      "answer": "Enforce referential integrity so the foreign key must match an existing customer.",
+      "check": "The database rejects an order with an invalid customer reference."
+    },
+    {
+      "prompt": "A DELETE query should remove one pupil record. Describe a safe test.",
+      "steps": [
+        "Use a test copy or sample database.",
+        "Run the DELETE query with a specific primary-key condition in WHERE.",
+        "Check that the intended record is removed and unrelated records remain."
+      ],
+      "answer": "Check that the intended record is removed and unrelated records remain.",
+      "check": "A safe test confirms both the intended change and the absence of unintended changes."
+    }
+  ],
+  "codeExamples": [],
+  "commonMistakes": [
+    {
+      "mistake": "Deleting a parent record while linked child records remain without a plan.",
+      "correction": "Respect referential integrity and define how related records are handled."
+    },
+    {
+      "mistake": "Testing only whether a query runs.",
+      "correction": "Check that the returned or modified data is correct."
+    },
+    {
+      "mistake": "Using a broad UPDATE or DELETE condition.",
+      "correction": "Use a precise WHERE condition and test on sample data."
+    },
+    {
+      "mistake": "Ignoring user requirements during evaluation.",
+      "correction": "Evaluate against the stated purpose and required outputs."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What does referential integrity protect?",
+      "back": "Valid links between related tables."
+    },
+    {
+      "front": "Where is the foreign key in a one-to-many relationship?",
+      "back": "In the many-side table."
+    },
+    {
+      "front": "What should a database test check?",
+      "back": "Correct results and no unintended changes."
+    },
+    {
+      "front": "What is a test database useful for?",
+      "back": "Checking operations safely without damaging live data."
+    },
+    {
+      "front": "What is fitness for purpose?",
+      "back": "How well a solution meets user requirements."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "computing-science-relational-databases-and-testing-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why a foreign key must refer to an existing primary key.",
+      "expectedAnswer": "It maintains valid relationships and prevents orphan records.",
+      "hint": "Mention consistency and valid references.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Mention consistency and valid references."
+    },
+    {
+      "id": "computing-science-relational-databases-and-testing-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State two checks after an UPDATE query.",
+      "expectedAnswer": "The intended record changed correctly; unrelated records did not change.",
+      "hint": "Both positive and negative checks.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Both positive and negative checks."
+    },
+    {
+      "id": "computing-science-relational-databases-and-testing-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Why should destructive SQL be tested on a copy of the database?",
+      "expectedAnswer": "To avoid accidental loss or corruption of live data while checking the query.",
+      "hint": "Mention safe testing and protecting live records.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Mention safe testing and protecting live records."
+    },
+    {
+      "id": "computing-science-relational-databases-and-testing-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "What does referential integrity ensure?",
+      "options": [
+        "Foreign keys refer to existing records",
+        "Every field is a number",
+        "All queries are sorted",
+        "Passwords are encrypted"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Foreign keys refer to existing records",
+      "hint": "It protects relationships between tables.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Referential integrity ensures valid foreign-key references."
+    }
+  ],
+  "revisionPrompt": "Practise by tracing an algorithm, explaining a design choice or writing a short code/query fragment. Check syntax, data types, test cases, expected output and the requirements of the problem.",
+  "curriculumAlignment": {
+    "specification": "National 5 Computing Science Course Specification, May 2023 version 3.0; course support mapping January 2026 version 4",
+    "specificationEdition": "May 2023 version 3.0; support mapping January 2026 version 4",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/56919.html",
+    "pageReferences": [
+      11
+    ],
+    "scopeReferences": [
+      "Software design and development",
+      "Computer systems",
+      "Database design and development",
+      "Web design and development"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 4,
+    "flashcardCount": 5,
+    "codeExampleCount": 0,
+    "limitations": [
+      "Original Schola learning and practice content, not official past-paper questions or marking instructions.",
+      "Code examples are instructional snippets and have not been executed as a complete production application.",
+      "Topic-level mapping is provisional and requires teacher review against the current specification and support mapping."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, code snippets, flashcards and questions authored for Schola.",
+    "Specification source: National 5 Computing Science Course Specification, May 2023 version 3.0; course-support mapping January 2026 version 4."
+  ]
+}

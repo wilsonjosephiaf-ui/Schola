@@ -1,0 +1,270 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Mathematics",
+  "topicId": "mathematics-simultaneous-equations",
+  "topicTitle": "Simultaneous equations",
+  "contentId": "n5-maths-simultaneous-equations-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content. Scope, terminology and depth require review against the current official National 5 Mathematics course specification by a qualified subject reviewer."
+  },
+  "learningObjectives": [
+    "Understand a solution common to two equations.",
+    "Solve two linear equations by substitution.",
+    "Solve two linear equations by elimination.",
+    "Check a solution in both original equations."
+  ],
+  "prerequisiteKnowledge": [
+    "Confident use of arithmetic and positive/negative numbers.",
+    "Read the question carefully and record units where relevant.",
+    "Show working clearly and check answers using an alternative method where possible."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Simultaneous equations",
+      "definition": "Two or more equations that must be true for the same values of the variables."
+    },
+    {
+      "term": "Substitution",
+      "definition": "Replacing a variable with an equivalent expression."
+    },
+    {
+      "term": "Elimination",
+      "definition": "Combining equations to remove one variable."
+    },
+    {
+      "term": "Solution pair",
+      "definition": "The ordered pair that satisfies both equations."
+    },
+    {
+      "term": "Coefficient",
+      "definition": "The number multiplying a variable."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Meaning of a solution",
+      "body": "A solution to simultaneous equations must satisfy every equation at the same time. On a graph, the solution of two non-parallel straight lines is their point of intersection."
+    },
+    {
+      "heading": "Substitution method",
+      "body": "Rearrange one equation to make one variable the subject. Substitute that expression into the other equation. Solve the resulting one-variable equation, then substitute back to find the second variable."
+    },
+    {
+      "heading": "Elimination method",
+      "body": "Write equations in aligned form. Multiply one or both equations so one variable has equal or opposite coefficients. Add or subtract the equations to eliminate that variable, solve, then substitute back."
+    },
+    {
+      "heading": "Checking",
+      "body": "Substitute the ordered pair into both original equations. Both statements must be true. Keep signs aligned and do not round intermediate values unless instructed."
+    },
+    {
+      "heading": "Constructing equations from a context",
+      "body": "Choose variables and define what each represents. Translate each independent statement into an equation, keeping units consistent. For example, if two adult tickets and one child ticket cost £19, write 2a + c = 19. A second independent ticket combination gives the second equation. Solve the pair and interpret the values in the original context."
+    },
+    {
+      "heading": "Graphical solution",
+      "body": "Rearrange each linear equation into a form suitable for plotting, such as y = mx + c. Draw both lines on the same axes using accurate scales. The coordinates of their intersection are the simultaneous solution. A graph gives an approximate answer unless the intersection lies exactly on readable grid coordinates; verify an exact solution algebraically where possible."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Solve x + y = 9 and x − y = 3.",
+      "steps": [
+        "Add the equations: 2x = 12.",
+        "Divide by 2: x = 6.",
+        "Substitute into x + y = 9: 6 + y = 9, so y = 3."
+      ],
+      "answer": "Substitute into x + y = 9: 6 + y = 9, so y = 3.",
+      "check": "Check: 6 + 3 = 9 and 6 − 3 = 3."
+    },
+    {
+      "prompt": "Solve y = 2x + 1 and x + y = 10.",
+      "steps": [
+        "Substitute y = 2x + 1 into the second equation.",
+        "x + 2x + 1 = 10, so 3x = 9 and x = 3.",
+        "Then y = 2(3) + 1 = 7."
+      ],
+      "answer": "Then y = 2(3) + 1 = 7.",
+      "check": "Check: 3 + 7 = 10 and 7 = 2×3 + 1."
+    },
+    {
+      "prompt": "Solve 2x + y = 11 and x + y = 7.",
+      "steps": [
+        "Subtract the second equation from the first.",
+        "(2x + y) − (x + y) = 11 − 7, giving x = 4.",
+        "Substitute into x + y = 7: y = 3."
+      ],
+      "answer": "Substitute into x + y = 7: y = 3.",
+      "check": "Check: 2(4)+3=11 and 4+3=7."
+    },
+    {
+      "prompt": "A school sells adult tickets for £8 and child tickets for £5. One family buys 3 tickets for £21. How many adult and child tickets could they have bought?",
+      "steps": [
+        "Let a be the number of adult tickets and c the number of child tickets.",
+        "The ticket count gives a + c = 3. The total cost gives 8a + 5c = 21.",
+        "From a + c = 3, c = 3 − a. Substitute: 8a + 5(3 − a) = 21.",
+        "8a + 15 − 5a = 21, so 3a = 6 and a = 2. Then c = 1."
+      ],
+      "answer": "2 adult tickets and 1 child ticket.",
+      "check": "2 + 1 = 3 tickets and 2×£8 + 1×£5 = £21."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Solving one equation but not substituting back.",
+      "correction": "Find both variables and state the ordered pair."
+    },
+    {
+      "mistake": "Adding equations when coefficients are not aligned.",
+      "correction": "Multiply equations first if needed to make coefficients equal or opposite."
+    },
+    {
+      "mistake": "Changing a sign incorrectly when subtracting.",
+      "correction": "Use brackets around the whole equation being subtracted."
+    },
+    {
+      "mistake": "Checking only one equation.",
+      "correction": "Substitute into both original equations."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What must a simultaneous solution satisfy?",
+      "back": "Every equation in the system."
+    },
+    {
+      "front": "What is substitution?",
+      "back": "Replace a variable with an equivalent expression."
+    },
+    {
+      "front": "What does elimination do?",
+      "back": "Removes one variable by combining equations."
+    },
+    {
+      "front": "How do you check a solution pair?",
+      "back": "Substitute it into every original equation."
+    },
+    {
+      "front": "Graphically, what is the solution?",
+      "back": "The intersection point of the two lines."
+    },
+    {
+      "front": "What if two lines are parallel and distinct?",
+      "back": "There is no common solution."
+    },
+    {
+      "front": "What does a graphical simultaneous solution represent?",
+      "back": "The intersection point of the two graphs."
+    },
+    {
+      "front": "What should you define before forming equations?",
+      "back": "What each variable represents, including its units or meaning."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "simultaneous-equations-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Solve x + y = 12 and x − y = 4.",
+      "expectedAnswer": "x = 8, y = 4",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Add equations to get 2x=16; substitute to find y=4.",
+      "hint": "Add equations to get 2x=16; substitute to find y=4."
+    },
+    {
+      "id": "simultaneous-equations-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Solve y = 3x and x + y = 16.",
+      "expectedAnswer": "x = 4, y = 12",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Substitute: 4x=16, so x=4 and y=12.",
+      "hint": "Substitute: 4x=16, so x=4 and y=12."
+    },
+    {
+      "id": "simultaneous-equations-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Solve 3x + y = 14 and x + y = 8.",
+      "expectedAnswer": "x = 3, y = 5",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Subtract second from first: 2x=6; then y=5.",
+      "hint": "Subtract second from first: 2x=6; then y=5."
+    },
+    {
+      "id": "simultaneous-equations-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Check whether (2, 5) solves x + y = 7 and 2x + y = 9.",
+      "expectedAnswer": "Yes",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "2+5=7 and 2×2+5=9.",
+      "hint": "2+5=7 and 2×2+5=9."
+    },
+    {
+      "id": "mathematics-simultaneous-equations-context-q1",
+      "type": "short-answer",
+      "marks": 3,
+      "question": "Adult tickets cost £7 and child tickets cost £4. A group buys 5 tickets for £26. Find the number of adult and child tickets.",
+      "expectedAnswer": "2 adults and 3 children",
+      "hint": "Let a+c=5 and 7a+4c=26.",
+      "markingGuidance": "Award 1 mark for defining variables and forming both equations, 1 for substitution/elimination, 1 for the correct counts.",
+      "explanation": "From a+c=5, c=5−a. Substitute: 7a+4(5−a)=26, so 3a=6 and a=2. Then c=3."
+    },
+    {
+      "id": "mathematics-simultaneous-equations-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "What must a solution to simultaneous equations satisfy?",
+      "options": [
+        "Both equations",
+        "Only the first equation",
+        "Only the equation with the larger coefficient",
+        "Neither equation"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Both equations",
+      "hint": "A simultaneous solution is shared.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "The same values must make every equation true."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions and formulae, then solve one question without help. Explain each step and check the result. Revisit any point you could not explain clearly.",
+  "selfCheckReport": {
+    "arithmeticChecked": true,
+    "workedExamplesChecked": true,
+    "practiceAnswerKeysChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionCount": 6,
+    "flashcardCount": 8,
+    "limitations": [
+      "Original learning and practice content, not an official past paper or official marking instruction.",
+      "Topic mapping is inherited from the Schola manifest; complete syllabus coverage and required depth remain subject to independent curriculum review."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the Schola National 5 curriculum manifest.",
+    "Teaching explanations, worked examples, flashcards and practice questions are original Schola content.",
+    "No official past-paper questions or copyrighted commercial notes are reproduced."
+  ],
+  "curriculumAlignment": {
+    "specification": "National 5 Mathematics course specification, May 2023, version 3.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-mathematics.pdf",
+    "scopeReferences": [
+      "Topic-level mapping inherited from Schola curriculum manifest; detailed mapping requires reviewer confirmation."
+    ],
+    "status": "draft_mapping_for_reviewer",
+    "specificationEdition": "May 2023, version 3.0",
+    "pageReferences": [
+      6
+    ]
+  }
+}

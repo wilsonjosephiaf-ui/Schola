@@ -1,0 +1,228 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Chemistry",
+  "topicId": "chemistry-fertilisers",
+  "topicTitle": "Fertilisers",
+  "contentId": "n5-chemistry-fertilisers-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Chemistry course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Explain the role of nitrogen, phosphorus and potassium nutrients in plant growth.",
+    "Describe ammonia and ammonium salts as fertiliser materials.",
+    "Explain the Haber process and factors affecting its rate and equilibrium.",
+    "Describe the Ostwald process for producing nitric acid."
+  ],
+  "prerequisiteKnowledge": [
+    "Use chemical symbols and formulae accurately.",
+    "Show working in calculations and include units.",
+    "Follow laboratory safety instructions and identify hazards."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Fertiliser",
+      "definition": "A substance added to soil to restore elements essential for healthy plant growth."
+    },
+    {
+      "term": "Ammonia",
+      "definition": "A pungent, colourless gas with formula NH₃ that forms an alkaline solution in water."
+    },
+    {
+      "term": "Haber process",
+      "definition": "Industrial production of ammonia from nitrogen and hydrogen."
+    },
+    {
+      "term": "Equilibrium",
+      "definition": "A dynamic state in a reversible reaction where forward and reverse rates are equal."
+    },
+    {
+      "term": "Catalyst",
+      "definition": "A substance that increases reaction rate and is recovered chemically unchanged."
+    },
+    {
+      "term": "Ostwald process",
+      "definition": "Industrial process using ammonia to produce nitric acid."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Plant nutrients and fertilisers",
+      "body": "Plants require nutrients including nitrogen, phosphorus and potassium for healthy growth. Fertilisers restore essential elements to soil. Nitrogen-containing fertilisers supply nitrogen for making amino acids and proteins. Ammonia and nitric acid are important starting materials for soluble nitrogen-containing fertiliser salts."
+    },
+    {
+      "heading": "Ammonia and ammonium salts",
+      "body": "Ammonia is a pungent, clear, colourless gas. It dissolves in water to produce an alkaline solution. Ammonia reacts with acids to form ammonium salts, for example NH₃(aq) + HCl(aq) → NH₄Cl(aq). No water is formed in this ammonia-acid reaction."
+    },
+    {
+      "heading": "Haber process",
+      "body": "The Haber process produces ammonia: N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The forward reaction is exothermic. Low temperature gives a higher equilibrium yield of ammonia but a slow rate; higher temperature increases rate but favours the reverse reaction. An iron catalyst increases rate. High pressure favours the side with fewer gas molecules, which is the ammonia side."
+    },
+    {
+      "heading": "Ostwald process",
+      "body": "The Ostwald process uses ammonia, oxygen and water to produce nitric acid. A platinum catalyst is used. Nitric acid can then react with ammonia to form ammonium nitrate, a soluble nitrogen fertiliser. Industrial conditions balance reaction rate, yield, cost and safety."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Balance the Haber process equation.",
+      "steps": [
+        "Nitrogen and hydrogen react reversibly to form ammonia.",
+        "One N₂ molecule has two nitrogen atoms, so form 2NH₃.",
+        "2NH₃ contains six hydrogen atoms, so use 3H₂.",
+        "N₂ + 3H₂ ⇌ 2NH₃."
+      ],
+      "answer": "N₂ + 3H₂ ⇌ 2NH₃.",
+      "check": "There are two nitrogen and six hydrogen atoms on each side."
+    },
+    {
+      "prompt": "Explain why a higher pressure favours ammonia production in the Haber process.",
+      "steps": [
+        "There are four moles of gas on the left (1 N₂ + 3 H₂).",
+        "There are two moles of gas on the right (2 NH₃).",
+        "Higher pressure favours the side with fewer gas molecules, so equilibrium shifts towards ammonia."
+      ],
+      "answer": "Higher pressure favours the side with fewer gas molecules, so equilibrium shifts towards ammonia.",
+      "check": "This is the equilibrium yield effect; pressure also affects operating cost."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Saying the iron catalyst changes the equilibrium position.",
+      "correction": "A catalyst increases the rates of forward and reverse reactions but does not change equilibrium position."
+    },
+    {
+      "mistake": "Saying high temperature gives the highest ammonia equilibrium yield.",
+      "correction": "The forward Haber reaction is exothermic, so lower temperature favours ammonia at equilibrium."
+    },
+    {
+      "mistake": "Forgetting that high pressure favours fewer gas molecules.",
+      "correction": "Compare gas molecule counts on each side."
+    },
+    {
+      "mistake": "Calling ammonia an acid.",
+      "correction": "Ammonia dissolves in water to produce an alkaline solution."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is the formula of ammonia?",
+      "back": "NH₃."
+    },
+    {
+      "front": "Which catalyst is used in the Haber process?",
+      "back": "Iron."
+    },
+    {
+      "front": "What is the balanced Haber equation?",
+      "back": "N₂ + 3H₂ ⇌ 2NH₃."
+    },
+    {
+      "front": "Which catalyst is used in the Ostwald process?",
+      "back": "Platinum."
+    },
+    {
+      "front": "What does a catalyst change?",
+      "back": "Reaction rate, not equilibrium position."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "chemistry-fertilisers-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "State two elements supplied by fertilisers that are needed for plant growth.",
+      "expectedAnswer": "Any two: nitrogen, phosphorus or potassium.",
+      "hint": "Two valid nutrients.",
+      "markingGuidance": "Award up to 1 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Two valid nutrients."
+    },
+    {
+      "id": "chemistry-fertilisers-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why low temperature gives a higher equilibrium yield of ammonia in the Haber process.",
+      "expectedAnswer": "The forward reaction is exothermic, so lowering temperature favours the forward direction and shifts equilibrium towards ammonia.",
+      "hint": "Mention exothermic reaction and equilibrium shift.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Mention exothermic reaction and equilibrium shift."
+    },
+    {
+      "id": "chemistry-fertilisers-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why an iron catalyst is used in the Haber process.",
+      "expectedAnswer": "It increases reaction rate so equilibrium is reached faster; it does not change equilibrium yield.",
+      "hint": "Mention faster rate and unchanged equilibrium position.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Mention faster rate and unchanged equilibrium position."
+    },
+    {
+      "id": "chemistry-fertilisers-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Write the balanced Haber process equation.",
+      "expectedAnswer": "N₂ + 3H₂ ⇌ 2NH₃",
+      "hint": "Balance atoms on both sides.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Balance atoms on both sides."
+    },
+    {
+      "id": "chemistry-fertilisers-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which catalyst is used in the Haber process?",
+      "options": [
+        "Iron",
+        "Platinum",
+        "Nickel",
+        "Copper"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Iron",
+      "hint": "It is a transition metal catalyst used for ammonia synthesis.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Iron is the Haber process catalyst."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions, formulae and reaction patterns. Work through one calculation or equation without help, include units and check atoms, charges and significant figures.",
+  "curriculumAlignment": {
+    "specification": "National 5 Chemistry, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-chemistry.pdf",
+    "pageReferences": [
+      17,
+      18
+    ],
+    "scopeReferences": [
+      "Chemical changes and structure",
+      "Nature’s chemistry",
+      "Chemistry in society",
+      "Scientific inquiry and practical analysis"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "apparatusAndTechniques": [],
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed depth, apparatus and practical-skill coverage require review against the current specification and data booklet."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Chemistry, June 2026 version 5.0."
+  ]
+}

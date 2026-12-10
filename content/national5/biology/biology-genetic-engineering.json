@@ -1,0 +1,224 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Biology",
+  "topicId": "biology-genetic-engineering",
+  "topicTitle": "Genetic engineering",
+  "contentId": "n5-biology-genetic-engineering-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Biology course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Describe the main stages of genetic engineering using a bacterial plasmid.",
+    "Explain the roles of enzymes in transferring a gene.",
+    "Discuss examples and implications of genetically modified organisms."
+  ],
+  "prerequisiteKnowledge": [
+    "Use accurate biological vocabulary.",
+    "Understand that biological processes involve structures, substances and changes.",
+    "Read diagrams, data and question command words carefully."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Genetic engineering",
+      "definition": "The deliberate transfer of genetic information from one organism to another."
+    },
+    {
+      "term": "Plasmid",
+      "definition": "A small circular DNA molecule found in bacteria."
+    },
+    {
+      "term": "Restriction enzyme",
+      "definition": "An enzyme used to cut DNA at a particular sequence."
+    },
+    {
+      "term": "Ligase",
+      "definition": "An enzyme that joins DNA fragments together."
+    },
+    {
+      "term": "Host cell",
+      "definition": "The cell that receives the inserted genetic material."
+    },
+    {
+      "term": "GM organism",
+      "definition": "An organism whose genetic material has been changed using genetic engineering."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Purpose and gene selection",
+      "body": "Genetic engineering transfers a selected gene so an organism can show a desired characteristic or produce a useful product. The required gene is identified in the source organism’s DNA. The method uses enzymes and a suitable vector, commonly a bacterial plasmid."
+    },
+    {
+      "heading": "Preparing the gene and plasmid",
+      "body": "The required gene is cut from source DNA using a restriction enzyme. A bacterial plasmid is extracted and cut using the same restriction enzyme so compatible ends are produced. The plasmid acts as a vector to carry the gene."
+    },
+    {
+      "heading": "Joining and transferring DNA",
+      "body": "DNA ligase joins the required gene into the opened plasmid, producing a recombinant plasmid. The recombinant plasmid is inserted into a host bacterial cell. The host cell can reproduce, copying the inserted gene, and may express the gene to make the desired protein."
+    },
+    {
+      "heading": "Applications and evaluation",
+      "body": "Genetic engineering can produce medicines, improve crop traits or alter resistance to pests. Evaluation should consider benefits, possible risks, effects on ecosystems, ethical questions and the need for careful testing and regulation. A balanced answer uses evidence rather than assuming all GM applications are either safe or harmful."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Put the main genetic-engineering stages in order.",
+      "steps": [
+        "Identify and extract the required gene from source DNA.",
+        "Extract and cut a bacterial plasmid using a matching restriction enzyme.",
+        "Use ligase to join the gene into the plasmid, then insert the recombinant plasmid into a host cell."
+      ],
+      "answer": "Use ligase to join the gene into the plasmid, then insert the recombinant plasmid into a host cell.",
+      "check": "The plasmid carries the selected gene into the host cell."
+    },
+    {
+      "prompt": "Explain why the same restriction enzyme is used to cut the gene and plasmid.",
+      "steps": [
+        "It cuts both DNA molecules at matching recognition sequences.",
+        "This creates compatible DNA ends.",
+        "The gene can be joined into the plasmid by DNA ligase."
+      ],
+      "answer": "The gene can be joined into the plasmid by DNA ligase.",
+      "check": "Ligase joins the sugar-phosphate backbone of the DNA fragments."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Saying ligase cuts DNA.",
+      "correction": "Restriction enzymes cut DNA; ligase joins DNA fragments."
+    },
+    {
+      "mistake": "Calling a plasmid a protein.",
+      "correction": "A plasmid is a small circular DNA molecule."
+    },
+    {
+      "mistake": "Placing the gene into the host before the plasmid is prepared.",
+      "correction": "The gene is first inserted into a vector plasmid, then transferred to the host cell."
+    },
+    {
+      "mistake": "Ignoring possible risks and benefits.",
+      "correction": "Evaluate the application in context and consider evidence, environment and ethics."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is the role of a plasmid?",
+      "back": "It acts as a vector carrying the required gene."
+    },
+    {
+      "front": "Which enzyme cuts DNA?",
+      "back": "Restriction enzyme."
+    },
+    {
+      "front": "Which enzyme joins DNA fragments?",
+      "back": "DNA ligase."
+    },
+    {
+      "front": "What is a recombinant plasmid?",
+      "back": "A plasmid containing an inserted gene."
+    },
+    {
+      "front": "What is a GM organism?",
+      "back": "An organism whose genetic material has been changed by genetic engineering."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "biology-genetic-engineering-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "State the role of DNA ligase in genetic engineering.",
+      "expectedAnswer": "It joins the required gene into the cut plasmid.",
+      "hint": "Ligase joins DNA fragments.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Ligase joins DNA fragments."
+    },
+    {
+      "id": "biology-genetic-engineering-q2-v1",
+      "type": "short-answer",
+      "marks": 4,
+      "question": "Describe the main stages from gene selection to insertion into a host bacterium.",
+      "expectedAnswer": "Identify/extract gene; cut gene and plasmid with restriction enzyme; join using ligase; insert recombinant plasmid into host.",
+      "hint": "Give the stages in the correct order.",
+      "markingGuidance": "Award up to 4 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Give the stages in the correct order."
+    },
+    {
+      "id": "biology-genetic-engineering-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Give one possible benefit and one issue to consider for GM crops.",
+      "expectedAnswer": "Benefit: improved yield or pest resistance. Issue: possible environmental effects or ethical concerns.",
+      "hint": "Accept relevant benefit and balanced issue.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Accept relevant benefit and balanced issue."
+    },
+    {
+      "id": "biology-genetic-engineering-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why a plasmid is useful as a vector.",
+      "expectedAnswer": "It is small circular bacterial DNA that can carry an inserted gene into a host cell.",
+      "hint": "Mention gene insertion and transfer to host.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Mention gene insertion and transfer to host."
+    },
+    {
+      "id": "biology-genetic-engineering-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which enzyme joins a required gene into a plasmid?",
+      "options": [
+        "DNA ligase",
+        "Amylase",
+        "Lipase",
+        "Catalase"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "DNA ligase",
+      "hint": "One enzyme cuts; another joins.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "DNA ligase joins DNA fragments."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key terms and process sequence, then answer one question without help. Explain the biological reason for each step and check your answer against the evidence.",
+  "curriculumAlignment": {
+    "specification": "National 5 Biology, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/foi-26-27-178-2026-06-n5-course-spec-biology.pdf",
+    "pageReferences": [
+      6
+    ],
+    "scopeReferences": [
+      "Cell biology",
+      "Biology: multicellular organisms",
+      "Biology: life on Earth",
+      "Apparatus and techniques where relevant"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed scope, apparatus/technique coverage and depth require review against the current specification and course support notes."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Biology, June 2026 version 5.0."
+  ]
+}

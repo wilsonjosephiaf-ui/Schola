@@ -1,0 +1,228 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Chemistry",
+  "topicId": "chemistry-ionic-bonding-and-properties",
+  "topicTitle": "Ionic bonding and properties",
+  "contentId": "n5-chemistry-ionic-bonding-and-properties-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Chemistry course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Explain how positive and negative ions form.",
+    "Describe ionic bonding and lattice structures.",
+    "Write ionic formulae using ion charges/valencies.",
+    "Explain melting point, solubility and electrical conductivity of ionic compounds."
+  ],
+  "prerequisiteKnowledge": [
+    "Use chemical symbols and formulae accurately.",
+    "Show working in calculations and include units.",
+    "Follow laboratory safety instructions and identify hazards."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Ion",
+      "definition": "An atom or group of atoms with an electrical charge."
+    },
+    {
+      "term": "Cation",
+      "definition": "A positively charged ion."
+    },
+    {
+      "term": "Anion",
+      "definition": "A negatively charged ion."
+    },
+    {
+      "term": "Ionic bond",
+      "definition": "Electrostatic attraction between oppositely charged ions."
+    },
+    {
+      "term": "Lattice",
+      "definition": "A regular repeating arrangement of ions in a solid."
+    },
+    {
+      "term": "Electrolyte",
+      "definition": "A liquid or solution containing mobile ions that can conduct electricity."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Formation of ions",
+      "body": "Metal atoms generally lose electrons to form positive ions. Non-metal atoms generally gain electrons to form negative ions. The number of electrons lost or gained gives the ion charge. Ion-electron equations show electron loss or gain, for example Mg → Mg²⁺ + 2e⁻."
+    },
+    {
+      "heading": "Ionic bonding and lattices",
+      "body": "An ionic bond is the electrostatic attraction between positive and negative ions. Ionic compounds form a regular lattice in which each positive ion is surrounded by negative ions and each negative ion by positive ions. The formula shows the simplest whole-number ratio of ions, not a discrete molecule."
+    },
+    {
+      "heading": "Properties of ionic compounds",
+      "body": "Ionic compounds generally have high melting and boiling points because strong attractions between oppositely charged ions must be overcome. Many dissolve in water as water molecules surround and separate the ions. Solubility varies between compounds."
+    },
+    {
+      "heading": "Electrical conductivity",
+      "body": "Solid ionic compounds do not conduct electricity because ions are fixed in the lattice. When molten or dissolved in water, ions are free to move and carry charge, so the substance conducts. Positive ions move towards the negative electrode and negative ions towards the positive electrode."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Write the formula for magnesium chloride.",
+      "steps": [
+        "Magnesium forms Mg²⁺.",
+        "Chlorine forms Cl⁻.",
+        "Two chloride ions are needed to balance one magnesium ion.",
+        "Formula = MgCl₂."
+      ],
+      "answer": "Formula = MgCl₂.",
+      "check": "Total charge is +2 + 2(−1) = 0."
+    },
+    {
+      "prompt": "Explain why solid sodium chloride does not conduct electricity but molten sodium chloride does.",
+      "steps": [
+        "In the solid, sodium and chloride ions are held in fixed lattice positions.",
+        "They cannot move to carry charge.",
+        "When molten, the lattice breaks down and ions can move freely, carrying charge."
+      ],
+      "answer": "When molten, the lattice breaks down and ions can move freely, carrying charge.",
+      "check": "Conductivity requires mobile charged particles."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Writing MgCl instead of MgCl₂.",
+      "correction": "Balance total positive and negative charge to give a neutral formula."
+    },
+    {
+      "mistake": "Saying ionic bonds are shared electron pairs.",
+      "correction": "Ionic bonding is electrostatic attraction between oppositely charged ions."
+    },
+    {
+      "mistake": "Saying solid ionic compounds conduct electricity.",
+      "correction": "The ions are fixed in the solid lattice and cannot move."
+    },
+    {
+      "mistake": "Calling the formula a molecule.",
+      "correction": "An ionic formula gives the simplest ratio of ions in a lattice."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is a cation?",
+      "back": "A positively charged ion."
+    },
+    {
+      "front": "What is an anion?",
+      "back": "A negatively charged ion."
+    },
+    {
+      "front": "What holds an ionic lattice together?",
+      "back": "Electrostatic attraction between opposite charges."
+    },
+    {
+      "front": "When can ionic compounds conduct?",
+      "back": "When molten or dissolved, because ions can move."
+    },
+    {
+      "front": "Formula of aluminium oxide?",
+      "back": "Al₂O₃."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "chemistry-ionic-bonding-and-properties-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Write the formula for aluminium oxide using Al³⁺ and O²⁻.",
+      "expectedAnswer": "Al₂O₃",
+      "hint": "Two Al³⁺ give +6 and three O²⁻ give −6.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Two Al³⁺ give +6 and three O²⁻ give −6."
+    },
+    {
+      "id": "chemistry-ionic-bonding-and-properties-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why ionic compounds usually have high melting points.",
+      "expectedAnswer": "Strong electrostatic attractions between oppositely charged ions in the lattice require much energy to overcome.",
+      "hint": "Mention lattice and strong attractions.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Mention lattice and strong attractions."
+    },
+    {
+      "id": "chemistry-ionic-bonding-and-properties-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why aqueous sodium chloride conducts electricity.",
+      "expectedAnswer": "It contains mobile Na⁺ and Cl⁻ ions that move and carry charge.",
+      "hint": "Mention mobile ions.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Mention mobile ions."
+    },
+    {
+      "id": "chemistry-ionic-bonding-and-properties-q4-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Write the ion-electron equation for a sodium atom forming a sodium ion.",
+      "expectedAnswer": "Na → Na⁺ + e⁻",
+      "hint": "One electron is lost.",
+      "markingGuidance": "Award up to 1 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "One electron is lost."
+    },
+    {
+      "id": "chemistry-ionic-bonding-and-properties-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which particles carry charge through molten sodium chloride?",
+      "options": [
+        "Mobile ions",
+        "Free electrons only",
+        "Neutral atoms",
+        "Protons in the nucleus"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Mobile ions",
+      "hint": "The ionic lattice has melted, allowing charged particles to move.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Mobile sodium and chloride ions carry charge."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions, formulae and reaction patterns. Work through one calculation or equation without help, include units and check atoms, charges and significant figures.",
+  "curriculumAlignment": {
+    "specification": "National 5 Chemistry, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-chemistry.pdf",
+    "pageReferences": [
+      7,
+      8
+    ],
+    "scopeReferences": [
+      "Chemical changes and structure",
+      "Nature’s chemistry",
+      "Chemistry in society",
+      "Scientific inquiry and practical analysis"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "apparatusAndTechniques": [],
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed depth, apparatus and practical-skill coverage require review against the current specification and data booklet."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Chemistry, June 2026 version 5.0."
+  ]
+}

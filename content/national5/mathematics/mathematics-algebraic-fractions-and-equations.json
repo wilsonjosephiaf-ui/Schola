@@ -1,0 +1,353 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Mathematics",
+  "topicId": "mathematics-algebraic-fractions-and-equations",
+  "topicTitle": "Algebraic fractions and equations",
+  "contentId": "n5-maths-algebraic-fractions-and-equations-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content mapped provisionally to the National 5 Mathematics course specification, May 2023 version 3.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Simplify algebraic fractions by cancelling common factors.",
+    "State restrictions that make a denominator non-zero.",
+    "Add and subtract algebraic fractions using a common denominator.",
+    "Solve linear equations containing algebraic fractions."
+  ],
+  "prerequisiteKnowledge": [
+    "Confident use of arithmetic and positive/negative numbers.",
+    "Read the question carefully and record units where relevant.",
+    "Show working clearly and check answers using an alternative method where possible."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Algebraic fraction",
+      "definition": "A fraction containing one or more algebraic expressions."
+    },
+    {
+      "term": "Factor",
+      "definition": "An expression multiplied by another expression."
+    },
+    {
+      "term": "Common denominator",
+      "definition": "A denominator shared by two or more fractions."
+    },
+    {
+      "term": "Restriction",
+      "definition": "A value that is not allowed because it makes a denominator zero."
+    },
+    {
+      "term": "Equivalent expression",
+      "definition": "A different expression with the same value for all allowed values."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Simplifying algebraic fractions",
+      "body": "Factorise the numerator and denominator before cancelling. Cancel common factors, not individual terms. For example, (x² − 9)/(x + 3) = ((x − 3)(x + 3))/(x + 3) = x − 3, provided x ≠ −3."
+    },
+    {
+      "heading": "Restrictions",
+      "body": "A denominator cannot equal zero. Find values that make each original denominator zero and exclude them from the domain. Keep these restrictions even if a factor later cancels; cancellation does not make the original expression defined at that value."
+    },
+    {
+      "heading": "Adding and subtracting",
+      "body": "Find a common denominator, rewrite each fraction, combine the numerators and simplify. Do not add denominators. Factorise where useful and state any restrictions inherited from the original denominators."
+    },
+    {
+      "heading": "Solving equations",
+      "body": "Multiply every term by the lowest common denominator to remove fractions, while retaining restrictions. Solve the resulting equation and check that the solution does not make an original denominator zero."
+    },
+    {
+      "heading": "Four operations with algebraic fractions",
+      "body": "For multiplication, multiply numerators together and denominators together, then factorise and cancel common factors. For division, multiply by the reciprocal of the second fraction. For addition and subtraction, find a common denominator first. Record restrictions from every original denominator."
+    },
+    {
+      "heading": "Linear equations and inequations",
+      "body": "Solve linear equations by applying the same operation to both sides. With rational coefficients, clear fractions by multiplying every term by a common denominator. Solve a linear inequation in a similar way, but reverse the inequality sign whenever both sides are multiplied or divided by a negative number. Represent a solution set on a number line when requested."
+    },
+    {
+      "heading": "Changing the subject of a formula",
+      "body": "Undo operations in reverse order while keeping the equation balanced. If the required subject appears in more than one term, collect those terms together and factor it out. If a square is involved, isolate the squared expression before taking square roots; remember both roots where the context allows them."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Simplify (x² − 16)/(x + 4).",
+      "steps": [
+        "Factorise the numerator: x² − 16 = (x − 4)(x + 4).",
+        "Cancel the common factor x + 4.",
+        "The simplified expression is x − 4, with x ≠ −4."
+      ],
+      "answer": "The simplified expression is x − 4, with x ≠ −4.",
+      "check": "The restriction comes from the original denominator, even though the factor cancels."
+    },
+    {
+      "prompt": "Simplify 2/x + 3/(2x).",
+      "steps": [
+        "Use common denominator 2x.",
+        "Rewrite 2/x as 4/(2x).",
+        "Add: 4/(2x) + 3/(2x) = 7/(2x)."
+      ],
+      "answer": "Add: 4/(2x) + 3/(2x) = 7/(2x).",
+      "check": "The original denominators require x ≠ 0."
+    },
+    {
+      "prompt": "Solve 1/x + 1/2 = 1, where x ≠ 0.",
+      "steps": [
+        "Multiply every term by 2x: 2 + x = 2x.",
+        "Subtract x from both sides: 2 = x.",
+        "So x = 2."
+      ],
+      "answer": "So x = 2.",
+      "check": "x = 2 is allowed because it is not zero; substitution gives 1/2 + 1/2 = 1."
+    },
+    {
+      "prompt": "Simplify (3x/4) × (8/(9x)), where x ≠ 0.",
+      "steps": [
+        "Multiply numerators and denominators: (3x × 8)/(4 × 9x).",
+        "Cancel the common non-zero factor x and simplify 24/36.",
+        "The result is 2/3."
+      ],
+      "answer": "The result is 2/3.",
+      "check": "The original denominator includes x, so x must not be zero."
+    },
+    {
+      "prompt": "Solve 3(x − 2)/4 = 6.",
+      "steps": [
+        "Multiply both sides by 4: 3(x − 2) = 24.",
+        "Divide by 3: x − 2 = 8.",
+        "Add 2: x = 10."
+      ],
+      "answer": "Add 2: x = 10.",
+      "check": "Substitution gives 3(8)/4 = 6."
+    },
+    {
+      "prompt": "Make h the subject of V = lwh.",
+      "steps": [
+        "Divide both sides by lw, assuming l and w are non-zero.",
+        "V/(lw) = h.",
+        "Therefore h = V/(lw)."
+      ],
+      "answer": "Therefore h = V/(lw).",
+      "check": "Substituting this expression into lwh gives V."
+    },
+    {
+      "prompt": "Solve  −2x + 5 < 11.",
+      "steps": [
+        "Subtract 5: −2x < 6.",
+        "Divide by −2 and reverse the inequality sign.",
+        "x > −3."
+      ],
+      "answer": "x > −3.",
+      "check": "For example, x = 0 satisfies −2(0)+5 < 11."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Cancelling terms across addition, such as (x + 2)/x = 2.",
+      "correction": "Only cancel common factors after factorising."
+    },
+    {
+      "mistake": "Forgetting denominator restrictions.",
+      "correction": "Record values that make every original denominator zero."
+    },
+    {
+      "mistake": "Adding denominators when adding fractions.",
+      "correction": "Use a common denominator and add only the numerators."
+    },
+    {
+      "mistake": "Multiplying only some terms by the common denominator.",
+      "correction": "Apply the multiplier to every term on both sides."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What must be factorised before cancelling?",
+      "back": "The numerator and denominator."
+    },
+    {
+      "front": "Why is x ≠ 0 for 3/x?",
+      "back": "The denominator cannot be zero."
+    },
+    {
+      "front": "Can you cancel a term across addition?",
+      "back": "No; cancellation applies to common factors."
+    },
+    {
+      "front": "Common denominator for 1/x and 1/2?",
+      "back": "2x, with x ≠ 0."
+    },
+    {
+      "front": "What happens to restrictions after cancellation?",
+      "back": "Restrictions from the original denominator remain."
+    },
+    {
+      "front": "How can you clear algebraic fractions in an equation?",
+      "back": "Multiply every term by the lowest common denominator."
+    },
+    {
+      "front": "How do you multiply algebraic fractions?",
+      "back": "Multiply tops and multiply bottoms, then simplify."
+    },
+    {
+      "front": "How do you divide algebraic fractions?",
+      "back": "Multiply by the reciprocal of the second fraction."
+    },
+    {
+      "front": "When do you reverse an inequality sign?",
+      "back": "When multiplying or dividing both sides by a negative."
+    },
+    {
+      "front": "What must be recorded when simplifying algebraic fractions?",
+      "back": "Values excluded by original zero denominators."
+    },
+    {
+      "front": "How do you change the subject of a formula?",
+      "back": "Undo operations while keeping both sides balanced."
+    },
+    {
+      "front": "What if the subject occurs in two terms?",
+      "back": "Collect and factor out the subject."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "algebraic-fractions-and-equations-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Simplify (x² − 25)/(x − 5), stating the restriction.",
+      "expectedAnswer": "x + 5, x ≠ 5",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Factorise (x−5)(x+5), cancel x−5; original denominator excludes 5.",
+      "hint": "Factorise (x−5)(x+5), cancel x−5; original denominator excludes 5."
+    },
+    {
+      "id": "algebraic-fractions-and-equations-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Simplify 1/a + 2/(3a), stating the restriction.",
+      "expectedAnswer": "5/(3a), a ≠ 0",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Rewrite 1/a as 3/(3a), then add numerators.",
+      "hint": "Rewrite 1/a as 3/(3a), then add numerators."
+    },
+    {
+      "id": "algebraic-fractions-and-equations-q3-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Solve 1/x = 1/4, where x ≠ 0.",
+      "expectedAnswer": "x = 4",
+      "markingGuidance": "Award up to 1 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Cross-multiply or multiply both sides by 4x.",
+      "hint": "Cross-multiply or multiply both sides by 4x."
+    },
+    {
+      "id": "algebraic-fractions-and-equations-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Solve 2/(x−1) = 1, stating any restriction.",
+      "expectedAnswer": "x = 3; x ≠ 1",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Multiply by x−1: 2 = x−1, so x=3; exclude x=1.",
+      "hint": "Multiply by x−1: 2 = x−1, so x=3; exclude x=1."
+    },
+    {
+      "id": "mathematics-algebraic-fractions-and-equations-extension-q1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Simplify (2x/3) ÷ (4x/9), where x ≠ 0.",
+      "expectedAnswer": "3/2",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Multiply by reciprocal: (2x/3)×(9/4x)=18/12=3/2.",
+      "hint": "Multiply by reciprocal: (2x/3)×(9/4x)=18/12=3/2."
+    },
+    {
+      "id": "mathematics-algebraic-fractions-and-equations-extension-q2",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Solve 5x/3 = 10.",
+      "expectedAnswer": "x = 6",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Multiply both sides by 3, then divide by 5.",
+      "hint": "Multiply both sides by 3, then divide by 5."
+    },
+    {
+      "id": "mathematics-algebraic-fractions-and-equations-extension-q3",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Solve 4 − 3x ≥ 10.",
+      "expectedAnswer": "x ≤ −2",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Subtract 4: −3x≥6; divide by −3 and reverse the sign.",
+      "hint": "Subtract 4: −3x≥6; divide by −3 and reverse the sign."
+    },
+    {
+      "id": "mathematics-algebraic-fractions-and-equations-extension-q4",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Make r the subject of A = πr² for r ≥ 0.",
+      "expectedAnswer": "r = √(A/π)",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Divide by π then take the non-negative square root.",
+      "hint": "Divide by π then take the non-negative square root."
+    },
+    {
+      "id": "mathematics-algebraic-fractions-and-equations-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "For which value is 5/(x − 2) undefined?",
+      "options": [
+        "x = 2",
+        "x = 0",
+        "x = 5",
+        "x = −2"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "x = 2",
+      "hint": "Set the denominator equal to zero to find the restriction.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "x − 2 = 0 when x = 2."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions and formulae, then solve one question without help. Explain each step and check the result. Revisit any point you could not explain clearly.",
+  "selfCheckReport": {
+    "arithmeticChecked": true,
+    "workedExamplesChecked": true,
+    "practiceAnswerKeysChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionCount": 9,
+    "flashcardCount": 12,
+    "limitations": [
+      "Original learning and practice content, not an official past paper or official marking instruction.",
+      "The topic-level alignment is a draft mapping to the May 2023 National 5 Mathematics specification. A qualified reviewer must verify exact coverage, teaching depth and local course sequencing."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the Schola National 5 curriculum manifest.",
+    "Teaching explanations, worked examples, flashcards and practice questions are original Schola content.",
+    "No official past-paper questions or copyrighted commercial notes are reproduced."
+  ],
+  "curriculumAlignment": {
+    "specification": "National 5 Mathematics course specification, May 2023, version 3.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-mathematics.pdf",
+    "scopeReferences": [
+      "Simplifying algebraic fractions",
+      "Four operations with algebraic fractions",
+      "Linear equations and inequations with rational coefficients",
+      "Changing the subject of linear formulae and formulae involving squares/roots"
+    ],
+    "status": "draft_mapping_for_reviewer",
+    "specificationEdition": "May 2023, version 3.0",
+    "pageReferences": [
+      5,
+      6
+    ]
+  }
+}

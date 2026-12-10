@@ -1,0 +1,232 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Chemistry",
+  "topicId": "chemistry-chemical-analysis",
+  "topicTitle": "Chemical analysis",
+  "contentId": "n5-chemistry-chemical-analysis-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Chemistry course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Identify common laboratory apparatus and its use.",
+    "Describe filtration, gas collection, heating and salt preparation.",
+    "Explain titration, flame tests, gas tests and precipitation.",
+    "Present and evaluate experimental data."
+  ],
+  "prerequisiteKnowledge": [
+    "Use chemical symbols and formulae accurately.",
+    "Show working in calculations and include units.",
+    "Follow laboratory safety instructions and identify hazards."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Filtrate",
+      "definition": "The liquid that passes through filter paper."
+    },
+    {
+      "term": "Residue",
+      "definition": "The solid left on filter paper after filtration."
+    },
+    {
+      "term": "Titration",
+      "definition": "Accurate measurement of solution volumes to determine a concentration."
+    },
+    {
+      "term": "Concordant titres",
+      "definition": "Titration volumes that agree within the accepted tolerance."
+    },
+    {
+      "term": "Precipitate",
+      "definition": "An insoluble solid formed when solutions react."
+    },
+    {
+      "term": "Standard solution",
+      "definition": "A solution with accurately known concentration."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Common apparatus",
+      "body": "A conical flask is used to hold and swirl a reaction mixture. A beaker holds or mixes liquids. A measuring cylinder measures approximate volumes. A pipette with safety filler measures a fixed accurate volume; a burette delivers a variable accurate volume. A thermometer measures temperature. A funnel and filter paper separate residue from filtrate; an evaporating basin is used to evaporate solvent."
+    },
+    {
+      "heading": "General practical techniques",
+      "body": "Filtration separates an insoluble solid from a liquid. Gases can be collected over water when they are relatively insoluble. A gas denser than air can be collected in an upright jar as it sinks and pushes air out; a gas less dense than air can be collected in an inverted jar as it rises and pushes air out. Heating can use a Bunsen burner or electric hotplate. Soluble salts can be prepared using acids and suitable reactants; insoluble salts can be made by precipitation."
+    },
+    {
+      "heading": "Titration and analytical tests",
+      "body": "Titration determines accurately the volumes needed to reach an end-point; an indicator usually shows the colour change. Concordant titres are within 0.2 cm³. Flame tests can identify some metal ions: sodium gives yellow, potassium lilac, lithium crimson, calcium orange-red and copper blue-green. Simple gas tests include hydrogen giving a squeaky pop, oxygen relighting a glowing splint and carbon dioxide turning limewater milky."
+    },
+    {
+      "heading": "Precipitation and reporting",
+      "body": "Precipitation occurs when two solutions react to form an insoluble salt. Solubility information can predict whether a precipitate forms and can help identify ions. Record data in tables with headings and units. Present results in suitable bar, line or scatter graphs, calculate means and use a line of best fit where appropriate. Evaluate procedures and justify improvements."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "A student obtains titres of 24.10 cm³, 24.20 cm³ and 24.60 cm³. Identify the concordant pair.",
+      "steps": [
+        "Compare the differences between readings.",
+        "24.10 and 24.20 differ by 0.10 cm³.",
+        "24.20 and 24.60 differ by 0.40 cm³.",
+        "The concordant pair is 24.10 cm³ and 24.20 cm³."
+      ],
+      "answer": "The concordant pair is 24.10 cm³ and 24.20 cm³.",
+      "check": "Concordant titres are within 0.2 cm³."
+    },
+    {
+      "prompt": "A gas relights a glowing splint. Identify the gas.",
+      "steps": [
+        "A glowing splint relights in oxygen.",
+        "The gas is oxygen."
+      ],
+      "answer": "The gas is oxygen.",
+      "check": "This is the standard test for oxygen."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Using a measuring cylinder for the most accurate titration volume.",
+      "correction": "Use a pipette for a fixed accurate volume and a burette for accurate variable delivery."
+    },
+    {
+      "mistake": "Confusing residue and filtrate.",
+      "correction": "Residue stays on the filter paper; filtrate passes through."
+    },
+    {
+      "mistake": "Calling all gas collection methods interchangeable.",
+      "correction": "Choose a method based on gas solubility and density."
+    },
+    {
+      "mistake": "Reporting graph axes without units.",
+      "correction": "Label axes with quantity and unit and use a suitable scale."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is the liquid collected after filtration?",
+      "back": "Filtrate."
+    },
+    {
+      "front": "What is the solid left on filter paper?",
+      "back": "Residue."
+    },
+    {
+      "front": "What tolerance defines concordant titres?",
+      "back": "Within 0.2 cm³."
+    },
+    {
+      "front": "Which gas relights a glowing splint?",
+      "back": "Oxygen."
+    },
+    {
+      "front": "What happens when carbon dioxide is bubbled through limewater?",
+      "back": "It turns milky/cloudy."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "chemistry-chemical-analysis-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State the use of a burette and a pipette in titration.",
+      "expectedAnswer": "A burette delivers a variable accurate volume; a pipette measures a fixed accurate volume.",
+      "hint": "Correct use for both apparatus.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Correct use for both apparatus."
+    },
+    {
+      "id": "chemistry-chemical-analysis-q2-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "A gas gives a squeaky pop with a lit splint. Identify it.",
+      "expectedAnswer": "Hydrogen",
+      "hint": "Hydrogen burns with a squeaky pop.",
+      "markingGuidance": "Award up to 1 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Hydrogen burns with a squeaky pop."
+    },
+    {
+      "id": "chemistry-chemical-analysis-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain the difference between residue and filtrate.",
+      "expectedAnswer": "Residue is the solid trapped by filter paper; filtrate is the liquid that passes through.",
+      "hint": "Define both terms.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Define both terms."
+    },
+    {
+      "id": "chemistry-chemical-analysis-q4-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Two titres are 19.80 cm³ and 19.95 cm³. Are they concordant?",
+      "expectedAnswer": "Yes",
+      "hint": "Difference = 0.",
+      "markingGuidance": "Award up to 1 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Difference = 0.15 cm³, within 0.2 cm³."
+    },
+    {
+      "id": "chemistry-chemical-analysis-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which apparatus delivers an accurate variable volume in a titration?",
+      "options": [
+        "Burette",
+        "Beaker",
+        "Conical flask",
+        "Evaporating basin"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Burette",
+      "hint": "It has a tap and graduated scale.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "A burette delivers an accurate variable volume."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions, formulae and reaction patterns. Work through one calculation or equation without help, include units and check atoms, charges and significant figures.",
+  "curriculumAlignment": {
+    "specification": "National 5 Chemistry, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-chemistry.pdf",
+    "pageReferences": [
+      19,
+      20,
+      21
+    ],
+    "scopeReferences": [
+      "Chemical changes and structure",
+      "Nature’s chemistry",
+      "Chemistry in society",
+      "Scientific inquiry and practical analysis"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "apparatusAndTechniques": [
+    "Apparatus: conical flask, beaker, measuring cylinder, delivery tube, dropper, test/boiling tubes, funnel, filter paper, evaporating basin, pipette with safety filler, burette and thermometer.",
+    "Techniques: filtration, balance use, gas collection over water or by displacement of air, heating with Bunsen burner/hotplate, preparation of soluble and insoluble salts, conductivity testing, electrochemical cells, electrolysis and heat-energy determination.",
+    "Analytical methods: titration, flame tests, gas tests and precipitation tests."
+  ],
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed depth, apparatus and practical-skill coverage require review against the current specification and data booklet."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Chemistry, June 2026 version 5.0."
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "English",
+  "topicId": "english-critical-essay-planning",
+  "topicTitle": "Critical essay planning",
+  "contentId": "n5-english-critical-essay-planning-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to National 5 English course specification, September 2025 version 6.0. Qualified English teacher review remains required."
+  },
+  "learningObjectives": [
+    "Interpret an essay question and identify its key focus.",
+    "Develop a clear line of argument.",
+    "Plan analytical paragraphs with relevant evidence.",
+    "Write a focused introduction and conclusion."
+  ],
+  "prerequisiteKnowledge": [
+    "Read the task carefully and identify its purpose.",
+    "Use evidence from the text or task where appropriate.",
+    "Plan, structure and proofread responses."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Line of argument",
+      "definition": "The central answer or viewpoint developed throughout an essay."
+    },
+    {
+      "term": "Thesis",
+      "definition": "A concise statement of the main argument."
+    },
+    {
+      "term": "Topic sentence",
+      "definition": "A sentence introducing the main point of a paragraph."
+    },
+    {
+      "term": "Evidence",
+      "definition": "A quotation or specific detail supporting a point."
+    },
+    {
+      "term": "Analysis",
+      "definition": "Explanation of how evidence creates meaning or supports an argument."
+    },
+    {
+      "term": "Conclusion",
+      "definition": "A final section drawing together the argument without introducing new points."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Unpacking the question",
+      "body": "Identify the command word, the text type or context and the specific focus. A question about conflict, for example, requires analysis of conflict rather than a general account of the whole text. Rephrase the question as a clear task before planning."
+    },
+    {
+      "heading": "Developing a line of argument",
+      "body": "Choose a text that fits the question. Decide the main interpretation you will develop and select two or three strong aspects of the text that support it. Each paragraph should add a new point to the overall argument."
+    },
+    {
+      "heading": "Planning analytical paragraphs",
+      "body": "A paragraph can introduce a point, provide concise evidence, analyse the writer’s technique or detail, and link back to the question. Avoid using a rigid formula if it makes the writing mechanical; the essential parts are a clear point, relevant evidence and developed analysis."
+    },
+    {
+      "heading": "Introduction and conclusion",
+      "body": "An introduction identifies the text and writer, addresses the question and establishes the line of argument. A conclusion summarises how the main points support the argument. Do not introduce a new quotation or a new argument in the conclusion."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Plan an essay for: “Choose a text in which a character faces a difficult decision. Explain how the writer makes this important.”",
+      "steps": [
+        "Identify the focus: a character’s difficult decision and its importance.",
+        "Select the character and the decision from the studied text.",
+        "Plan a paragraph on the pressure leading to the decision, one on the moment of choice and one on the consequences.",
+        "Choose precise evidence for each point and explain its effect on character or theme."
+      ],
+      "answer": "Choose precise evidence for each point and explain its effect on character or theme.",
+      "check": "The plan stays focused on the decision and explains why it matters to the wider text."
+    },
+    {
+      "prompt": "Improve a weak thesis: “The book is interesting and has many events.”",
+      "steps": [
+        "The statement does not answer a specific essay question.",
+        "Identify the key character, conflict or theme relevant to the question.",
+        "Make a clear claim that can be supported by evidence."
+      ],
+      "answer": "Make a clear claim that can be supported by evidence.",
+      "check": "A stronger thesis might be: “The writer presents the character’s isolation as the main force driving the conflict and shaping the ending.”"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Planning the whole plot rather than the essay question.",
+      "correction": "Select only events and evidence that support the question."
+    },
+    {
+      "mistake": "Using a vague thesis.",
+      "correction": "State a clear interpretation that can be developed."
+    },
+    {
+      "mistake": "Writing paragraphs that only retell events.",
+      "correction": "Analyse how the writer’s choices create meaning."
+    },
+    {
+      "mistake": "Adding new evidence in the conclusion.",
+      "correction": "Use the conclusion to draw together the argument already developed."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is a thesis?",
+      "back": "A concise statement of the main argument."
+    },
+    {
+      "front": "What should a topic sentence do?",
+      "back": "Introduce the main point of a paragraph."
+    },
+    {
+      "front": "What is analysis?",
+      "back": "Explaining how evidence creates meaning or supports an argument."
+    },
+    {
+      "front": "What belongs in a conclusion?",
+      "back": "A synthesis of the argument, not a new point."
+    },
+    {
+      "front": "What is the first step in planning?",
+      "back": "Unpack the question and identify its specific focus."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "english-critical-essay-planning-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State two things to identify when unpacking an essay question.",
+      "expectedAnswer": "The command word and the specific focus (also text/context).",
+      "hint": "Give two relevant features.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Give two relevant features."
+    },
+    {
+      "id": "english-critical-essay-planning-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Why should each paragraph link to the question?",
+      "expectedAnswer": "It keeps the argument focused and ensures evidence is relevant.",
+      "hint": "Link paragraph relevance to the essay task.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Link paragraph relevance to the essay task."
+    },
+    {
+      "id": "english-critical-essay-planning-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Write a one-sentence thesis for an essay about how setting influences a character.",
+      "expectedAnswer": "A clear argument explaining how the setting shapes the character’s actions or development.",
+      "hint": "The statement must answer the question, not simply name the setting.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "The statement must answer the question, not simply name the setting."
+    },
+    {
+      "id": "english-critical-essay-planning-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which is the strongest topic sentence?",
+      "options": [
+        "The isolated setting increases the character’s fear and shapes the decisions that follow.",
+        "The story has many characters.",
+        "I liked this chapter.",
+        "First, the book begins."
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "The isolated setting increases the character’s fear and shapes the decisions that follow.",
+      "hint": "Choose a sentence that makes an analytical point relevant to a question.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "A strong topic sentence presents a focused argument that can be supported with evidence."
+    },
+    {
+      "id": "english-critical-essay-planning-extended-01",
+      "type": "extended-response",
+      "marks": 5,
+      "question": "Interpret an essay question and identify its key focus. Apply this skill to a text or speaking task you have studied. Write a developed response.",
+      "expectedAnswer": "Self-review using the criteria shown.",
+      "hint": "Plan your main point, choose precise evidence or examples, then explain their significance.",
+      "markingGuidance": "Self-review: relevance to task; clear and developed ideas; precise textual evidence or examples; explanation of effects; coherent structure and accurate language. This is not automatically marked by Schola.",
+      "explanation": "Read your response aloud or review it against the task. Check that every point is relevant, supported and explained; improve any vague statement or unsupported judgement."
+    }
+  ],
+  "revisionPrompt": "Practise one skill without notes. Support each analytical point with precise evidence, explain its significance, and review your response for relevance, clarity, structure and accuracy.",
+  "curriculumAlignment": {
+    "specification": "National 5 English course specification, September 2025 version 6.0",
+    "specificationEdition": "September 2025, version 6.0",
+    "sourceUrl": "https://www.sqa.org.uk/files_ccc/n5-course-spec-english.pdf",
+    "pageReferences": [
+      6,
+      7
+    ],
+    "scopeReferences": [
+      "Reading for understanding, analysis and evaluation",
+      "Critical reading and Scottish literature",
+      "Writing portfolio: creative or discursive writing",
+      "Spoken language performance"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning content, not official specimen questions or marking instructions.",
+      "Extended responses are saved for learner self-review; they are not automatically scored.",
+      "The Scottish set-text pack is a generic analysis framework. Learners must use the exact text selected by their centre from the current official set-text list."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original examples and practice prompts authored for Schola.",
+    "Specification source: National 5 English course specification, September 2025 version 6.0."
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Computing Science",
+  "topicId": "computing-science-website-structure-and-interface-design",
+  "topicTitle": "Website structure and interface design",
+  "contentId": "n5-computing-science-website-structure-and-interface-design-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to the National 5 Computing Science course specification, May 2023 version 3.0, and January 2026 course-support mapping version 4. Qualified Computing Science teacher review remains required."
+  },
+  "learningObjectives": [
+    "Plan a website structure with a home page and linked pages.",
+    "Design consistent navigation and readable layouts using wireframes.",
+    "Choose appropriate media formats and understand compression.",
+    "Explain copyright responsibilities for web content."
+  ],
+  "prerequisiteKnowledge": [
+    "Use precise computing terminology.",
+    "Trace program statements in execution order.",
+    "Follow safe and responsible computing practices."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Home page",
+      "definition": "The main entry page of a website."
+    },
+    {
+      "term": "Navigation",
+      "definition": "Links and controls that help users move between pages."
+    },
+    {
+      "term": "Wireframe",
+      "definition": "A low-detail plan of page layout and content."
+    },
+    {
+      "term": "Resolution",
+      "definition": "The number of pixels in a bitmap image."
+    },
+    {
+      "term": "Sampling rate",
+      "definition": "The number of audio samples taken per second."
+    },
+    {
+      "term": "Copyright",
+      "definition": "Legal protection for original creative work."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Website structure",
+      "body": "A small website can have a home page linked to a maximum of four multimedia pages, plus necessary external links. Plan the page hierarchy and navigation so users can reach required information easily. Use consistent names and links across pages."
+    },
+    {
+      "heading": "User-interface design",
+      "body": "A wireframe shows page layout, navigation, headings, text, images, audio or video placement. Consider readability, contrast, consistency and the needs of the end user. A low-fidelity prototype can be reviewed before full implementation."
+    },
+    {
+      "heading": "Media formats and file size",
+      "body": "WAV audio is generally uncompressed and has high quality but large file size; MP3 uses compression to reduce file size, often with some loss of quality. JPEG is commonly used for photographic images; GIF supports simple animation and limited colour; PNG supports lossless compression and transparency. Resolution, colour depth and sampling rate affect file size and quality."
+    },
+    {
+      "heading": "Copyright and compression",
+      "body": "The Copyright, Designs and Patents Act 1988 protects original web content such as text, graphics, video and audio. Use material only when permission or an appropriate licence allows it, and acknowledge sources where required. Compression reduces file size for storage or transmission; lossy compression removes some information, while lossless compression allows the original data to be reconstructed."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Plan a small website for a school club.",
+      "steps": [
+        "Create a home page with the club name and overview.",
+        "Add linked pages for events, membership, gallery and contact details.",
+        "Use consistent navigation on each page and choose appropriate media formats."
+      ],
+      "answer": "Use consistent navigation on each page and choose appropriate media formats.",
+      "check": "The site has a home page and four linked pages with consistent navigation."
+    },
+    {
+      "prompt": "Choose a suitable format for a photographic image that needs a relatively small file.",
+      "steps": [
+        "A photograph contains many colours and tonal changes.",
+        "JPEG is designed for photographic images and uses lossy compression.",
+        "Choose an appropriate quality setting to balance file size and image quality."
+      ],
+      "answer": "Choose an appropriate quality setting to balance file size and image quality.",
+      "check": "JPEG is suitable for photographic images where some compression loss is acceptable."
+    }
+  ],
+  "codeExamples": [],
+  "commonMistakes": [
+    {
+      "mistake": "Creating pages with no clear navigation.",
+      "correction": "Use consistent links and a clear page structure."
+    },
+    {
+      "mistake": "Using WAV when a small audio file is essential.",
+      "correction": "MP3 usually gives a smaller compressed file."
+    },
+    {
+      "mistake": "Assuming all images should be GIF.",
+      "correction": "Choose JPEG, GIF or PNG based on content, transparency, animation and colour needs."
+    },
+    {
+      "mistake": "Copying images or text without permission.",
+      "correction": "Respect copyright and use licensed or permitted material."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is a wireframe?",
+      "back": "A low-detail plan of page layout."
+    },
+    {
+      "front": "Which audio format is usually compressed and smaller: WAV or MP3?",
+      "back": "MP3."
+    },
+    {
+      "front": "Which image format supports transparency and lossless compression?",
+      "back": "PNG."
+    },
+    {
+      "front": "What does resolution affect?",
+      "back": "Bitmap image detail and file size."
+    },
+    {
+      "front": "Which law protects original creative web content?",
+      "back": "Copyright, Designs and Patents Act 1988."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "computing-science-website-structure-and-interface-design-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State one difference between WAV and MP3.",
+      "expectedAnswer": "WAV is generally uncompressed and larger; MP3 is compressed and usually smaller.",
+      "hint": "Compare compression and file size.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Compare compression and file size."
+    },
+    {
+      "id": "computing-science-website-structure-and-interface-design-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Why should navigation be consistent across pages?",
+      "expectedAnswer": "It helps users predict where links are and move around the website easily.",
+      "hint": "Link consistency to usability.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Link consistency to usability."
+    },
+    {
+      "id": "computing-science-website-structure-and-interface-design-q3-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Give one reason to use PNG rather than JPEG.",
+      "expectedAnswer": "PNG supports lossless compression and transparency.",
+      "hint": "Any valid PNG advantage.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Any valid PNG advantage."
+    },
+    {
+      "id": "computing-science-website-structure-and-interface-design-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which format is commonly suitable for photographic images?",
+      "options": [
+        "JPEG",
+        "WAV",
+        "MP3",
+        "TXT"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "JPEG",
+      "hint": "It is a compressed bitmap image format.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "JPEG is commonly used for photographic images."
+    }
+  ],
+  "revisionPrompt": "Practise by tracing an algorithm, explaining a design choice or writing a short code/query fragment. Check syntax, data types, test cases, expected output and the requirements of the problem.",
+  "curriculumAlignment": {
+    "specification": "National 5 Computing Science Course Specification, May 2023 version 3.0; course support mapping January 2026 version 4",
+    "specificationEdition": "May 2023 version 3.0; support mapping January 2026 version 4",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/56919.html",
+    "pageReferences": [
+      12,
+      13
+    ],
+    "scopeReferences": [
+      "Software design and development",
+      "Computer systems",
+      "Database design and development",
+      "Web design and development"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 4,
+    "flashcardCount": 5,
+    "codeExampleCount": 0,
+    "limitations": [
+      "Original Schola learning and practice content, not official past-paper questions or marking instructions.",
+      "Code examples are instructional snippets and have not been executed as a complete production application.",
+      "Topic-level mapping is provisional and requires teacher review against the current specification and support mapping."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, code snippets, flashcards and questions authored for Schola.",
+    "Specification source: National 5 Computing Science Course Specification, May 2023 version 3.0; course-support mapping January 2026 version 4."
+  ]
+}

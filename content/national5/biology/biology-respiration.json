@@ -1,0 +1,241 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Biology",
+  "topicId": "biology-respiration",
+  "topicTitle": "Respiration",
+  "contentId": "n5-biology-respiration-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Biology course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Explain why cells carry out respiration.",
+    "Compare aerobic respiration with fermentation.",
+    "Describe where stages of respiration occur and the role of ATP."
+  ],
+  "prerequisiteKnowledge": [
+    "Use accurate biological vocabulary.",
+    "Understand that biological processes involve structures, substances and changes.",
+    "Read diagrams, data and question command words carefully."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Respiration",
+      "definition": "A series of enzyme-controlled reactions that release energy from glucose."
+    },
+    {
+      "term": "ATP",
+      "definition": "A molecule that transfers usable energy for cellular activities."
+    },
+    {
+      "term": "Aerobic",
+      "definition": "A process that uses oxygen."
+    },
+    {
+      "term": "Fermentation",
+      "definition": "The pathway that follows glucose breakdown when oxygen is absent."
+    },
+    {
+      "term": "Pyruvate",
+      "definition": "The product formed when glucose is broken down during the first stage of respiration."
+    },
+    {
+      "term": "Lactate",
+      "definition": "The product formed from pyruvate during fermentation in animal cells."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Why respiration is needed",
+      "body": "All living cells require energy for processes such as muscle contraction, cell division, protein synthesis and nerve impulses. Respiration releases chemical energy stored in glucose. Some of this energy is transferred to ATP, which supplies energy for cellular activities."
+    },
+    {
+      "heading": "Initial breakdown of glucose",
+      "body": "Glucose is broken down into two molecules of pyruvate in the cytoplasm. This stage releases enough energy to produce two ATP molecules. The next pathway depends on whether oxygen is available."
+    },
+    {
+      "heading": "Aerobic respiration",
+      "body": "When oxygen is present, pyruvate is further broken down to carbon dioxide and water. This takes place in the mitochondria and releases enough energy to produce a large number of ATP molecules. Aerobic respiration releases much more energy per glucose molecule than fermentation."
+    },
+    {
+      "heading": "Fermentation",
+      "body": "When oxygen is absent, fermentation occurs in the cytoplasm. In animal cells, pyruvate is converted to lactate. In plant and yeast cells, pyruvate is converted to carbon dioxide and ethanol. Fermentation yields only the two ATP molecules from the initial glucose breakdown."
+    },
+    {
+      "heading": "Investigating respiration with a respirometer",
+      "body": "A respirometer can estimate the rate of oxygen uptake by respiring material. A sample such as germinating seeds is placed in a sealed chamber. Carbon dioxide produced is absorbed by a suitable absorbent, so a movement of fluid in the capillary indicates oxygen uptake. Compare readings over a measured time. Keep temperature, sample mass and other conditions controlled; use a non-respiring control where appropriate."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Compare ATP yield in aerobic respiration and fermentation.",
+      "steps": [
+        "Both pathways begin with glucose breakdown to pyruvate in the cytoplasm.",
+        "The initial stage produces two ATP molecules.",
+        "Aerobic respiration continues in mitochondria and releases much more ATP; fermentation produces no additional ATP beyond the initial two."
+      ],
+      "answer": "Aerobic respiration continues in mitochondria and releases much more ATP; fermentation produces no additional ATP beyond the initial two.",
+      "check": "Oxygen availability determines which pathway follows pyruvate formation."
+    },
+    {
+      "prompt": "A muscle cell works intensely when oxygen supply is limited. Identify the fermentation product.",
+      "steps": [
+        "When oxygen is limited, aerobic breakdown cannot continue at its usual rate.",
+        "Animal cells convert pyruvate to lactate.",
+        "The pathway yields only the two ATP molecules from the initial glucose breakdown."
+      ],
+      "answer": "The pathway yields only the two ATP molecules from the initial glucose breakdown.",
+      "check": "Lactate is associated with fermentation in animal cells."
+    },
+    {
+      "prompt": "A respirometer reading changes by 18 mm in 6 minutes. Calculate the mean movement per minute.",
+      "steps": [
+        "Rate = total movement ÷ time.",
+        "Rate = 18 mm ÷ 6 min.",
+        "Rate = 3 mm per minute."
+      ],
+      "answer": "3 mm min⁻¹.",
+      "check": "Multiply 3 mm min⁻¹ by 6 minutes to recover 18 mm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Saying respiration is the same as breathing.",
+      "correction": "Breathing exchanges gases; respiration is a series of cellular chemical reactions."
+    },
+    {
+      "mistake": "Saying fermentation releases more ATP than aerobic respiration.",
+      "correction": "Fermentation yields only two ATP per glucose from the initial stage."
+    },
+    {
+      "mistake": "Saying aerobic respiration occurs only in the lungs.",
+      "correction": "Cellular aerobic respiration is completed in mitochondria."
+    },
+    {
+      "mistake": "Mixing up fermentation products in animals and yeast.",
+      "correction": "Animal cells form lactate; plant and yeast cells form ethanol and carbon dioxide."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Where does glucose breakdown to pyruvate begin?",
+      "back": "Cytoplasm."
+    },
+    {
+      "front": "How many ATP are produced in the initial breakdown of glucose?",
+      "back": "Two ATP."
+    },
+    {
+      "front": "Where is aerobic respiration completed?",
+      "back": "Mitochondria."
+    },
+    {
+      "front": "What is the fermentation product in animal cells?",
+      "back": "Lactate."
+    },
+    {
+      "front": "What are the fermentation products in yeast?",
+      "back": "Ethanol and carbon dioxide."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "biology-respiration-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State two cellular processes that use energy transferred by ATP.",
+      "expectedAnswer": "Any two: muscle contraction, cell division, protein synthesis, nerve impulse transmission.",
+      "hint": "Give two distinct examples.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Give two distinct examples."
+    },
+    {
+      "id": "biology-respiration-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Compare the ATP yield from fermentation and aerobic respiration.",
+      "expectedAnswer": "Fermentation yields only two ATP per glucose; aerobic respiration yields a large number of ATP.",
+      "hint": "State the low yield and the much greater aerobic yield.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "State the low yield and the much greater aerobic yield."
+    },
+    {
+      "id": "biology-respiration-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Where does glucose first break down during respiration and what is formed?",
+      "expectedAnswer": "In the cytoplasm; two pyruvate molecules are formed and two ATP are produced.",
+      "hint": "Include location and products.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Include location and products."
+    },
+    {
+      "id": "biology-respiration-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Name the fermentation products in yeast cells.",
+      "expectedAnswer": "Ethanol and carbon dioxide.",
+      "hint": "Both products are required.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Both products are required."
+    },
+    {
+      "id": "biology-respiration-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Where does the initial breakdown of glucose take place?",
+      "options": [
+        "Cytoplasm",
+        "Nucleus",
+        "Chloroplast",
+        "Cell wall"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Cytoplasm",
+      "hint": "It occurs before the aerobic pathway in mitochondria.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Glucose is initially broken down to pyruvate in the cytoplasm."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key terms and process sequence, then answer one question without help. Explain the biological reason for each step and check your answer against the evidence.",
+  "curriculumAlignment": {
+    "specification": "National 5 Biology, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/foi-26-27-178-2026-06-n5-course-spec-biology.pdf",
+    "pageReferences": [
+      6
+    ],
+    "scopeReferences": [
+      "Cell biology",
+      "Biology: multicellular organisms",
+      "Biology: life on Earth",
+      "Apparatus and techniques where relevant"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed scope, apparatus/technique coverage and depth require review against the current specification and course support notes."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Biology, June 2026 version 5.0."
+  ],
+  "apparatusAndTechniques": [
+    "Respirometer and timer: compare oxygen uptake in respiring material while controlling temperature and sample mass."
+  ]
+}

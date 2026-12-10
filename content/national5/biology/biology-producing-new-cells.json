@@ -1,0 +1,224 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Biology",
+  "topicId": "biology-producing-new-cells",
+  "topicTitle": "Producing new cells",
+  "contentId": "n5-biology-producing-new-cells-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Biology course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Describe the sequence of mitosis.",
+    "Explain how mitosis supports growth, repair and replacement.",
+    "Describe the roles of stem cells and cell specialisation."
+  ],
+  "prerequisiteKnowledge": [
+    "Use accurate biological vocabulary.",
+    "Understand that biological processes involve structures, substances and changes.",
+    "Read diagrams, data and question command words carefully."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Mitosis",
+      "definition": "Cell division that produces two genetically identical daughter cells."
+    },
+    {
+      "term": "Chromatid",
+      "definition": "One of two identical copies of a replicated chromosome."
+    },
+    {
+      "term": "Spindle fibres",
+      "definition": "Fibres that attach to chromatids and move them during cell division."
+    },
+    {
+      "term": "Diploid",
+      "definition": "Having two sets of chromosomes."
+    },
+    {
+      "term": "Stem cell",
+      "definition": "An unspecialised cell able to self-renew and develop into specialised cell types."
+    },
+    {
+      "term": "Differentiation",
+      "definition": "The process by which a cell becomes specialised."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Purpose of mitosis",
+      "body": "Mitosis produces new cells for growth, repair of damaged tissues and replacement of dead or damaged cells. The daughter cells have the same chromosome number as the parent cell, maintaining the diploid chromosome complement."
+    },
+    {
+      "heading": "Sequence of mitosis",
+      "body": "Before mitosis, DNA is replicated so each chromosome consists of two identical chromatids joined together. Chromosomes condense. Spindle fibres form and attach to chromatids. Chromosomes line up at the equator. Spindle fibres separate sister chromatids to opposite poles. New nuclei form and the cell divides to produce two genetically identical daughter cells."
+    },
+    {
+      "heading": "Stem cells",
+      "body": "Animal stem cells are unspecialised. They can divide to self-renew and can develop into different types of specialised cell. Stem cells are involved in growth and repair. Their potential depends on the type of stem cell and the conditions around it."
+    },
+    {
+      "heading": "Cell specialisation and hierarchy",
+      "body": "Differentiation produces specialised cells with structures suited to their functions. Similar cells form tissues, tissues form organs and organs work together in organ systems. The sequence is cells → tissues → organs → systems."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Explain why mitosis is important for repairing a damaged tissue.",
+      "steps": [
+        "Mitosis produces new daughter cells.",
+        "The daughter cells are genetically identical and maintain the diploid chromosome number.",
+        "They can replace damaged or lost cells in the tissue."
+      ],
+      "answer": "They can replace damaged or lost cells in the tissue.",
+      "check": "Mitosis supports repair as well as growth and cell replacement."
+    },
+    {
+      "prompt": "Describe the role of spindle fibres in mitosis.",
+      "steps": [
+        "Spindle fibres attach to chromatids.",
+        "They line chromosomes up at the equator and then separate sister chromatids.",
+        "Chromatids are moved to opposite poles so each new nucleus receives a set."
+      ],
+      "answer": "Chromatids are moved to opposite poles so each new nucleus receives a set.",
+      "check": "The result is two nuclei with matching genetic information."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Saying mitosis halves the chromosome number.",
+      "correction": "Mitosis maintains the chromosome number; meiosis halves it."
+    },
+    {
+      "mistake": "Saying chromatids move to the same pole.",
+      "correction": "Sister chromatids separate to opposite poles."
+    },
+    {
+      "mistake": "Calling every stem cell fully specialised.",
+      "correction": "Stem cells are unspecialised and can differentiate."
+    },
+    {
+      "mistake": "Putting organs before tissues in the hierarchy.",
+      "correction": "Cells form tissues, tissues form organs, organs form systems."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "How many daughter cells result from mitosis?",
+      "back": "Two."
+    },
+    {
+      "front": "Are daughter cells genetically identical?",
+      "back": "Yes, in normal mitosis."
+    },
+    {
+      "front": "Where do chromosomes line up during mitosis?",
+      "back": "At the equator."
+    },
+    {
+      "front": "What do spindle fibres do?",
+      "back": "Attach to and separate chromatids."
+    },
+    {
+      "front": "What is differentiation?",
+      "back": "A cell becoming specialised."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "biology-producing-new-cells-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State two reasons organisms need mitosis.",
+      "expectedAnswer": "Growth and repair/replacement of damaged or dead cells.",
+      "hint": "Any two valid reasons.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Any two valid reasons."
+    },
+    {
+      "id": "biology-producing-new-cells-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Describe how spindle fibres help separate chromatids.",
+      "expectedAnswer": "They attach to chromatids and move sister chromatids to opposite poles.",
+      "hint": "Include attachment and movement to opposite poles.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Include attachment and movement to opposite poles."
+    },
+    {
+      "id": "biology-producing-new-cells-q3-v1",
+      "type": "short-answer",
+      "marks": 3,
+      "question": "Explain why mitosis maintains the diploid chromosome number.",
+      "expectedAnswer": "DNA is replicated and sister chromatids are separated evenly, so each daughter cell receives one copy of each chromosome.",
+      "hint": "Explain equal distribution to both daughter cells.",
+      "markingGuidance": "Award up to 3 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Explain equal distribution to both daughter cells."
+    },
+    {
+      "id": "biology-producing-new-cells-q4-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Put these in order: organ, cell, system, tissue.",
+      "expectedAnswer": "Cell → tissue → organ → system.",
+      "hint": "Correct sequence.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Correct sequence."
+    },
+    {
+      "id": "biology-producing-new-cells-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "How many daughter cells are normally produced by mitosis?",
+      "options": [
+        "Two",
+        "Four",
+        "One",
+        "Eight"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Two",
+      "hint": "Mitosis divides one parent cell into two.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Mitosis produces two genetically identical daughter cells."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key terms and process sequence, then answer one question without help. Explain the biological reason for each step and check your answer against the evidence.",
+  "curriculumAlignment": {
+    "specification": "National 5 Biology, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/foi-26-27-178-2026-06-n5-course-spec-biology.pdf",
+    "pageReferences": [
+      7
+    ],
+    "scopeReferences": [
+      "Cell biology",
+      "Biology: multicellular organisms",
+      "Biology: life on Earth",
+      "Apparatus and techniques where relevant"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed scope, apparatus/technique coverage and depth require review against the current specification and course support notes."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Biology, June 2026 version 5.0."
+  ]
+}

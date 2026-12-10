@@ -1,0 +1,238 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Chemistry",
+  "topicId": "chemistry-formulae-and-reacting-quantities",
+  "topicTitle": "Formulae and reacting quantities",
+  "contentId": "n5-chemistry-formulae-and-reacting-quantities-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Chemistry course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Write chemical formulae using valency and ion charges.",
+    "Write and balance chemical equations with state symbols.",
+    "Calculate relative formula mass and moles.",
+    "Use reacting ratios and solution concentration in calculations."
+  ],
+  "prerequisiteKnowledge": [
+    "Use chemical symbols and formulae accurately.",
+    "Show working in calculations and include units.",
+    "Follow laboratory safety instructions and identify hazards."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Valency",
+      "definition": "The combining capacity used to determine formula ratios."
+    },
+    {
+      "term": "Relative formula mass (Mr)",
+      "definition": "The sum of the relative atomic masses of all atoms in a formula."
+    },
+    {
+      "term": "Mole",
+      "definition": "An amount of substance containing a fixed number of particles."
+    },
+    {
+      "term": "Stoichiometry",
+      "definition": "The quantitative relationship between reactants and products in a balanced equation."
+    },
+    {
+      "term": "Concentration",
+      "definition": "Moles of solute per litre of solution."
+    },
+    {
+      "term": "Group ion",
+      "definition": "An ion containing more than one type of atom."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Chemical formulae",
+      "body": "A chemical formula shows which elements are present and their simplest ratio. Use valencies or ion charges to balance the total positive and negative charge. Group ions such as sulfate, nitrate, hydroxide and carbonate remain together when more than one is needed; use brackets around repeated group ions. Prefixes and Roman numerals in names can provide formula information."
+    },
+    {
+      "heading": "Balanced equations",
+      "body": "A chemical equation represents reactants changing into products. Balance it by changing coefficients, never subscripts. The number of atoms of each element must be equal on both sides. State symbols are (s), (l), (g) and (aq). A balanced equation gives the mole ratio used in reacting-quantity calculations."
+    },
+    {
+      "heading": "Moles and reacting quantities",
+      "body": "Relative formula mass is the sum of relative atomic masses in the formula. Moles n = mass m ÷ molar mass M. Use the balanced equation coefficients to convert between moles of reactants and products. Mass = moles × molar mass. Keep units consistent."
+    },
+    {
+      "heading": "Solutions and percentage composition",
+      "body": "For a solution, concentration c = moles n ÷ volume V in litres, so n = cV. Convert cm³ to litres by dividing by 1000. Percentage composition by mass = (mass of the element in one mole of compound ÷ Mr of compound) × 100%. Use the data booklet values where provided."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Calculate the number of moles in 12 g of carbon. (Ar C = 12).",
+      "steps": [
+        "Use n = m/M.",
+        "n = 12 g ÷ 12 g mol⁻¹.",
+        "n = 1 mol."
+      ],
+      "answer": "n = 1 mol.",
+      "check": "One mole of carbon has a mass of 12 g."
+    },
+    {
+      "prompt": "Calculate the concentration when 0.20 mol solute is dissolved to make 0.50 l solution.",
+      "steps": [
+        "Use c = n/V.",
+        "c = 0.20 mol ÷ 0.50 l.",
+        "c = 0.40 mol l⁻¹."
+      ],
+      "answer": "c = 0.40 mol l⁻¹.",
+      "check": "Check that volume is in litres."
+    },
+    {
+      "prompt": "Balance the equation for magnesium reacting with oxygen.",
+      "steps": [
+        "Start with Mg + O₂ → MgO.",
+        "There are two oxygen atoms on the left, so write 2MgO on the right.",
+        "Balance magnesium by writing 2Mg on the left.",
+        "2Mg + O₂ → 2MgO."
+      ],
+      "answer": "2Mg + O₂ → 2MgO.",
+      "check": "There are two Mg atoms and two O atoms on each side."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Changing formula subscripts to balance an equation.",
+      "correction": "Change coefficients only; subscripts change the identity of the substance."
+    },
+    {
+      "mistake": "Using cm³ directly in mol l⁻¹ calculations.",
+      "correction": "Convert cm³ to litres before calculating concentration."
+    },
+    {
+      "mistake": "Ignoring coefficients in a balanced equation.",
+      "correction": "Coefficients give the mole ratio between substances."
+    },
+    {
+      "mistake": "Adding atomic masses incorrectly in Mr.",
+      "correction": "Multiply each Ar by its subscript, then add all contributions."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Mole formula from mass?",
+      "back": "n = m/M."
+    },
+    {
+      "front": "Concentration formula?",
+      "back": "c = n/V, with V in litres."
+    },
+    {
+      "front": "How do you balance an equation?",
+      "back": "Change coefficients, not formula subscripts."
+    },
+    {
+      "front": "What is Mr?",
+      "back": "Sum of the relative atomic masses in a formula."
+    },
+    {
+      "front": "How many litres are in 250 cm³?",
+      "back": "0.250 l."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "chemistry-formulae-and-reacting-quantities-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Calculate Mr of CaCO₃ using Ca=40, C=12, O=16.",
+      "expectedAnswer": "100",
+      "hint": "40 + 12 + 3×16 = 100.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "40 + 12 + 3×16 = 100."
+    },
+    {
+      "id": "chemistry-formulae-and-reacting-quantities-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Calculate moles in 9 g of water, Mr=18.",
+      "expectedAnswer": "0.50 mol",
+      "hint": "n=m/M=9/18=0.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "n=m/M=9/18=0.50."
+    },
+    {
+      "id": "chemistry-formulae-and-reacting-quantities-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Find concentration if 0.15 mol is in 300 cm³ solution.",
+      "expectedAnswer": "0.50 mol l⁻¹",
+      "hint": "300 cm³=0.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "300 cm³=0.300 l; c=0.15/0.300=0.50."
+    },
+    {
+      "id": "chemistry-formulae-and-reacting-quantities-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Balance: Al + O₂ → Al₂O₃.",
+      "expectedAnswer": "4Al + 3O₂ → 2Al₂O₃",
+      "hint": "Balance oxygen using 2Al₂O₃ (6 O), then 3O₂; balance Al with 4Al.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Balance oxygen using 2Al₂O₃ (6 O), then 3O₂; balance Al with 4Al."
+    },
+    {
+      "id": "chemistry-formulae-and-reacting-quantities-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which quantity is calculated using n = m/M?",
+      "options": [
+        "Amount in moles",
+        "Concentration",
+        "Volume",
+        "Relative atomic mass"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Amount in moles",
+      "hint": "Divide mass by molar mass.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "n = m/M calculates amount of substance in moles."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions, formulae and reaction patterns. Work through one calculation or equation without help, include units and check atoms, charges and significant figures.",
+  "curriculumAlignment": {
+    "specification": "National 5 Chemistry, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-chemistry.pdf",
+    "pageReferences": [
+      8,
+      9
+    ],
+    "scopeReferences": [
+      "Chemical changes and structure",
+      "Nature’s chemistry",
+      "Chemistry in society",
+      "Scientific inquiry and practical analysis"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "apparatusAndTechniques": [],
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed depth, apparatus and practical-skill coverage require review against the current specification and data booklet."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Chemistry, June 2026 version 5.0."
+  ]
+}

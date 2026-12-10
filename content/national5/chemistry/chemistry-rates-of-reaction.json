@@ -1,0 +1,228 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Chemistry",
+  "topicId": "chemistry-rates-of-reaction",
+  "topicTitle": "Rates of reaction",
+  "contentId": "n5-chemistry-rates-of-reaction-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Chemistry course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Explain how conditions affect reaction rate using collision theory.",
+    "Calculate average reaction rate with appropriate units.",
+    "Interpret graphs showing reaction progress.",
+    "Explain the role of a catalyst."
+  ],
+  "prerequisiteKnowledge": [
+    "Use chemical symbols and formulae accurately.",
+    "Show working in calculations and include units.",
+    "Follow laboratory safety instructions and identify hazards."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Reaction rate",
+      "definition": "Change in a measured quantity per unit time."
+    },
+    {
+      "term": "Collision theory",
+      "definition": "A reaction occurs when particles collide with sufficient energy and suitable orientation."
+    },
+    {
+      "term": "Activation energy",
+      "definition": "The minimum energy needed for a reaction to occur."
+    },
+    {
+      "term": "Catalyst",
+      "definition": "A substance that speeds up a reaction and can be recovered chemically unchanged."
+    },
+    {
+      "term": "Concentration",
+      "definition": "Amount of solute per volume of solution."
+    },
+    {
+      "term": "Surface area",
+      "definition": "The exposed area of a solid available for reaction."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Collision theory",
+      "body": "For a reaction to occur, reacting particles must collide with sufficient energy. Increasing the frequency of successful collisions increases reaction rate. A higher temperature makes particles move faster and a greater proportion have energy at or above the activation energy."
+    },
+    {
+      "heading": "Factors affecting rate",
+      "body": "Increasing reactant concentration increases the number of particles per unit volume and therefore collision frequency. Increasing gas pressure has a similar effect for gases. Increasing surface area by using smaller particles exposes more reactant particles. Increasing temperature increases both collision frequency and the proportion of collisions with enough energy."
+    },
+    {
+      "heading": "Catalysts",
+      "body": "A catalyst speeds up a chemical reaction and is recovered chemically unchanged at the end. It provides an alternative reaction pathway with a lower activation energy. A catalyst does not increase the final quantity of product if the same limiting amount of reactant is used."
+    },
+    {
+      "heading": "Measuring and calculating rate",
+      "body": "Reaction progress can be followed by measuring changes in mass, gas volume or another suitable quantity. Average rate = change in quantity ÷ change in time. Use the correct units, such as cm³ s⁻¹ or g min⁻¹. A graph becomes less steep as the reaction slows and becomes horizontal when the reaction has stopped."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "A reaction produces 48 cm³ of gas in 24 seconds. Calculate the average rate.",
+      "steps": [
+        "Use average rate = change in volume ÷ time.",
+        "Rate = 48 cm³ ÷ 24 s.",
+        "Rate = 2 cm³ s⁻¹."
+      ],
+      "answer": "Rate = 2 cm³ s⁻¹.",
+      "check": "The units are volume per time."
+    },
+    {
+      "prompt": "Explain why powdered calcium carbonate reacts faster than large chips of the same mass.",
+      "steps": [
+        "Powder has a greater total surface area than large chips.",
+        "More reactant particles are exposed to the acid at the same time.",
+        "There are more successful collisions per second, so the reaction is faster."
+      ],
+      "answer": "There are more successful collisions per second, so the reaction is faster.",
+      "check": "The total mass is the same; particle size changes exposed surface area."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Saying a catalyst increases the amount of product.",
+      "correction": "A catalyst changes the rate, not the theoretical final amount for a fixed amount of limiting reactant."
+    },
+    {
+      "mistake": "Saying higher temperature only increases collision frequency.",
+      "correction": "It also increases the proportion of particles with energy at or above activation energy."
+    },
+    {
+      "mistake": "Using time divided by quantity for rate.",
+      "correction": "Rate is change in quantity divided by time."
+    },
+    {
+      "mistake": "Assuming the reaction continues at a constant rate.",
+      "correction": "Rate often decreases as reactants are used up and the graph becomes less steep."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is the rate formula?",
+      "back": "Change in quantity ÷ change in time."
+    },
+    {
+      "front": "What does a catalyst do?",
+      "back": "Speeds up a reaction and is recovered chemically unchanged."
+    },
+    {
+      "front": "What happens to particle kinetic energy when temperature rises?",
+      "back": "It increases."
+    },
+    {
+      "front": "Why does powder react faster than a lump?",
+      "back": "It has a greater exposed surface area."
+    },
+    {
+      "front": "What does a horizontal progress graph show?",
+      "back": "The reaction has stopped; no further change is measured."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "chemistry-rates-of-reaction-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Calculate the average rate if 30 cm³ of gas forms in 15 s.",
+      "expectedAnswer": "2 cm³ s⁻¹",
+      "hint": "30 ÷ 15 = 2.",
+      "markingGuidance": "Award up to 1 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "30 ÷ 15 = 2."
+    },
+    {
+      "id": "chemistry-rates-of-reaction-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why increasing concentration usually increases reaction rate.",
+      "expectedAnswer": "There are more reactant particles per unit volume, so successful collisions occur more frequently.",
+      "hint": "Link particle number per volume to collision frequency.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Link particle number per volume to collision frequency."
+    },
+    {
+      "id": "chemistry-rates-of-reaction-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Describe how a catalyst affects activation energy and reaction rate.",
+      "expectedAnswer": "It provides an alternative pathway with lower activation energy, increasing the number of successful collisions per second.",
+      "hint": "Mention lower activation energy and faster reaction.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Mention lower activation energy and faster reaction."
+    },
+    {
+      "id": "chemistry-rates-of-reaction-q4-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "A reaction graph becomes horizontal. What does this indicate?",
+      "expectedAnswer": "The reaction has stopped and the measured quantity is no longer changing.",
+      "hint": "Interpret the gradient as zero.",
+      "markingGuidance": "Award up to 1 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Interpret the gradient as zero."
+    },
+    {
+      "id": "chemistry-rates-of-reaction-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which change increases the rate by increasing exposed solid surface area?",
+      "options": [
+        "Crushing the solid into smaller pieces",
+        "Using a larger lump",
+        "Reducing temperature",
+        "Diluting the acid"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Crushing the solid into smaller pieces",
+      "hint": "Think about how much solid is in contact with the other reactant.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Smaller particles expose a greater total surface area."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions, formulae and reaction patterns. Work through one calculation or equation without help, include units and check atoms, charges and significant figures.",
+  "curriculumAlignment": {
+    "specification": "National 5 Chemistry, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-chemistry.pdf",
+    "pageReferences": [
+      5
+    ],
+    "scopeReferences": [
+      "Chemical changes and structure",
+      "Nature’s chemistry",
+      "Chemistry in society",
+      "Scientific inquiry and practical analysis"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "apparatusAndTechniques": [
+    "Measure change in mass, gas volume or another quantity over time; plot and interpret reaction-progress graphs."
+  ],
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed depth, apparatus and practical-skill coverage require review against the current specification and data booklet."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Chemistry, June 2026 version 5.0."
+  ]
+}

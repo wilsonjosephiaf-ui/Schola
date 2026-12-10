@@ -1,0 +1,231 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Computing Science",
+  "topicId": "computing-science-validation-queries-and-sql",
+  "topicTitle": "Validation, queries and SQL",
+  "contentId": "n5-computing-science-validation-queries-and-sql-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to the National 5 Computing Science course specification, May 2023 version 3.0, and January 2026 course-support mapping version 4. Qualified Computing Science teacher review remains required."
+  },
+  "learningObjectives": [
+    "Distinguish validation from verification.",
+    "Write SQL SELECT queries using FROM and WHERE.",
+    "Use AND, OR, comparison operators and ORDER BY.",
+    "Describe INSERT, UPDATE and DELETE operations."
+  ],
+  "prerequisiteKnowledge": [
+    "Use precise computing terminology.",
+    "Trace program statements in execution order.",
+    "Follow safe and responsible computing practices."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "SQL",
+      "definition": "Structured Query Language used to manage and query relational databases."
+    },
+    {
+      "term": "SELECT",
+      "definition": "SQL command used to retrieve fields or records."
+    },
+    {
+      "term": "WHERE",
+      "definition": "Clause that filters records using criteria."
+    },
+    {
+      "term": "ORDER BY",
+      "definition": "Clause that sorts query results."
+    },
+    {
+      "term": "Validation",
+      "definition": "Checking that data meets defined rules."
+    },
+    {
+      "term": "Verification",
+      "definition": "Checking that data has been entered or copied accurately."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Validation and verification",
+      "body": "Validation checks whether input data is sensible and follows rules, such as range, presence, field length or restricted choice. Verification checks that data matches its source, for example by double-entry or visual checking. Neither guarantees that the original data is true."
+    },
+    {
+      "heading": "SELECT queries",
+      "body": "A SELECT query retrieves fields from a table. FROM identifies the table. WHERE filters records using criteria. Comparison operators include =, < and >. AND requires both conditions to be true; OR requires at least one condition to be true."
+    },
+    {
+      "heading": "Sorting and multiple conditions",
+      "body": "ORDER BY sorts results by one or more fields, using ASC or DESC. Use WHERE before ORDER BY. Parentheses can clarify complex conditions. A query should return only the fields and records required by the task."
+    },
+    {
+      "heading": "Data modification operations",
+      "body": "INSERT adds a new record. UPDATE changes existing records and should normally include a WHERE clause to identify which records to change. DELETE removes records and should also use a carefully checked WHERE clause. Test changes on safe sample data before using a live database."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Write a query to show names of pupils with a score above 70.",
+      "steps": [
+        "Choose the name field.",
+        "Use SELECT name FROM Pupil.",
+        "Filter with WHERE score > 70."
+      ],
+      "answer": "Filter with WHERE score > 70.",
+      "check": "SELECT name FROM Pupil WHERE score > 70;"
+    },
+    {
+      "prompt": "Sort all product names by price from highest to lowest.",
+      "steps": [
+        "Retrieve the required fields from Product.",
+        "Use ORDER BY price.",
+        "Use DESC for highest to lowest."
+      ],
+      "answer": "Use DESC for highest to lowest.",
+      "check": "SELECT name, price FROM Product ORDER BY price DESC;"
+    }
+  ],
+  "codeExamples": [
+    {
+      "title": "SQL selection and sorting",
+      "language": "sql",
+      "code": "SELECT name, score\nFROM Pupil\nWHERE score >= 70 AND active = TRUE\nORDER BY score DESC;",
+      "explanation": "The query selects two fields, filters for active pupils with a score of at least 70, then sorts highest score first."
+    },
+    {
+      "title": "SQL data modification and a two-table equi-join",
+      "language": "sql",
+      "code": "INSERT INTO Pupil (PupilID, Name)\nVALUES (12, 'Amina');\n\nUPDATE Pupil\nSET Name = 'Amina Khan'\nWHERE PupilID = 12;\n\nSELECT Pupil.Name, Result.Score\nFROM Pupil JOIN Result\nON Pupil.PupilID = Result.PupilID;",
+      "explanation": "INSERT adds a record, UPDATE changes selected records using WHERE, and the equi-join matches records where the key values are equal. Use DELETE with a precise WHERE clause when a record must be removed."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Forgetting the FROM clause.",
+      "correction": "Identify the table containing the required fields."
+    },
+    {
+      "mistake": "Using AND when either condition may be true.",
+      "correction": "Use OR when one or the other condition is sufficient."
+    },
+    {
+      "mistake": "Writing UPDATE without a WHERE clause.",
+      "correction": "Use a precise WHERE condition to avoid changing every record unintentionally."
+    },
+    {
+      "mistake": "Confusing validation and verification.",
+      "correction": "Validation checks rules; verification checks accuracy against a source."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Which SQL clause filters records?",
+      "back": "WHERE."
+    },
+    {
+      "front": "Which SQL clause sorts records?",
+      "back": "ORDER BY."
+    },
+    {
+      "front": "What does INSERT do?",
+      "back": "Adds a record."
+    },
+    {
+      "front": "What does UPDATE do?",
+      "back": "Changes existing records."
+    },
+    {
+      "front": "What does DELETE do?",
+      "back": "Removes records."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "computing-science-validation-queries-and-sql-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "What is the purpose of WHERE in SQL?",
+      "expectedAnswer": "It filters records using specified criteria.",
+      "hint": "Describe record selection by condition.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Describe record selection by condition."
+    },
+    {
+      "id": "computing-science-validation-queries-and-sql-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Write a query to select all fields from Student where age is 15.",
+      "expectedAnswer": "SELECT * FROM Student WHERE age = 15;",
+      "hint": "Use SELECT, FROM and WHERE with equality.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Use SELECT, FROM and WHERE with equality."
+    },
+    {
+      "id": "computing-science-validation-queries-and-sql-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Why should UPDATE usually include a WHERE clause?",
+      "expectedAnswer": "To restrict which records are changed and avoid updating every record.",
+      "hint": "Mention selecting the intended records.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Mention selecting the intended records."
+    },
+    {
+      "id": "computing-science-validation-queries-and-sql-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which SQL clause sorts query results?",
+      "options": [
+        "ORDER BY",
+        "WHERE",
+        "FROM",
+        "INSERT"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "ORDER BY",
+      "hint": "It can use ASC or DESC.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "ORDER BY sorts the returned records."
+    }
+  ],
+  "revisionPrompt": "Practise by tracing an algorithm, explaining a design choice or writing a short code/query fragment. Check syntax, data types, test cases, expected output and the requirements of the problem.",
+  "curriculumAlignment": {
+    "specification": "National 5 Computing Science Course Specification, May 2023 version 3.0; course support mapping January 2026 version 4",
+    "specificationEdition": "May 2023 version 3.0; support mapping January 2026 version 4",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/56919.html",
+    "pageReferences": [
+      11
+    ],
+    "scopeReferences": [
+      "Software design and development",
+      "Computer systems",
+      "Database design and development",
+      "Web design and development"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 4,
+    "flashcardCount": 5,
+    "codeExampleCount": 1,
+    "limitations": [
+      "Original Schola learning and practice content, not official past-paper questions or marking instructions.",
+      "Code examples are instructional snippets and have not been executed as a complete production application.",
+      "Topic-level mapping is provisional and requires teacher review against the current specification and support mapping."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, code snippets, flashcards and questions authored for Schola.",
+    "Specification source: National 5 Computing Science Course Specification, May 2023 version 3.0; course-support mapping January 2026 version 4."
+  ]
+}

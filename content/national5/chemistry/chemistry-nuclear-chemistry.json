@@ -1,0 +1,227 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Chemistry",
+  "topicId": "chemistry-nuclear-chemistry",
+  "topicTitle": "Nuclear chemistry",
+  "contentId": "n5-chemistry-nuclear-chemistry-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Chemistry course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Compare alpha, beta and gamma radiation.",
+    "Write balanced nuclear equations using nuclide notation.",
+    "Calculate remaining quantity after a number of half-lives.",
+    "Evaluate suitability of radioisotopes for applications."
+  ],
+  "prerequisiteKnowledge": [
+    "Use chemical symbols and formulae accurately.",
+    "Show working in calculations and include units.",
+    "Follow laboratory safety instructions and identify hazards."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Radioisotope",
+      "definition": "An isotope with an unstable nucleus that undergoes radioactive decay."
+    },
+    {
+      "term": "Alpha radiation",
+      "definition": "A particle containing two protons and two neutrons."
+    },
+    {
+      "term": "Beta radiation",
+      "definition": "An electron emitted from the nucleus during beta-minus decay."
+    },
+    {
+      "term": "Gamma radiation",
+      "definition": "Electromagnetic radiation emitted from the nucleus."
+    },
+    {
+      "term": "Half-life",
+      "definition": "Time taken for half the radioactive nuclei in a sample to decay."
+    },
+    {
+      "term": "Nuclide notation",
+      "definition": "Notation showing mass number and atomic number of a nucleus."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Radioactive decay",
+      "body": "Unstable nuclei can become more stable by emitting alpha, beta or gamma radiation. Alpha particles contain two protons and two neutrons and have a double positive charge. Beta particles are electrons emitted from the nucleus. Gamma rays are electromagnetic waves emitted from the nucleus."
+    },
+    {
+      "heading": "Penetration and deflection",
+      "body": "Alpha radiation travels only a few centimetres in air and is stopped by paper; it is attracted towards a negatively charged plate. Beta radiation travels further and is stopped by thin aluminium; it is attracted towards a positively charged plate. Gamma radiation is highly penetrating, can be reduced by thick lead or concrete and is not deflected by an electric field."
+    },
+    {
+      "heading": "Nuclear equations",
+      "body": "Nuclear equations must conserve total mass number and atomic number. An alpha particle is ⁴₂He and a beta-minus particle is ⁰₋₁e. In alpha decay, mass number decreases by 4 and atomic number decreases by 2. In beta-minus decay, mass number is unchanged and atomic number increases by 1."
+    },
+    {
+      "heading": "Half-life and applications",
+      "body": "Half-life is the time for half the nuclei in a particular isotope to decay. It is constant and is not affected by chemical or physical conditions. After each half-life, the remaining amount halves. Radioisotopes are used in medicine and industry; suitability depends on radiation type, penetration and half-life."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "A sample has 80 g of a radioisotope with a half-life of 5 days. Find the mass remaining after 15 days.",
+      "steps": [
+        "Number of half-lives = 15 ÷ 5 = 3.",
+        "After one half-life: 80 ÷ 2 = 40 g.",
+        "After two: 20 g; after three: 10 g."
+      ],
+      "answer": "After two: 20 g; after three: 10 g.",
+      "check": "The sample has undergone three halvings."
+    },
+    {
+      "prompt": "Complete the alpha decay equation: ²³⁸₉₂U → ? + ⁴₂He.",
+      "steps": [
+        "Alpha emission reduces mass number by 4: 238 − 4 = 234.",
+        "It reduces atomic number by 2: 92 − 2 = 90.",
+        "Element 90 is thorium, so the daughter nuclide is ²³⁴₉₀Th."
+      ],
+      "answer": "Element 90 is thorium, so the daughter nuclide is ²³⁴₉₀Th.",
+      "check": "Mass numbers: 238 = 234 + 4; atomic numbers: 92 = 90 + 2."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Saying beta radiation is a helium nucleus.",
+      "correction": "Alpha is a helium nucleus; beta is an electron."
+    },
+    {
+      "mistake": "Changing mass number in beta-minus decay.",
+      "correction": "Beta-minus decay changes atomic number by +1 but leaves mass number unchanged."
+    },
+    {
+      "mistake": "Saying half-life depends on temperature.",
+      "correction": "Half-life is constant and unaffected by chemical or physical conditions."
+    },
+    {
+      "mistake": "Halving the original quantity only once for several half-lives.",
+      "correction": "Halve the remaining amount at each half-life."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is an alpha particle?",
+      "back": "Two protons and two neutrons."
+    },
+    {
+      "front": "What is beta radiation?",
+      "back": "An electron emitted from the nucleus."
+    },
+    {
+      "front": "What is gamma radiation?",
+      "back": "Electromagnetic waves emitted from the nucleus."
+    },
+    {
+      "front": "What happens to mass number in beta-minus decay?",
+      "back": "It stays the same."
+    },
+    {
+      "front": "What is half-life?",
+      "back": "Time for half the radioactive nuclei to decay."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "chemistry-nuclear-chemistry-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State one property and one stopping material for alpha radiation.",
+      "expectedAnswer": "Short range of a few cm in air; stopped by paper.",
+      "hint": "Both a property and suitable stopping material.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Both a property and suitable stopping material."
+    },
+    {
+      "id": "chemistry-nuclear-chemistry-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "A sample falls from 64 g to 8 g. How many half-lives have passed?",
+      "expectedAnswer": "3",
+      "hint": "64→32→16→8 is three halvings.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "64→32→16→8 is three halvings."
+    },
+    {
+      "id": "chemistry-nuclear-chemistry-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Write the daughter nuclide for beta-minus decay of ¹⁴₆C.",
+      "expectedAnswer": "¹⁴₇N",
+      "hint": "Mass number stays 14; atomic number increases from 6 to 7.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Mass number stays 14; atomic number increases from 6 to 7."
+    },
+    {
+      "id": "chemistry-nuclear-chemistry-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Why might gamma radiation be suitable for sterilising equipment?",
+      "expectedAnswer": "It is highly penetrating and can reach microorganisms on or within packaged equipment.",
+      "hint": "Link penetrating ability to use.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Link penetrating ability to use."
+    },
+    {
+      "id": "chemistry-nuclear-chemistry-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which radiation is not deflected by an electric field?",
+      "options": [
+        "Gamma",
+        "Alpha",
+        "Beta",
+        "All are deflected"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Gamma",
+      "hint": "It has no electric charge.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Gamma radiation is electromagnetic and uncharged."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions, formulae and reaction patterns. Work through one calculation or equation without help, include units and check atoms, charges and significant figures.",
+  "curriculumAlignment": {
+    "specification": "National 5 Chemistry, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-chemistry.pdf",
+    "pageReferences": [
+      18,
+      19
+    ],
+    "scopeReferences": [
+      "Chemical changes and structure",
+      "Nature’s chemistry",
+      "Chemistry in society",
+      "Scientific inquiry and practical analysis"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "apparatusAndTechniques": [],
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed depth, apparatus and practical-skill coverage require review against the current specification and data booklet."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Chemistry, June 2026 version 5.0."
+  ]
+}

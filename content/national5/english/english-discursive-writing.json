@@ -1,0 +1,228 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "English",
+  "topicId": "english-discursive-writing",
+  "topicTitle": "Discursive writing",
+  "contentId": "n5-english-discursive-writing-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to National 5 English course specification, September 2025 version 6.0. Qualified English teacher review remains required."
+  },
+  "learningObjectives": [
+    "Choose a focused issue and establish a clear purpose.",
+    "Develop a balanced argument using relevant evidence.",
+    "Structure points logically with counterarguments where appropriate.",
+    "Use an appropriate register and accurate written language."
+  ],
+  "prerequisiteKnowledge": [
+    "Read the task carefully and identify its purpose.",
+    "Use evidence from the text or task where appropriate.",
+    "Plan, structure and proofread responses."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Discursive writing",
+      "definition": "Writing that explores an issue or topic through reasoned discussion."
+    },
+    {
+      "term": "Thesis",
+      "definition": "The central position or argument of a piece."
+    },
+    {
+      "term": "Counterargument",
+      "definition": "A different or opposing viewpoint."
+    },
+    {
+      "term": "Evidence",
+      "definition": "Information or examples supporting a point."
+    },
+    {
+      "term": "Register",
+      "definition": "The level and style of language suited to audience and purpose."
+    },
+    {
+      "term": "Conclusion",
+      "definition": "A final section that draws together the discussion."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Selecting and researching an issue",
+      "body": "Choose an issue that can be explored from more than one perspective. Define the scope so the piece remains focused. Research reliable information and record where evidence comes from. Distinguish factual evidence from opinion and avoid unsupported claims."
+    },
+    {
+      "heading": "Building a balanced argument",
+      "body": "Develop clear points and explain their significance. Consider counterarguments fairly, then respond to them with evidence or reasoning. Balance does not require treating every viewpoint as equally supported; it requires showing that alternatives have been considered."
+    },
+    {
+      "heading": "Structure",
+      "body": "An introduction establishes the issue and direction. Main paragraphs develop one point at a time, using evidence and explanation. A conclusion brings the discussion together and may state a reasoned final position. Use linking phrases to guide the reader."
+    },
+    {
+      "heading": "Style and accuracy",
+      "body": "Use a register suited to the audience and purpose. Vary sentence structures, choose precise vocabulary and maintain a consistent viewpoint. Proofread for spelling, punctuation, grammar and paragraphing. Avoid informal expressions unless they suit the intended context."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Plan a discursive piece on whether school uniforms should be compulsory.",
+      "steps": [
+        "Define the issue and explain why it matters to pupils and schools.",
+        "Plan one paragraph on equality and school identity.",
+        "Plan another on cost, comfort and personal expression.",
+        "Consider a counterargument and reach a reasoned conclusion."
+      ],
+      "answer": "Consider a counterargument and reach a reasoned conclusion.",
+      "check": "A balanced plan explores benefits and disadvantages before establishing a supported final position."
+    },
+    {
+      "prompt": "Improve an unsupported claim: “Phones are always bad for learning.”",
+      "steps": [
+        "The claim is absolute and lacks evidence.",
+        "Narrow it to a specific context, such as phone use during lessons.",
+        "Add a reason or reliable evidence and acknowledge possible educational uses."
+      ],
+      "answer": "Add a reason or reliable evidence and acknowledge possible educational uses.",
+      "check": "A more balanced claim is that unrestricted phone use can distract during lessons, although controlled use may support research or learning tasks."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Making absolute claims without evidence.",
+      "correction": "Qualify claims and support them with reliable evidence."
+    },
+    {
+      "mistake": "Ignoring opposing views.",
+      "correction": "Acknowledge and respond to a relevant counterargument."
+    },
+    {
+      "mistake": "Changing viewpoint without explanation.",
+      "correction": "Maintain a clear line of argument and signpost any qualification."
+    },
+    {
+      "mistake": "Using an informal register for a formal audience.",
+      "correction": "Match vocabulary and tone to the intended audience and purpose."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is a counterargument?",
+      "back": "An opposing or alternative viewpoint."
+    },
+    {
+      "front": "What should a discursive introduction do?",
+      "back": "Introduce the issue and establish the direction of discussion."
+    },
+    {
+      "front": "Why use evidence?",
+      "back": "To support claims and make reasoning more credible."
+    },
+    {
+      "front": "What is register?",
+      "back": "Language style suited to audience and purpose."
+    },
+    {
+      "front": "What should a conclusion do?",
+      "back": "Draw together the discussion and give a reasoned final position."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "english-discursive-writing-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State one feature of a balanced discursive argument.",
+      "expectedAnswer": "It considers alternative viewpoints and responds to them using reasoning or evidence.",
+      "hint": "Mention a counterargument and response.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Mention a counterargument and response."
+    },
+    {
+      "id": "english-discursive-writing-q2-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Why should research sources be checked for reliability?",
+      "expectedAnswer": "To avoid relying on inaccurate, biased or unsupported information.",
+      "hint": "Link reliability to the quality of evidence.",
+      "markingGuidance": "Award up to 1 mark(s) for a clear and relevant answer.",
+      "explanation": "Link reliability to the quality of evidence."
+    },
+    {
+      "id": "english-discursive-writing-q3-v1",
+      "type": "short-answer",
+      "marks": 3,
+      "question": "Write a brief plan for an argument about public transport.",
+      "expectedAnswer": "Introduction; benefit point; limitation/cost point; counterargument; evidence; reasoned conclusion.",
+      "hint": "Include more than one perspective and a logical order.",
+      "markingGuidance": "Award up to 3 mark(s) for a clear and relevant answer.",
+      "explanation": "Include more than one perspective and a logical order."
+    },
+    {
+      "id": "english-discursive-writing-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which feature is most important in a discursive response?",
+      "options": [
+        "Reasoned points supported by evidence",
+        "Only personal opinion",
+        "A list of unrelated facts",
+        "An emotional conclusion without support"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Reasoned points supported by evidence",
+      "hint": "A discursive piece explores an issue through reasoned discussion.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "A strong discursive response uses reasoned points and relevant evidence."
+    },
+    {
+      "id": "english-discursive-writing-extended-01",
+      "type": "extended-response",
+      "marks": 5,
+      "question": "Choose a focused issue and establish a clear purpose. Apply this skill to a text or speaking task you have studied. Write a developed response.",
+      "expectedAnswer": "Self-review using the criteria shown.",
+      "hint": "Plan your main point, choose precise evidence or examples, then explain their significance.",
+      "markingGuidance": "Self-review: relevance to task; clear and developed ideas; precise textual evidence or examples; explanation of effects; coherent structure and accurate language. This is not automatically marked by Schola.",
+      "explanation": "Read your response aloud or review it against the task. Check that every point is relevant, supported and explained; improve any vague statement or unsupported judgement."
+    }
+  ],
+  "revisionPrompt": "Practise one skill without notes. Support each analytical point with precise evidence, explain its significance, and review your response for relevance, clarity, structure and accuracy.",
+  "curriculumAlignment": {
+    "specification": "National 5 English course specification, September 2025 version 6.0",
+    "specificationEdition": "September 2025, version 6.0",
+    "sourceUrl": "https://www.sqa.org.uk/files_ccc/n5-course-spec-english.pdf",
+    "pageReferences": [
+      5,
+      7
+    ],
+    "scopeReferences": [
+      "Reading for understanding, analysis and evaluation",
+      "Critical reading and Scottish literature",
+      "Writing portfolio: creative or discursive writing",
+      "Spoken language performance"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning content, not official specimen questions or marking instructions.",
+      "Extended responses are saved for learner self-review; they are not automatically scored.",
+      "The Scottish set-text pack is a generic analysis framework. Learners must use the exact text selected by their centre from the current official set-text list."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original examples and practice prompts authored for Schola.",
+    "Specification source: National 5 English course specification, September 2025 version 6.0."
+  ]
+}

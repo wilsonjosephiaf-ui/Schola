@@ -1,0 +1,227 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "English",
+  "topicId": "english-word-choice-and-imagery",
+  "topicTitle": "Word choice and imagery",
+  "contentId": "n5-english-word-choice-and-imagery-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to National 5 English course specification, September 2025 version 6.0. Qualified English teacher review remains required."
+  },
+  "learningObjectives": [
+    "Identify word choice and explain connotations.",
+    "Recognise common imagery techniques.",
+    "Explain how imagery creates an effect for the reader.",
+    "Support analysis with a precise quotation."
+  ],
+  "prerequisiteKnowledge": [
+    "Read the task carefully and identify its purpose.",
+    "Use evidence from the text or task where appropriate.",
+    "Plan, structure and proofread responses."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Connotation",
+      "definition": "An idea or feeling associated with a word beyond its literal meaning."
+    },
+    {
+      "term": "Metaphor",
+      "definition": "A direct comparison that describes one thing as another."
+    },
+    {
+      "term": "Simile",
+      "definition": "A comparison using “like” or “as”."
+    },
+    {
+      "term": "Personification",
+      "definition": "Giving human qualities or actions to something non-human."
+    },
+    {
+      "term": "Alliteration",
+      "definition": "Repetition of initial consonant sounds in nearby words."
+    },
+    {
+      "term": "Imagery",
+      "definition": "Language that creates a picture or sensory impression in the reader’s mind."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Word choice",
+      "body": "Writers select words for their literal meaning and their connotations. Analyse the specific word, explain the associations it creates and connect those associations to the writer’s purpose or the reader’s response. Avoid simply saying a word is “effective” without explaining why."
+    },
+    {
+      "heading": "Imagery",
+      "body": "Imagery uses language to create a sensory impression. A metaphor describes one thing as another; a simile compares using “like” or “as”; personification gives human qualities to non-human things. Explain what is being compared or personified and what idea the image communicates."
+    },
+    {
+      "heading": "Sound techniques",
+      "body": "Alliteration repeats initial consonant sounds and can create emphasis, rhythm or a particular sound effect. Onomatopoeia uses words that imitate sounds. Sound techniques should be analysed in context rather than treated as having one fixed effect."
+    },
+    {
+      "heading": "Building an analysis",
+      "body": "Quote a short, precise word or phrase. Identify the technique only if it is relevant, explain its associations or image, then link the effect to the writer’s overall message. The explanation should be specific to the passage."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Analyse the personification in the original phrase: “The wind clawed at the shutters.”",
+      "steps": [
+        "Identify the technique: the wind is given the human/animal action “clawed”.",
+        "The verb “clawed” suggests aggression and force.",
+        "This makes the weather seem threatening and the house vulnerable."
+      ],
+      "answer": "This makes the weather seem threatening and the house vulnerable.",
+      "check": "The personification presents the wind as an attacking force, creating a sense of danger."
+    },
+    {
+      "prompt": "Explain the connotations of “the path was swallowed by darkness”.",
+      "steps": [
+        "Focus on “swallowed”.",
+        "The word suggests something being consumed or hidden completely.",
+        "It creates an image of darkness taking over the path and may suggest danger or uncertainty."
+      ],
+      "answer": "It creates an image of darkness taking over the path and may suggest danger or uncertainty.",
+      "check": "The word “swallowed” makes the darkness seem powerful and the path disappear from view."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Naming a technique without explaining it.",
+      "correction": "Explain the image or association and its effect in context."
+    },
+    {
+      "mistake": "Quoting too much.",
+      "correction": "Select the shortest phrase that proves the point."
+    },
+    {
+      "mistake": "Giving a generic effect such as “it makes the reader interested”.",
+      "correction": "Explain the precise mood, image or idea created."
+    },
+    {
+      "mistake": "Assuming every comparison is a simile.",
+      "correction": "A simile uses like/as; a metaphor makes a direct comparison."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is a metaphor?",
+      "back": "A direct comparison describing one thing as another."
+    },
+    {
+      "front": "What is personification?",
+      "back": "Giving human qualities to something non-human."
+    },
+    {
+      "front": "What is connotation?",
+      "back": "The associations or feelings linked to a word."
+    },
+    {
+      "front": "What does alliteration repeat?",
+      "back": "Initial consonant sounds in nearby words."
+    },
+    {
+      "front": "What should follow identification of a technique?",
+      "back": "An explanation of its meaning and effect in context."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "english-word-choice-and-imagery-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Identify the technique in “the city never sleeps”.",
+      "expectedAnswer": "Personification",
+      "hint": "The city is given the human ability to sleep.",
+      "markingGuidance": "Award up to 1 mark(s) for a clear and relevant answer.",
+      "explanation": "The city is given the human ability to sleep."
+    },
+    {
+      "id": "english-word-choice-and-imagery-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain the effect of the word “clawed” in “the wind clawed at the shutters”.",
+      "expectedAnswer": "It suggests aggressive scratching or attack, making the wind seem threatening.",
+      "hint": "Explain the connotations of the verb and connect to mood.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Explain the connotations of the verb and connect to mood."
+    },
+    {
+      "id": "english-word-choice-and-imagery-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Distinguish a metaphor from a simile.",
+      "expectedAnswer": "A metaphor makes a direct comparison; a simile compares using like or as.",
+      "hint": "State the structural difference.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "State the structural difference."
+    },
+    {
+      "id": "english-word-choice-and-imagery-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which technique gives human actions to a non-human thing?",
+      "options": [
+        "Personification",
+        "Alliteration",
+        "Onomatopoeia",
+        "Rhyme"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Personification",
+      "hint": "Look for a human quality or action applied to something non-human.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Personification gives human qualities to non-human things."
+    },
+    {
+      "id": "english-word-choice-and-imagery-extended-01",
+      "type": "extended-response",
+      "marks": 5,
+      "question": "Identify word choice and explain connotations. Apply this skill to a text or speaking task you have studied. Write a developed response.",
+      "expectedAnswer": "Self-review using the criteria shown.",
+      "hint": "Plan your main point, choose precise evidence or examples, then explain their significance.",
+      "markingGuidance": "Self-review: relevance to task; clear and developed ideas; precise textual evidence or examples; explanation of effects; coherent structure and accurate language. This is not automatically marked by Schola.",
+      "explanation": "Read your response aloud or review it against the task. Check that every point is relevant, supported and explained; improve any vague statement or unsupported judgement."
+    }
+  ],
+  "revisionPrompt": "Practise one skill without notes. Support each analytical point with precise evidence, explain its significance, and review your response for relevance, clarity, structure and accuracy.",
+  "curriculumAlignment": {
+    "specification": "National 5 English course specification, September 2025 version 6.0",
+    "specificationEdition": "September 2025, version 6.0",
+    "sourceUrl": "https://www.sqa.org.uk/files_ccc/n5-course-spec-english.pdf",
+    "pageReferences": [
+      5,
+      6
+    ],
+    "scopeReferences": [
+      "Reading for understanding, analysis and evaluation",
+      "Critical reading and Scottish literature",
+      "Writing portfolio: creative or discursive writing",
+      "Spoken language performance"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning content, not official specimen questions or marking instructions.",
+      "Extended responses are saved for learner self-review; they are not automatically scored.",
+      "The Scottish set-text pack is a generic analysis framework. Learners must use the exact text selected by their centre from the current official set-text list."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original examples and practice prompts authored for Schola.",
+    "Specification source: National 5 English course specification, September 2025 version 6.0."
+  ]
+}

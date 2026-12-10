@@ -1,0 +1,240 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Chemistry",
+  "topicId": "chemistry-acids-bases-and-neutralisation",
+  "topicTitle": "Acids, bases and neutralisation",
+  "contentId": "n5-chemistry-acids-bases-and-neutralisation-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Chemistry course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Explain acidic, neutral and alkaline solutions using H⁺ and OH⁻ ions.",
+    "Describe neutralisation reactions and predict salt names.",
+    "Use balanced equations in titration calculations.",
+    "Describe methods for preparing soluble salts."
+  ],
+  "prerequisiteKnowledge": [
+    "Use chemical symbols and formulae accurately.",
+    "Show working in calculations and include units.",
+    "Follow laboratory safety instructions and identify hazards."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Acid",
+      "definition": "A substance that produces H⁺(aq) ions in solution."
+    },
+    {
+      "term": "Base",
+      "definition": "A substance that neutralises an acid."
+    },
+    {
+      "term": "Alkali",
+      "definition": "A soluble base that produces OH⁻(aq) ions in solution."
+    },
+    {
+      "term": "Neutralisation",
+      "definition": "Reaction of an acid with a base to form water and a salt."
+    },
+    {
+      "term": "Titration",
+      "definition": "A method using accurately measured solution volumes to determine concentration."
+    },
+    {
+      "term": "End-point",
+      "definition": "The point at which an indicator changes colour in a titration."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "pH and ions",
+      "body": "The pH scale indicates hydrogen ion concentration. Acidic solutions have a higher concentration of H⁺ than OH⁻ and pH below 7. Alkaline solutions have a higher concentration of OH⁻ than H⁺ and pH above 7. A neutral solution has equal concentrations of H⁺ and OH⁻; at 25°C its pH is 7. Diluting an acid raises its pH towards 7; diluting an alkali lowers its pH towards 7."
+    },
+    {
+      "heading": "Bases and neutralisation",
+      "body": "Metal oxides, metal hydroxides, metal carbonates and ammonia can act as bases. A base reacts with an acid to form a salt and water. A metal carbonate also produces carbon dioxide. Hydrochloric acid forms chlorides, sulfuric acid forms sulfates and nitric acid forms nitrates."
+    },
+    {
+      "heading": "Ionic equations and spectator ions",
+      "body": "A spectator ion remains unchanged during a reaction and can be omitted from a net ionic equation. For hydroxide neutralisation, H⁺(aq) + OH⁻(aq) → H₂O(l). For a carbonate, 2H⁺(aq) + CO₃²⁻(aq) → H₂O(l) + CO₂(g). Use balanced equations and charges carefully."
+    },
+    {
+      "heading": "Titration and salt preparation",
+      "body": "Titration uses accurately measured volumes and a suitable indicator to identify the end-point. Given a balanced equation, use the mole ratio to calculate an unknown concentration or volume. To prepare an uncontaminated soluble salt from an acid and alkali, record the volumes at the end-point, repeat without indicator, then evaporate the solution. Insoluble excess bases can be filtered off before evaporation."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Write the equation for hydrochloric acid reacting with sodium hydroxide.",
+      "steps": [
+        "Hydrochloric acid forms chloride salts.",
+        "Sodium hydroxide reacts with acid to form salt and water.",
+        "HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)."
+      ],
+      "answer": "HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l).",
+      "check": "Atoms and charge balance on both sides."
+    },
+    {
+      "prompt": "A titration uses 25.0 cm³ of 0.10 mol l⁻¹ acid. Calculate moles of acid.",
+      "steps": [
+        "Convert volume: 25.0 cm³ = 0.0250 l.",
+        "Use n = cV.",
+        "n = 0.10 × 0.0250 = 0.00250 mol."
+      ],
+      "answer": "n = 0.10 × 0.0250 = 0.00250 mol.",
+      "check": "Use volume in litres."
+    },
+    {
+      "prompt": "Name the salt formed from sulfuric acid and potassium hydroxide.",
+      "steps": [
+        "Sulfuric acid forms sulfate salts.",
+        "The metal ion is potassium.",
+        "The salt is potassium sulfate."
+      ],
+      "answer": "The salt is potassium sulfate.",
+      "check": "The salt name uses the metal name followed by the acid-derived ion."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Saying a neutral solution has pH 0.",
+      "correction": "A neutral solution has equal H⁺ and OH⁻ concentrations; at typical conditions pH 7."
+    },
+    {
+      "mistake": "Calling every base an alkali.",
+      "correction": "An alkali is a base that dissolves in water."
+    },
+    {
+      "mistake": "Forgetting carbon dioxide in acid-carbonate reactions.",
+      "correction": "Acid + carbonate forms salt + water + carbon dioxide."
+    },
+    {
+      "mistake": "Using cm³ as litres in cV calculations.",
+      "correction": "Convert the volume to litres first."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What ion makes a solution acidic?",
+      "back": "H⁺(aq)."
+    },
+    {
+      "front": "What ion is characteristic of an alkaline solution?",
+      "back": "OH⁻(aq)."
+    },
+    {
+      "front": "What does hydrochloric acid form?",
+      "back": "Chloride salts."
+    },
+    {
+      "front": "What does sulfuric acid form?",
+      "back": "Sulfate salts."
+    },
+    {
+      "front": "What is the purpose of an indicator in titration?",
+      "back": "Show the end-point by a colour change."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "chemistry-acids-bases-and-neutralisation-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Write the net ionic equation for neutralisation of H⁺ by OH⁻.",
+      "expectedAnswer": "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+      "hint": "Hydrogen and oxygen atoms and total charge balance.",
+      "markingGuidance": "Award up to 1 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Hydrogen and oxygen atoms and total charge balance."
+    },
+    {
+      "id": "chemistry-acids-bases-and-neutralisation-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State the products of an acid reacting with a metal carbonate.",
+      "expectedAnswer": "A salt, water and carbon dioxide.",
+      "hint": "All three products are required.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "All three products are required."
+    },
+    {
+      "id": "chemistry-acids-bases-and-neutralisation-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Calculate moles in 20.0 cm³ of 0.25 mol l⁻¹ solution.",
+      "expectedAnswer": "0.0050 mol",
+      "hint": "20.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "20.0 cm³=0.0200 l; n=cV=0.25×0.0200."
+    },
+    {
+      "id": "chemistry-acids-bases-and-neutralisation-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Why is the titration repeated without indicator when preparing a pure salt?",
+      "expectedAnswer": "To avoid contaminating the salt with indicator while using the accurately measured end-point volumes.",
+      "hint": "Mention indicator contamination and reuse of measured volumes.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Mention indicator contamination and reuse of measured volumes."
+    },
+    {
+      "id": "chemistry-acids-bases-and-neutralisation-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which ion concentration is greater in an alkaline solution?",
+      "options": [
+        "OH⁻ than H⁺",
+        "H⁺ than OH⁻",
+        "Equal H⁺ and OH⁻",
+        "No ions are present"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "OH⁻ than H⁺",
+      "hint": "Alkaline solutions have pH above 7.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Alkaline solutions contain a greater concentration of OH⁻ ions than H⁺ ions."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions, formulae and reaction patterns. Work through one calculation or equation without help, include units and check atoms, charges and significant figures.",
+  "curriculumAlignment": {
+    "specification": "National 5 Chemistry, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-chemistry.pdf",
+    "pageReferences": [
+      9,
+      10
+    ],
+    "scopeReferences": [
+      "Chemical changes and structure",
+      "Nature’s chemistry",
+      "Chemistry in society",
+      "Scientific inquiry and practical analysis"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "apparatusAndTechniques": [
+    "Titration using pipette, safety filler, burette, conical flask and indicator; repeat until concordant titres are obtained.",
+    "Prepare soluble salts by titration or by adding excess insoluble base, filtering and evaporating."
+  ],
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed depth, apparatus and practical-skill coverage require review against the current specification and data booklet."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Chemistry, June 2026 version 5.0."
+  ]
+}

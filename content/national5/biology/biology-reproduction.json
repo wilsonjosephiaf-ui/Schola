@@ -1,0 +1,224 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Biology",
+  "topicId": "biology-reproduction",
+  "topicTitle": "Reproduction",
+  "contentId": "n5-biology-reproduction-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Biology course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Compare diploid body cells with haploid gametes.",
+    "Identify gametes and their reproductive organs in plants and animals.",
+    "Explain fertilisation and early embryo formation."
+  ],
+  "prerequisiteKnowledge": [
+    "Use accurate biological vocabulary.",
+    "Understand that biological processes involve structures, substances and changes.",
+    "Read diagrams, data and question command words carefully."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Gamete",
+      "definition": "A haploid reproductive cell, such as sperm or egg cell."
+    },
+    {
+      "term": "Haploid",
+      "definition": "Having one set of chromosomes."
+    },
+    {
+      "term": "Diploid",
+      "definition": "Having two sets of chromosomes."
+    },
+    {
+      "term": "Fertilisation",
+      "definition": "Fusion of the nuclei of two haploid gametes."
+    },
+    {
+      "term": "Zygote",
+      "definition": "The diploid cell formed at fertilisation."
+    },
+    {
+      "term": "Embryo",
+      "definition": "An early developing organism formed by repeated cell division."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Gametes and chromosome number",
+      "body": "Most body cells are diploid, with two sets of chromosomes. Gametes are haploid, with one set. This means that when two gamete nuclei fuse at fertilisation, the resulting zygote is diploid and has the normal chromosome number for the species."
+    },
+    {
+      "heading": "Animal reproduction",
+      "body": "In animals, sperm cells are produced in the testes and egg cells in the ovaries. Sperm are adapted to swim towards an egg; egg cells contain stored nutrients for early development. The nuclei of the sperm and egg fuse during fertilisation."
+    },
+    {
+      "heading": "Plant reproduction",
+      "body": "In flowering plants, pollen contains the male gamete nucleus and the ovule contains the female gamete. Pollination transfers pollen to the stigma. A pollen tube grows towards the ovule, allowing the male nucleus to reach the female nucleus for fertilisation."
+    },
+    {
+      "heading": "From zygote to embryo",
+      "body": "Fertilisation is the fusion of the nuclei of two haploid gametes to form a diploid zygote. The zygote divides by mitosis, producing more cells. These cells develop and specialise as the embryo forms."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Explain why gametes are haploid.",
+      "steps": [
+        "Each gamete contains one set of chromosomes.",
+        "At fertilisation, the nuclei of two gametes fuse.",
+        "The zygote receives two sets and is diploid, maintaining the species chromosome number."
+      ],
+      "answer": "The zygote receives two sets and is diploid, maintaining the species chromosome number.",
+      "check": "If gametes were diploid, chromosome number would double at each fertilisation."
+    },
+    {
+      "prompt": "Describe the events from fertilisation to embryo formation.",
+      "steps": [
+        "The nuclei of two haploid gametes fuse.",
+        "A diploid zygote is formed.",
+        "The zygote divides repeatedly by mitosis and develops into an embryo."
+      ],
+      "answer": "The zygote divides repeatedly by mitosis and develops into an embryo.",
+      "check": "The embryo’s cells can later differentiate into specialised cell types."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Calling a zygote haploid.",
+      "correction": "The zygote is diploid because two haploid nuclei fuse."
+    },
+    {
+      "mistake": "Saying pollination is fertilisation.",
+      "correction": "Pollination transfers pollen; fertilisation is fusion of gamete nuclei."
+    },
+    {
+      "mistake": "Confusing ovaries and testes.",
+      "correction": "Ovaries produce egg cells; testes produce sperm cells."
+    },
+    {
+      "mistake": "Saying embryo formation begins before fertilisation.",
+      "correction": "The zygote forms at fertilisation and then divides to develop into an embryo."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What does haploid mean?",
+      "back": "One set of chromosomes."
+    },
+    {
+      "front": "What does diploid mean?",
+      "back": "Two sets of chromosomes."
+    },
+    {
+      "front": "Where are sperm produced?",
+      "back": "Testes."
+    },
+    {
+      "front": "Where are egg cells produced?",
+      "back": "Ovaries."
+    },
+    {
+      "front": "What is formed when gamete nuclei fuse?",
+      "back": "A diploid zygote."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "biology-reproduction-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why fertilisation restores the diploid chromosome number.",
+      "expectedAnswer": "Two haploid nuclei fuse, combining one chromosome set from each gamete.",
+      "hint": "Mention both haploid sets and the diploid zygote.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Mention both haploid sets and the diploid zygote."
+    },
+    {
+      "id": "biology-reproduction-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State the organs that produce sperm and egg cells in animals.",
+      "expectedAnswer": "Testes produce sperm; ovaries produce egg cells.",
+      "hint": "Both pairings are required.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Both pairings are required."
+    },
+    {
+      "id": "biology-reproduction-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Describe how a zygote develops into an embryo.",
+      "expectedAnswer": "The zygote divides repeatedly by mitosis, producing cells that develop and specialise.",
+      "hint": "Mention mitosis and development.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Mention mitosis and development."
+    },
+    {
+      "id": "biology-reproduction-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Distinguish pollination from fertilisation.",
+      "expectedAnswer": "Pollination transfers pollen to the stigma; fertilisation is fusion of male and female gamete nuclei.",
+      "hint": "Define both processes accurately.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Define both processes accurately."
+    },
+    {
+      "id": "biology-reproduction-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "What is the chromosome state of a normal gamete?",
+      "options": [
+        "Haploid",
+        "Diploid",
+        "Triploid",
+        "No chromosomes"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Haploid",
+      "hint": "A gamete carries one chromosome set.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Gametes are haploid."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key terms and process sequence, then answer one question without help. Explain the biological reason for each step and check your answer against the evidence.",
+  "curriculumAlignment": {
+    "specification": "National 5 Biology, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/foi-26-27-178-2026-06-n5-course-spec-biology.pdf",
+    "pageReferences": [
+      7
+    ],
+    "scopeReferences": [
+      "Cell biology",
+      "Biology: multicellular organisms",
+      "Biology: life on Earth",
+      "Apparatus and techniques where relevant"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed scope, apparatus/technique coverage and depth require review against the current specification and course support notes."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Biology, June 2026 version 5.0."
+  ]
+}

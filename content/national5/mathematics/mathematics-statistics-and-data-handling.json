@@ -1,0 +1,364 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Mathematics",
+  "topicId": "mathematics-statistics-and-data-handling",
+  "topicTitle": "Statistics and data handling",
+  "contentId": "n5-maths-statistics-and-data-handling-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content mapped provisionally to the National 5 Mathematics course specification, May 2023 version 3.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Calculate and interpret mean, median, mode and range.",
+    "Read and compare data displays.",
+    "Understand quartiles and interquartile range.",
+    "Interpret scatter graphs and correlation.",
+    "Recognise limitations of samples and conclusions."
+  ],
+  "prerequisiteKnowledge": [
+    "Confident use of arithmetic and positive/negative numbers.",
+    "Read the question carefully and record units where relevant.",
+    "Show working clearly and check answers using an alternative method where possible."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Mean",
+      "definition": "The total of values divided by the number of values."
+    },
+    {
+      "term": "Median",
+      "definition": "The middle value when data are arranged in order."
+    },
+    {
+      "term": "Mode",
+      "definition": "The most frequently occurring value."
+    },
+    {
+      "term": "Range",
+      "definition": "The maximum value minus the minimum value."
+    },
+    {
+      "term": "Quartile",
+      "definition": "A value that divides ordered data into four parts."
+    },
+    {
+      "term": "Interquartile range",
+      "definition": "The upper quartile minus the lower quartile."
+    },
+    {
+      "term": "Correlation",
+      "definition": "A relationship between two variables shown by a pattern of points."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Averages and spread",
+      "body": "Mean = sum of values ÷ number of values. The median is the middle value after sorting; for an even number of values, average the two middle values. The mode is the most frequent value. Range = maximum − minimum. Averages describe centre; spread describes variation."
+    },
+    {
+      "heading": "Quartiles and interquartile range",
+      "body": "Arrange data in ascending order. The lower quartile Q1 is the median of the lower half and the upper quartile Q3 is the median of the upper half, using the convention specified by the question or course. IQR = Q3 − Q1. The IQR describes the spread of the middle half of the data."
+    },
+    {
+      "heading": "Scatter graphs",
+      "body": "A scatter graph plots paired values. Positive correlation means larger values of one variable tend to be associated with larger values of the other; negative correlation means one tends to decrease as the other increases. No correlation means no clear linear pattern. Correlation does not prove causation."
+    },
+    {
+      "heading": "Sampling and conclusions",
+      "body": "A sample should represent the population. A biased sample may over-represent some groups. Larger samples can reduce random variation but do not automatically remove bias. State conclusions in context and avoid claiming more than the data support."
+    },
+    {
+      "heading": "Comparing data sets with interquartile range",
+      "body": "The interquartile range is Q3 − Q1 and describes the spread of the middle 50% of values. A smaller IQR means the middle half of the data is more consistent. Compare IQRs in context and make sure the data sets use the same units and measurement."
+    },
+    {
+      "heading": "Standard deviation",
+      "body": "Standard deviation measures how far values typically vary from the mean. A smaller standard deviation indicates values are more tightly clustered around the mean; a larger value indicates greater spread. Use the calculator or statistical method taught in class, record the correct data set and interpret the result in context. Do not confuse standard deviation with the range or IQR."
+    },
+    {
+      "heading": "Scattergraphs and a line of best fit",
+      "body": "A line of best fit represents the overall trend in paired data. It should pass through the centre of the cloud of points, with a broadly balanced number of points above and below. Use its equation to estimate y for a given x. Interpolation within the data range is generally more reliable than extrapolation beyond it. A linear model is an estimate, not a guarantee."
+    },
+    {
+      "heading": "Comparing two distributions",
+      "body": "Compare a measure of centre and a measure of spread. For example, compare medians or means to discuss typical values, then compare IQR or standard deviation to discuss consistency. Link each comparison to the context and avoid saying one data set is “better” unless the context defines what better means."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Find the mean and median of 3, 5, 5, 7, 10.",
+      "steps": [
+        "Sum = 3 + 5 + 5 + 7 + 10 = 30.",
+        "There are 5 values, so mean = 30 ÷ 5 = 6.",
+        "The ordered middle value is 5, so median = 5."
+      ],
+      "answer": "The ordered middle value is 5, so median = 5.",
+      "check": "The mean is affected by the larger value 10; the median is the central observation."
+    },
+    {
+      "prompt": "Find the range of 4, 9, 2, 12, 7.",
+      "steps": [
+        "Maximum = 12.",
+        "Minimum = 2.",
+        "Range = 12 − 2 = 10."
+      ],
+      "answer": "Range = 12 − 2 = 10.",
+      "check": "The range uses only the highest and lowest values."
+    },
+    {
+      "prompt": "A scatter graph shows that as daily temperature rises, ice-cream sales tend to rise. Describe the correlation.",
+      "steps": [
+        "The points tend to rise from left to right.",
+        "This is positive correlation.",
+        "The graph suggests an association, not proof that temperature is the only cause."
+      ],
+      "answer": "The graph suggests an association, not proof that temperature is the only cause.",
+      "check": "Use “positive correlation” and avoid claiming causation from the graph alone."
+    },
+    {
+      "prompt": "Data set A has Q1=12 and Q3=20. Data set B has Q1=8 and Q3=22. Compare their IQRs.",
+      "steps": [
+        "IQR(A) = 20 − 12 = 8.",
+        "IQR(B) = 22 − 8 = 14.",
+        "Data set A has the smaller IQR and therefore less spread in its middle 50%."
+      ],
+      "answer": "Data set A has the smaller IQR and therefore less spread in its middle 50%.",
+      "check": "The comparison concerns the middle half of each data set, not the full range."
+    },
+    {
+      "prompt": "A calculator gives standard deviation 2.1 for group A and 5.4 for group B. Compare consistency.",
+      "steps": [
+        "Both groups are measured on the same scale.",
+        "Group A has the smaller standard deviation.",
+        "Group A’s values are more closely clustered around its mean, so it is more consistent."
+      ],
+      "answer": "Group A’s values are more closely clustered around its mean, so it is more consistent.",
+      "check": "The conclusion is valid because the units and context are comparable."
+    },
+    {
+      "prompt": "A line of best fit is y = 2.5x + 4. Estimate y when x = 6.",
+      "steps": [
+        "Substitute x = 6.",
+        "y = 2.5 × 6 + 4.",
+        "y = 19."
+      ],
+      "answer": "y = 19.",
+      "check": "This is an estimate from the linear model; check that x=6 lies within the observed data range."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Finding the median before ordering the data.",
+      "correction": "Sort values first."
+    },
+    {
+      "mistake": "Dividing by the wrong number when finding the mean.",
+      "correction": "Count every observation, including repeated values."
+    },
+    {
+      "mistake": "Confusing range with IQR.",
+      "correction": "Range uses maximum and minimum; IQR uses Q3 − Q1."
+    },
+    {
+      "mistake": "Claiming correlation proves causation.",
+      "correction": "Describe association only unless other evidence establishes a cause."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Mean formula?",
+      "back": "Sum of values ÷ number of values."
+    },
+    {
+      "front": "What is the median?",
+      "back": "The middle value in ordered data."
+    },
+    {
+      "front": "Range formula?",
+      "back": "Maximum − minimum."
+    },
+    {
+      "front": "IQR formula?",
+      "back": "Q3 − Q1."
+    },
+    {
+      "front": "What is positive correlation?",
+      "back": "Both variables tend to increase together."
+    },
+    {
+      "front": "Does correlation prove causation?",
+      "back": "No."
+    },
+    {
+      "front": "What does IQR measure?",
+      "back": "Spread of the middle 50% of the data."
+    },
+    {
+      "front": "IQR formula?",
+      "back": "Q3 − Q1."
+    },
+    {
+      "front": "What does a small standard deviation indicate?",
+      "back": "Values are clustered close to the mean."
+    },
+    {
+      "front": "What is a line of best fit used for?",
+      "back": "Represent trend and estimate one variable from another."
+    },
+    {
+      "front": "What is interpolation?",
+      "back": "Estimating within the observed data range."
+    },
+    {
+      "front": "What is extrapolation?",
+      "back": "Estimating beyond the observed data range."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "statistics-and-data-handling-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Find the mean of 4, 6, 8, 10.",
+      "expectedAnswer": "7",
+      "markingGuidance": "Award up to 1 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Sum 28; divide by 4.",
+      "hint": "Sum 28; divide by 4."
+    },
+    {
+      "id": "statistics-and-data-handling-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Find the median of 2, 3, 7, 9, 12, 15.",
+      "expectedAnswer": "8",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Middle two are 7 and 9; median=(7+9)/2=8.",
+      "hint": "Middle two are 7 and 9; median=(7+9)/2=8."
+    },
+    {
+      "id": "statistics-and-data-handling-q3-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Find the range of 5, 11, 13, 4, 9.",
+      "expectedAnswer": "9",
+      "markingGuidance": "Award up to 1 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "13−4=9.",
+      "hint": "13−4=9."
+    },
+    {
+      "id": "statistics-and-data-handling-q4-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Q1 = 12 and Q3 = 27. Find the IQR.",
+      "expectedAnswer": "15",
+      "markingGuidance": "Award up to 1 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "IQR=27−12=15.",
+      "hint": "IQR=27−12=15."
+    },
+    {
+      "id": "statistics-and-data-handling-q5-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "A scatter graph trends downwards from left to right. Name the correlation.",
+      "expectedAnswer": "Negative correlation",
+      "markingGuidance": "Award up to 1 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "As one variable increases, the other tends to decrease.",
+      "hint": "As one variable increases, the other tends to decrease."
+    },
+    {
+      "id": "mathematics-statistics-and-data-handling-extension-q1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Q1=14 and Q3=31. Find the IQR.",
+      "expectedAnswer": "17",
+      "markingGuidance": "Award up to 1 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "31−14=17.",
+      "hint": "31−14=17."
+    },
+    {
+      "id": "mathematics-statistics-and-data-handling-extension-q2",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Group X has SD 1.8 and Group Y has SD 4.2. Which is more consistent?",
+      "expectedAnswer": "Group X",
+      "markingGuidance": "Award up to 1 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "The smaller standard deviation indicates less spread around the mean.",
+      "hint": "The smaller standard deviation indicates less spread around the mean."
+    },
+    {
+      "id": "mathematics-statistics-and-data-handling-extension-q3",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "A best-fit line is y=3x−2. Estimate y when x=5.",
+      "expectedAnswer": "13",
+      "markingGuidance": "Award up to 1 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "3×5−2=13.",
+      "hint": "3×5−2=13."
+    },
+    {
+      "id": "mathematics-statistics-and-data-handling-extension-q4",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Why should extrapolation be treated cautiously?",
+      "expectedAnswer": "The trend may not continue beyond the observed data.",
+      "markingGuidance": "Award up to 1 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "A linear pattern within the sample may not hold outside its range.",
+      "hint": "A linear pattern within the sample may not hold outside its range."
+    },
+    {
+      "id": "mathematics-statistics-and-data-handling-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "What does a smaller standard deviation usually indicate?",
+      "options": [
+        "Values are less spread around the mean",
+        "The mean is always smaller",
+        "There are fewer observations",
+        "The range must be zero"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Values are less spread around the mean",
+      "hint": "Standard deviation measures spread around the mean.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "A smaller standard deviation indicates values are more closely clustered around the mean."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions and formulae, then solve one question without help. Explain each step and check the result. Revisit any point you could not explain clearly.",
+  "selfCheckReport": {
+    "arithmeticChecked": true,
+    "workedExamplesChecked": true,
+    "practiceAnswerKeysChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionCount": 10,
+    "flashcardCount": 12,
+    "limitations": [
+      "Original learning and practice content, not an official past paper or official marking instruction.",
+      "The topic-level alignment is a draft mapping to the May 2023 National 5 Mathematics specification. A qualified reviewer must verify exact coverage, teaching depth and local course sequencing."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the Schola National 5 curriculum manifest.",
+    "Teaching explanations, worked examples, flashcards and practice questions are original Schola content.",
+    "No official past-paper questions or copyrighted commercial notes are reproduced."
+  ],
+  "curriculumAlignment": {
+    "specification": "National 5 Mathematics course specification, May 2023, version 3.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-mathematics.pdf",
+    "scopeReferences": [
+      "Comparing data sets using interquartile range and standard deviation",
+      "Equation of a best-fitting straight line on a scattergraph",
+      "Using the linear model to estimate y given x"
+    ],
+    "status": "draft_mapping_for_reviewer",
+    "specificationEdition": "May 2023, version 3.0",
+    "pageReferences": [
+      8
+    ]
+  }
+}

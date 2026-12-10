@@ -1,0 +1,228 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "English",
+  "topicId": "english-creative-writing",
+  "topicTitle": "Creative writing",
+  "contentId": "n5-english-creative-writing-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to National 5 English course specification, September 2025 version 6.0. Qualified English teacher review remains required."
+  },
+  "learningObjectives": [
+    "Develop an engaging idea, character and setting.",
+    "Use structure to shape events and maintain reader interest.",
+    "Use imagery, dialogue and sensory detail purposefully.",
+    "Edit writing for clarity, accuracy and effect."
+  ],
+  "prerequisiteKnowledge": [
+    "Read the task carefully and identify its purpose.",
+    "Use evidence from the text or task where appropriate.",
+    "Plan, structure and proofread responses."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Narrative",
+      "definition": "A piece of writing that tells a sequence of events."
+    },
+    {
+      "term": "Setting",
+      "definition": "The time and place of a story."
+    },
+    {
+      "term": "Characterisation",
+      "definition": "How a writer presents a character."
+    },
+    {
+      "term": "Conflict",
+      "definition": "A struggle or problem driving events."
+    },
+    {
+      "term": "Dialogue",
+      "definition": "Spoken words presented between characters."
+    },
+    {
+      "term": "Pacing",
+      "definition": "The speed at which a story or scene unfolds."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Developing an idea",
+      "body": "Begin with a clear situation, character or problem. A focused idea is usually stronger than a plot with too many unrelated events. Decide what changes during the piece and what the reader should understand or feel by the end."
+    },
+    {
+      "heading": "Setting and sensory detail",
+      "body": "Use selected details of sight, sound, smell, touch and taste to create a convincing setting. Choose details that contribute to mood or reveal character. Avoid listing every sense if the details do not serve the scene."
+    },
+    {
+      "heading": "Character and conflict",
+      "body": "Reveal character through actions, dialogue, decisions and reactions. Conflict gives the narrative direction: it may be internal, interpersonal or environmental. Show how the character responds and how that response changes the situation."
+    },
+    {
+      "heading": "Structure and editing",
+      "body": "A narrative can build towards a turning point or climax, then resolve or deliberately leave an issue open. Vary sentence length to control pace. Edit for clear chronology, consistent tense, paragraphing, punctuation and precise vocabulary."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Improve the opening: “It was a dark night and I was scared.”",
+      "steps": [
+        "Choose a specific detail rather than a general description.",
+        "Use sensory information: “Rain rattled against the bus shelter while the streetlights flickered.”",
+        "Reveal the character’s reaction through action or thought."
+      ],
+      "answer": "Reveal the character’s reaction through action or thought.",
+      "check": "The revised opening creates a clearer setting and mood through specific sound and visual detail."
+    },
+    {
+      "prompt": "Plan a short narrative about a lost object.",
+      "steps": [
+        "Choose the object and why it matters to the character.",
+        "Introduce the moment it is discovered missing.",
+        "Build a search or conflict that reveals something about the character.",
+        "End with a discovery, decision or meaningful change."
+      ],
+      "answer": "End with a discovery, decision or meaningful change.",
+      "check": "A focused narrative uses the object to drive events and reveal character."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Starting with too much background information.",
+      "correction": "Begin close to an interesting moment and add context when needed."
+    },
+    {
+      "mistake": "Using adjectives without purpose.",
+      "correction": "Choose details that create mood or reveal character."
+    },
+    {
+      "mistake": "Changing tense accidentally.",
+      "correction": "Maintain a consistent tense unless a deliberate shift is clear."
+    },
+    {
+      "mistake": "Ending without resolving or shaping the central situation.",
+      "correction": "Give the reader a meaningful change, consequence or deliberate final image."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is pacing?",
+      "back": "The speed at which a story or scene unfolds."
+    },
+    {
+      "front": "What is conflict?",
+      "back": "A struggle or problem driving events."
+    },
+    {
+      "front": "What does characterisation reveal?",
+      "back": "A character’s personality, motives and development."
+    },
+    {
+      "front": "Why use sensory detail?",
+      "back": "To create a vivid setting or mood."
+    },
+    {
+      "front": "What should editing check?",
+      "back": "Clarity, tense, structure, punctuation and vocabulary."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "english-creative-writing-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Name two ways a writer can reveal character.",
+      "expectedAnswer": "Actions, dialogue, decisions, thoughts or reactions (any two).",
+      "hint": "Give two distinct methods.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Give two distinct methods."
+    },
+    {
+      "id": "english-creative-writing-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain how short sentences can affect narrative pace.",
+      "expectedAnswer": "They can speed up action, create urgency or emphasise a moment.",
+      "hint": "Link sentence length to pace or impact.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Link sentence length to pace or impact."
+    },
+    {
+      "id": "english-creative-writing-q3-v1",
+      "type": "short-answer",
+      "marks": 3,
+      "question": "Plan a narrative opening that establishes setting and mood.",
+      "expectedAnswer": "Use a specific sensory detail, establish place/time and suggest the mood or situation.",
+      "hint": "Include setting and an intentional mood.",
+      "markingGuidance": "Award up to 3 mark(s) for a clear and relevant answer.",
+      "explanation": "Include setting and an intentional mood."
+    },
+    {
+      "id": "english-creative-writing-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which choice is most likely to create a vivid setting?",
+      "options": [
+        "A specific sensory detail linked to the scene",
+        "A list of unrelated adjectives",
+        "A long explanation of the writer’s plans",
+        "An abstract statement with no detail"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "A specific sensory detail linked to the scene",
+      "hint": "Choose detail that lets the reader experience the scene.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Specific sensory detail helps the reader imagine the setting."
+    },
+    {
+      "id": "english-creative-writing-extended-01",
+      "type": "extended-response",
+      "marks": 5,
+      "question": "Develop an engaging idea, character and setting. Apply this skill to a text or speaking task you have studied. Write a developed response.",
+      "expectedAnswer": "Self-review using the criteria shown.",
+      "hint": "Plan your main point, choose precise evidence or examples, then explain their significance.",
+      "markingGuidance": "Self-review: relevance to task; clear and developed ideas; precise textual evidence or examples; explanation of effects; coherent structure and accurate language. This is not automatically marked by Schola.",
+      "explanation": "Read your response aloud or review it against the task. Check that every point is relevant, supported and explained; improve any vague statement or unsupported judgement."
+    }
+  ],
+  "revisionPrompt": "Practise one skill without notes. Support each analytical point with precise evidence, explain its significance, and review your response for relevance, clarity, structure and accuracy.",
+  "curriculumAlignment": {
+    "specification": "National 5 English course specification, September 2025 version 6.0",
+    "specificationEdition": "September 2025, version 6.0",
+    "sourceUrl": "https://www.sqa.org.uk/files_ccc/n5-course-spec-english.pdf",
+    "pageReferences": [
+      5,
+      7
+    ],
+    "scopeReferences": [
+      "Reading for understanding, analysis and evaluation",
+      "Critical reading and Scottish literature",
+      "Writing portfolio: creative or discursive writing",
+      "Spoken language performance"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning content, not official specimen questions or marking instructions.",
+      "Extended responses are saved for learner self-review; they are not automatically scored.",
+      "The Scottish set-text pack is a generic analysis framework. Learners must use the exact text selected by their centre from the current official set-text list."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original examples and practice prompts authored for Schola.",
+    "Specification source: National 5 English course specification, September 2025 version 6.0."
+  ]
+}

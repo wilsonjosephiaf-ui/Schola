@@ -1,0 +1,301 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Mathematics",
+  "topicId": "mathematics-straight-line-relationships",
+  "topicTitle": "Straight-line relationships",
+  "contentId": "n5-maths-straight-line-relationships-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content mapped provisionally to the National 5 Mathematics course specification, May 2023 version 3.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Calculate gradient from two points.",
+    "Interpret gradient and vertical intercept.",
+    "Use y = mx + c to describe a straight line.",
+    "Find an equation of a line from given information.",
+    "Recognise parallel lines through their gradients."
+  ],
+  "prerequisiteKnowledge": [
+    "Confident use of arithmetic and positive/negative numbers.",
+    "Read the question carefully and record units where relevant.",
+    "Show working clearly and check answers using an alternative method where possible."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Gradient",
+      "definition": "The change in y divided by the change in x."
+    },
+    {
+      "term": "Intercept",
+      "definition": "The point where a graph crosses an axis."
+    },
+    {
+      "term": "y-intercept",
+      "definition": "The value of y when x = 0."
+    },
+    {
+      "term": "Parallel lines",
+      "definition": "Lines in the same plane that do not meet; non-vertical parallel lines have equal gradients."
+    },
+    {
+      "term": "Linear relationship",
+      "definition": "A relationship represented by a straight-line graph."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Gradient",
+      "body": "For points (x₁, y₁) and (x₂, y₂), gradient m = (y₂ − y₁)/(x₂ − x₁), provided x₂ ≠ x₁. A positive gradient rises from left to right; a negative gradient falls. A horizontal line has gradient zero; a vertical line has undefined gradient."
+    },
+    {
+      "heading": "Equation y = mx + c",
+      "body": "In y = mx + c, m is the gradient and c is the y-intercept. To draw the line, plot (0, c), then use the gradient as rise/run to find another point. A table of values is another reliable method."
+    },
+    {
+      "heading": "Finding an equation",
+      "body": "If the gradient and one point are known, substitute them into y = mx + c to find c. If two points are known, calculate m first, then substitute either point. Check the final equation by substituting both known points."
+    },
+    {
+      "heading": "Parallel and perpendicular relationships",
+      "body": "Non-vertical parallel lines have the same gradient. In coordinate geometry, perpendicular non-vertical lines have gradients whose product is −1. Check whether this property is required by the question and handle horizontal/vertical lines separately."
+    },
+    {
+      "heading": "Point-gradient form",
+      "body": "A line with gradient m passing through (a, b) can be written y − b = m(x − a). This form is useful when a point and gradient are known. Expand and rearrange to y = mx + c if the question asks for the gradient-intercept form."
+    },
+    {
+      "heading": "Functional notation and equivalent forms",
+      "body": "The notation f(x) names the output of a function for input x. For example, f(x) = 2x + 3 means f(4) = 11. The same straight line may be written in point-gradient form, gradient-intercept form or another equivalent rearrangement. Identify the gradient and y-intercept by rearranging if necessary."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Find the gradient between (2, 3) and (6, 11).",
+      "steps": [
+        "Change in y = 11 − 3 = 8.",
+        "Change in x = 6 − 2 = 4.",
+        "Gradient = 8 ÷ 4 = 2."
+      ],
+      "answer": "Gradient = 8 ÷ 4 = 2.",
+      "check": "The line rises 2 units for each 1 unit moved to the right."
+    },
+    {
+      "prompt": "Find the equation of a line with gradient 3 passing through (2, 7).",
+      "steps": [
+        "Start with y = 3x + c.",
+        "Substitute x = 2 and y = 7: 7 = 6 + c.",
+        "Therefore c = 1 and y = 3x + 1."
+      ],
+      "answer": "Therefore c = 1 and y = 3x + 1.",
+      "check": "Substitute (2, 7): 7 = 3(2) + 1, which is true."
+    },
+    {
+      "prompt": "Find the y-intercept of y = −2x + 5.",
+      "steps": [
+        "Compare with y = mx + c.",
+        "The constant term is c = 5.",
+        "When x = 0, y = 5."
+      ],
+      "answer": "When x = 0, y = 5.",
+      "check": "The line crosses the y-axis at (0, 5)."
+    },
+    {
+      "prompt": "Find the equation of the line with gradient −2 through (3, 5).",
+      "steps": [
+        "Use y − b = m(x − a).",
+        "Substitute m = −2 and (a, b) = (3, 5): y − 5 = −2(x − 3).",
+        "Expand and rearrange: y − 5 = −2x + 6, so y = −2x + 11."
+      ],
+      "answer": "Expand and rearrange: y − 5 = −2x + 6, so y = −2x + 11.",
+      "check": "Substitute (3, 5): 5 = −6 + 11."
+    },
+    {
+      "prompt": "If f(x) = 3x − 4, find f(−2).",
+      "steps": [
+        "Replace x by −2.",
+        "f(−2) = 3(−2) − 4.",
+        "f(−2) = −6 − 4 = −10."
+      ],
+      "answer": "f(−2) = −6 − 4 = −10.",
+      "check": "The input is −2 and the output is −10."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Reversing the order in only one difference.",
+      "correction": "Use the same point order in numerator and denominator."
+    },
+    {
+      "mistake": "Confusing gradient with y-intercept.",
+      "correction": "Gradient is m; the y-intercept is c in y = mx + c."
+    },
+    {
+      "mistake": "Assuming a vertical line has gradient zero.",
+      "correction": "A vertical line has undefined gradient."
+    },
+    {
+      "mistake": "Forgetting to substitute both coordinates to find c.",
+      "correction": "Substitute the complete point (x, y)."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Gradient formula?",
+      "back": "m = (y₂ − y₁)/(x₂ − x₁)."
+    },
+    {
+      "front": "What does c represent in y = mx + c?",
+      "back": "The y-intercept."
+    },
+    {
+      "front": "Gradient of a horizontal line?",
+      "back": "0."
+    },
+    {
+      "front": "Gradient of a vertical line?",
+      "back": "Undefined."
+    },
+    {
+      "front": "What is true about parallel line gradients?",
+      "back": "They are equal, for non-vertical lines."
+    },
+    {
+      "front": "Find c if y = 2x + c passes through (3, 10).",
+      "back": "c = 4."
+    },
+    {
+      "front": "Point-gradient form of a line?",
+      "back": "y − b = m(x − a)."
+    },
+    {
+      "front": "What does f(4) mean?",
+      "back": "The output of function f when the input is 4."
+    },
+    {
+      "front": "How can you identify the y-intercept?",
+      "back": "Set x = 0 in the line equation."
+    },
+    {
+      "front": "How do you check a line equation from a point?",
+      "back": "Substitute the point coordinates into the equation."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "straight-line-relationships-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Find the gradient between (1, 4) and (5, 12).",
+      "expectedAnswer": "2",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "(12−4)/(5−1)=8/4=2.",
+      "hint": "(12−4)/(5−1)=8/4=2."
+    },
+    {
+      "id": "straight-line-relationships-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State the gradient and y-intercept of y = −4x + 7.",
+      "expectedAnswer": "Gradient −4; y-intercept 7",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Compare coefficients with y=mx+c.",
+      "hint": "Compare coefficients with y=mx+c."
+    },
+    {
+      "id": "straight-line-relationships-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Find the equation of a line with gradient 2 through (3, 8).",
+      "expectedAnswer": "y = 2x + 2",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "8 = 2×3 + c, so c=2.",
+      "hint": "8 = 2×3 + c, so c=2."
+    },
+    {
+      "id": "straight-line-relationships-q4-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "A line is parallel to y = 5x − 1. State its gradient.",
+      "expectedAnswer": "5",
+      "markingGuidance": "Award up to 1 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Parallel non-vertical lines have equal gradients.",
+      "hint": "Parallel non-vertical lines have equal gradients."
+    },
+    {
+      "id": "mathematics-straight-line-relationships-extension-q1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Find the equation with gradient 4 through (−1, 2).",
+      "expectedAnswer": "y = 4x + 6",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "y−2=4(x+1), so y=4x+6.",
+      "hint": "y−2=4(x+1), so y=4x+6."
+    },
+    {
+      "id": "mathematics-straight-line-relationships-extension-q2",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "If f(x)=5−2x, find f(3).",
+      "expectedAnswer": "−1",
+      "markingGuidance": "Award up to 1 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "5−2×3=−1.",
+      "hint": "5−2×3=−1."
+    },
+    {
+      "id": "mathematics-straight-line-relationships-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "How is the gradient between two points calculated?",
+      "options": [
+        "Change in y ÷ change in x",
+        "Change in x ÷ change in y",
+        "Add the two y-coordinates",
+        "Multiply the coordinates"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Change in y ÷ change in x",
+      "hint": "Think of rise over run.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "m = (y₂ − y₁)/(x₂ − x₁)."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions and formulae, then solve one question without help. Explain each step and check the result. Revisit any point you could not explain clearly.",
+  "selfCheckReport": {
+    "arithmeticChecked": true,
+    "workedExamplesChecked": true,
+    "practiceAnswerKeysChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionCount": 7,
+    "flashcardCount": 10,
+    "limitations": [
+      "Original learning and practice content, not an official past paper or official marking instruction.",
+      "The topic-level alignment is a draft mapping to the May 2023 National 5 Mathematics specification. A qualified reviewer must verify exact coverage, teaching depth and local course sequencing."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the Schola National 5 curriculum manifest.",
+    "Teaching explanations, worked examples, flashcards and practice questions are original Schola content.",
+    "No official past-paper questions or copyrighted commercial notes are reproduced."
+  ],
+  "curriculumAlignment": {
+    "specification": "National 5 Mathematics course specification, May 2023, version 3.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-mathematics.pdf",
+    "scopeReferences": [
+      "Equation of a straight line from two points or one point and gradient",
+      "Point-gradient form y−b=m(x−a)",
+      "Functional notation f(x)",
+      "Identify gradient and y-intercept from equivalent forms"
+    ],
+    "status": "draft_mapping_for_reviewer",
+    "specificationEdition": "May 2023, version 3.0",
+    "pageReferences": [
+      6
+    ]
+  }
+}

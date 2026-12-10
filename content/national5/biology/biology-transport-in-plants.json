@@ -1,0 +1,228 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Biology",
+  "topicId": "biology-transport-in-plants",
+  "topicTitle": "Transport in plants",
+  "contentId": "n5-biology-transport-in-plants-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Biology course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Identify the main organs and tissues involved in plant transport.",
+    "Describe water and mineral uptake and transport in xylem.",
+    "Explain transpiration and factors affecting its rate.",
+    "Describe sugar transport in phloem."
+  ],
+  "prerequisiteKnowledge": [
+    "Use accurate biological vocabulary.",
+    "Understand that biological processes involve structures, substances and changes.",
+    "Read diagrams, data and question command words carefully."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Xylem",
+      "definition": "Dead, hollow vessels that transport water and minerals through a plant."
+    },
+    {
+      "term": "Phloem",
+      "definition": "Living tissue that transports dissolved sugars around a plant."
+    },
+    {
+      "term": "Transpiration",
+      "definition": "Loss of water vapour from a plant, mainly through stomata in leaves."
+    },
+    {
+      "term": "Stoma",
+      "definition": "A pore in the leaf epidermis controlled by guard cells."
+    },
+    {
+      "term": "Root hair",
+      "definition": "An extension of a root cell that increases surface area for absorption."
+    },
+    {
+      "term": "Potometer",
+      "definition": "Apparatus used to estimate water uptake as an indicator of transpiration rate."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Plant organs and leaf structure",
+      "body": "Roots absorb water and mineral ions, stems support the plant and transport materials, and leaves are the main sites of photosynthesis and gas exchange. A leaf includes upper and lower epidermis, palisade mesophyll, spongy mesophyll, veins containing xylem and phloem, guard cells and stomata."
+    },
+    {
+      "heading": "Water uptake and xylem",
+      "body": "Water enters root hair cells by osmosis. Mineral ions are absorbed by transport processes. Water and dissolved minerals move upwards through dead xylem vessels. Xylem vessels are hollow and form continuous tubes that support water transport."
+    },
+    {
+      "heading": "Transpiration",
+      "body": "Water evaporates from moist mesophyll cell surfaces and diffuses out through stomata as water vapour. This loss of water is transpiration. It helps draw water up through the xylem. Wind speed, temperature, humidity and leaf surface area can affect the rate."
+    },
+    {
+      "heading": "Phloem transport and investigation",
+      "body": "Dissolved sugars are transported up and down the plant in living phloem tissue. A potometer estimates transpiration by measuring water uptake, but it does not measure water loss directly because some absorbed water is used by the plant. Control variables and repeat readings improve reliability."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Predict the effect of increased wind speed on transpiration.",
+      "steps": [
+        "Wind removes humid air near the leaf surface.",
+        "This maintains a steep water-vapour concentration gradient between the leaf and surrounding air.",
+        "Water vapour diffuses out faster, so transpiration rate usually increases."
+      ],
+      "answer": "Water vapour diffuses out faster, so transpiration rate usually increases.",
+      "check": "A potometer can estimate the change by measuring water uptake over time."
+    },
+    {
+      "prompt": "Explain why root hairs help water and mineral uptake.",
+      "steps": [
+        "Root hairs are extensions that increase the surface area of the root.",
+        "A larger surface area allows more contact with soil water and dissolved ions.",
+        "Water enters by osmosis; mineral ions can be absorbed by active transport."
+      ],
+      "answer": "Water enters by osmosis; mineral ions can be absorbed by active transport.",
+      "check": "Link the structure to the increased exchange surface."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Saying xylem transports sugar.",
+      "correction": "Xylem transports water and mineral ions; phloem transports dissolved sugars."
+    },
+    {
+      "mistake": "Saying a potometer measures transpiration directly.",
+      "correction": "A potometer measures water uptake as an estimate of transpiration."
+    },
+    {
+      "mistake": "Saying high humidity increases transpiration.",
+      "correction": "High humidity reduces the water-vapour gradient and usually lowers transpiration."
+    },
+    {
+      "mistake": "Confusing stomata and guard cells.",
+      "correction": "Stomata are pores; guard cells control their opening and closing."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Which tissue transports water upwards?",
+      "back": "Xylem."
+    },
+    {
+      "front": "Which tissue transports sugars?",
+      "back": "Phloem."
+    },
+    {
+      "front": "What is transpiration?",
+      "back": "Loss of water vapour from a plant, mainly through leaf stomata."
+    },
+    {
+      "front": "What do guard cells control?",
+      "back": "Opening and closing of stomata."
+    },
+    {
+      "front": "What does a potometer estimate?",
+      "back": "Transpiration rate using water uptake."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "biology-transport-in-plants-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State two functions of roots.",
+      "expectedAnswer": "Anchor the plant and absorb water/mineral ions.",
+      "hint": "Any two valid root functions.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Any two valid root functions."
+    },
+    {
+      "id": "biology-transport-in-plants-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain how water moves from soil into a root hair cell.",
+      "expectedAnswer": "Water moves by osmosis through a selectively permeable membrane down a water concentration gradient.",
+      "hint": "Include water, membrane and gradient.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Include water, membrane and gradient."
+    },
+    {
+      "id": "biology-transport-in-plants-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why high humidity usually reduces transpiration.",
+      "expectedAnswer": "The water-vapour concentration gradient between leaf air spaces and outside air is smaller, so diffusion out is slower.",
+      "hint": "Link humidity to gradient and diffusion rate.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Link humidity to gradient and diffusion rate."
+    },
+    {
+      "id": "biology-transport-in-plants-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Why is a potometer only an estimate of transpiration?",
+      "expectedAnswer": "Some absorbed water is used in photosynthesis/growth or retained, so uptake is not exactly equal to water loss.",
+      "hint": "Mention water use or retention by the plant.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Mention water use or retention by the plant."
+    },
+    {
+      "id": "biology-transport-in-plants-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which plant tissue transports dissolved sugars?",
+      "options": [
+        "Phloem",
+        "Xylem",
+        "Epidermis",
+        "Palisade mesophyll"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Phloem",
+      "hint": "It is living transport tissue.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Phloem transports dissolved sugars."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key terms and process sequence, then answer one question without help. Explain the biological reason for each step and check your answer against the evidence.",
+  "curriculumAlignment": {
+    "specification": "National 5 Biology, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/foi-26-27-178-2026-06-n5-course-spec-biology.pdf",
+    "pageReferences": [
+      8
+    ],
+    "scopeReferences": [
+      "Cell biology",
+      "Biology: multicellular organisms",
+      "Biology: life on Earth",
+      "Apparatus and techniques where relevant"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed scope, apparatus/technique coverage and depth require review against the current specification and course support notes."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Biology, June 2026 version 5.0."
+  ],
+  "apparatusAndTechniques": [
+    "Potometer: estimate transpiration rate by measuring water uptake over time; control environmental conditions."
+  ]
+}

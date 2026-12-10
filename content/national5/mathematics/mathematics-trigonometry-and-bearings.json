@@ -1,0 +1,380 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Mathematics",
+  "topicId": "mathematics-trigonometry-and-bearings",
+  "topicTitle": "Trigonometry and bearings",
+  "contentId": "n5-maths-trigonometry-and-bearings-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content mapped provisionally to the National 5 Mathematics course specification, May 2023 version 3.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Identify opposite, adjacent and hypotenuse relative to an angle.",
+    "Use sine, cosine and tangent in right-angled triangles.",
+    "Find unknown angles or sides using inverse trigonometric functions.",
+    "Interpret three-figure bearings and draw a suitable diagram."
+  ],
+  "prerequisiteKnowledge": [
+    "Confident use of arithmetic and positive/negative numbers.",
+    "Read the question carefully and record units where relevant.",
+    "Show working clearly and check answers using an alternative method where possible."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Opposite",
+      "definition": "The side directly across from the chosen angle."
+    },
+    {
+      "term": "Adjacent",
+      "definition": "The side next to the chosen angle that is not the hypotenuse."
+    },
+    {
+      "term": "Hypotenuse",
+      "definition": "The longest side, opposite the right angle."
+    },
+    {
+      "term": "Bearing",
+      "definition": "A direction measured clockwise from north and written using three figures."
+    },
+    {
+      "term": "Inverse trigonometry",
+      "definition": "A calculator operation used to find an angle from a trigonometric ratio."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "SOH CAH TOA",
+      "body": "In a right-angled triangle: sin θ = opposite/hypotenuse; cos θ = adjacent/hypotenuse; tan θ = opposite/adjacent. Choose the ratio containing the known side and the unknown side. Label the sides relative to the angle θ, not relative to the page."
+    },
+    {
+      "heading": "Finding a side",
+      "body": "Rearrange the selected ratio before substituting. For example, if sin θ = opposite/hypotenuse, then opposite = hypotenuse × sin θ. Check calculator mode is degrees when angles are in degrees."
+    },
+    {
+      "heading": "Finding an angle",
+      "body": "Use inverse functions: θ = sin⁻¹(ratio), cos⁻¹(ratio) or tan⁻¹(ratio). The ratio must be between the allowed values for that function. Check the result is a sensible acute angle for the right-triangle diagram."
+    },
+    {
+      "heading": "Bearings",
+      "body": "A bearing is measured clockwise from north and written with three digits, for example 045° or 270°. Draw north lines at the starting point and destination, then mark the clockwise angle. Do not measure from east or from the horizontal."
+    },
+    {
+      "heading": "Sine rule and cosine rule",
+      "body": "For a triangle with sides a, b, c opposite angles A, B, C, the sine rule is a/sin A = b/sin B = c/sin C. The cosine rule is c² = a² + b² − 2ab cos C, with equivalent rearrangements for other sides or angles. Use the sine rule when a known opposite side-angle pair is available; use the cosine rule when two sides and the included angle, or all three sides, are known."
+    },
+    {
+      "heading": "Area of a triangle using trigonometry",
+      "body": "If two sides a and b and their included angle C are known, area = 1/2 ab sin C. The angle must be between the two given sides. The result is in square units."
+    },
+    {
+      "heading": "Trigonometric graphs and transformations",
+      "body": "The basic graphs y = sin x and y = cos x repeat every 360° and range from −1 to 1. The graph y = a sin x has amplitude |a|. A vertical translation y = a sin x + d moves the midline to y = d. A multiple angle such as sin(2x) changes the period to 180°. A phase shift changes the horizontal position of the graph; read its direction carefully from the bracket. More generally, y = a sin(kx) + d has amplitude |a|, period 360°/|k| and midline y = d. A form such as y = a sin(k(x − h)) + d shifts the graph horizontally by h degrees to the right when h is positive."
+    },
+    {
+      "heading": "Related angles, identities and equations",
+      "body": "For angles in degrees, use symmetry and related angles to find sine, cosine and tangent values from 0° to 360°. The identities sin²x + cos²x = 1 and tan x = sin x/cos x (where cos x ≠ 0) connect the ratios. When solving a basic trigonometric equation over a stated interval, find every angle in the interval, not only the calculator’s principal value."
+    },
+    {
+      "heading": "Bearings with trigonometry",
+      "body": "Bearings are measured clockwise from north and written with three digits. Draw a north line at each relevant point and form a triangle from the route. Use sine or cosine rules, right-triangle trigonometry or Pythagoras as appropriate to calculate distance or direction. Mark the bearing angle at the correct location."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "A right triangle has hypotenuse 10 cm and angle 30°. Find the opposite side.",
+      "steps": [
+        "Use sine because opposite and hypotenuse are involved.",
+        "sin 30° = opposite/10.",
+        "Opposite = 10 × sin 30° = 10 × 0.5 = 5 cm."
+      ],
+      "answer": "Opposite = 10 × sin 30° = 10 × 0.5 = 5 cm.",
+      "check": "The opposite side is shorter than the hypotenuse, as expected."
+    },
+    {
+      "prompt": "A right triangle has opposite 6 m and adjacent 8 m. Find θ.",
+      "steps": [
+        "Use tan θ = opposite/adjacent.",
+        "tan θ = 6/8 = 0.75.",
+        "θ = tan⁻¹(0.75) ≈ 36.9°."
+      ],
+      "answer": "θ = tan⁻¹(0.75) ≈ 36.9°.",
+      "check": "Check the calculator is in degree mode."
+    },
+    {
+      "prompt": "A ship travels on a bearing of 065°. Describe the direction.",
+      "steps": [
+        "Start at north at the ship’s position.",
+        "Measure 65° clockwise from north.",
+        "The direction is 065°, between north-east and east."
+      ],
+      "answer": "The direction is 065°, between north-east and east.",
+      "check": "Write the bearing with three digits, including the leading zero."
+    },
+    {
+      "prompt": "In a triangle, a = 8 cm, A = 30° and B = 45°. Find b using the sine rule.",
+      "steps": [
+        "Use a/sin A = b/sin B.",
+        "b = 8 × sin 45° ÷ sin 30°.",
+        "b ≈ 8 × 0.7071 ÷ 0.5 ≈ 11.3 cm."
+      ],
+      "answer": "b ≈ 8 × 0.7071 ÷ 0.5 ≈ 11.3 cm.",
+      "check": "The side opposite the larger angle 45° is longer than the side opposite 30°."
+    },
+    {
+      "prompt": "Find the area of a triangle with sides 7 cm and 10 cm and included angle 30°.",
+      "steps": [
+        "Use area = 1/2 ab sin C.",
+        "Area = 1/2 × 7 × 10 × sin 30°.",
+        "Area = 35 × 0.5 = 17.5 cm²."
+      ],
+      "answer": "Area = 35 × 0.5 = 17.5 cm².",
+      "check": "The included angle is the angle between the two given sides."
+    },
+    {
+      "prompt": "Find the third side c when a=5 cm, b=7 cm and included angle C=60°.",
+      "steps": [
+        "Use c² = a² + b² − 2ab cos C.",
+        "c² = 25 + 49 − 70 × 0.5 = 39.",
+        "c = √39 ≈ 6.24 cm."
+      ],
+      "answer": "c = √39 ≈ 6.24 cm.",
+      "check": "The cosine rule gives a side opposite the included angle."
+    },
+    {
+      "prompt": "Solve sin x = 0.5 for 0° ≤ x ≤ 360°.",
+      "steps": [
+        "The reference angle is sin⁻¹(0.5) = 30°.",
+        "Sine is positive in quadrants I and II.",
+        "Solutions are x = 30° and x = 150°."
+      ],
+      "answer": "Solutions are x = 30° and x = 150°.",
+      "check": "Check both angles on the sine graph or unit circle."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Choosing opposite and adjacent without identifying the reference angle.",
+      "correction": "Mark the angle first, then label the sides."
+    },
+    {
+      "mistake": "Using tan when the hypotenuse is involved.",
+      "correction": "Use SOH CAH TOA to select the ratio."
+    },
+    {
+      "mistake": "Using sin instead of sin⁻¹ to find an angle.",
+      "correction": "Use the inverse trigonometric function for an unknown angle."
+    },
+    {
+      "mistake": "Measuring a bearing anticlockwise or from east.",
+      "correction": "Bearings are clockwise from north and use three figures."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "SOH?",
+      "back": "sin θ = opposite ÷ hypotenuse."
+    },
+    {
+      "front": "CAH?",
+      "back": "cos θ = adjacent ÷ hypotenuse."
+    },
+    {
+      "front": "TOA?",
+      "back": "tan θ = opposite ÷ adjacent."
+    },
+    {
+      "front": "How do you find an angle from a ratio?",
+      "back": "Use the matching inverse trig function."
+    },
+    {
+      "front": "From which direction are bearings measured?",
+      "back": "Clockwise from north."
+    },
+    {
+      "front": "How is a bearing written?",
+      "back": "Using three figures, e.g. 045°."
+    },
+    {
+      "front": "Sine rule?",
+      "back": "a/sin A = b/sin B = c/sin C."
+    },
+    {
+      "front": "Cosine rule for side c?",
+      "back": "c² = a² + b² − 2ab cos C."
+    },
+    {
+      "front": "Area of triangle using two sides and included angle?",
+      "back": "Area = ½ab sin C."
+    },
+    {
+      "front": "Period of sin x in degrees?",
+      "back": "360°."
+    },
+    {
+      "front": "Amplitude of y = 4 sin x?",
+      "back": "4."
+    },
+    {
+      "front": "What identity links sine and cosine?",
+      "back": "sin²x + cos²x = 1."
+    },
+    {
+      "front": "How many solutions should a trig equation give?",
+      "back": "Every solution in the stated interval."
+    },
+    {
+      "front": "What direction are bearings measured?",
+      "back": "Clockwise from north."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "trigonometry-and-bearings-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Hypotenuse 12 cm, angle 30°. Find the opposite side.",
+      "expectedAnswer": "6 cm",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Opposite=12×sin30°=6.",
+      "hint": "Opposite=12×sin30°=6."
+    },
+    {
+      "id": "trigonometry-and-bearings-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Adjacent 5 m and hypotenuse 13 m. Find θ.",
+      "expectedAnswer": "≈67.4°",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "cosθ=5/13; θ=cos⁻¹(5/13).",
+      "hint": "cosθ=5/13; θ=cos⁻¹(5/13)."
+    },
+    {
+      "id": "trigonometry-and-bearings-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Opposite 9 cm, adjacent 12 cm. Find θ.",
+      "expectedAnswer": "≈36.9°",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "tanθ=9/12=0.75; inverse tan.",
+      "hint": "tanθ=9/12=0.75; inverse tan."
+    },
+    {
+      "id": "trigonometry-and-bearings-q4-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "A bearing is 208°. From which direction is it measured?",
+      "expectedAnswer": "Clockwise from north",
+      "markingGuidance": "Award up to 1 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "A bearing always starts at north and turns clockwise.",
+      "hint": "A bearing always starts at north and turns clockwise."
+    },
+    {
+      "id": "mathematics-trigonometry-and-bearings-extension-q1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Use the sine rule: a=10 cm, A=30°, B=90°. Find b.",
+      "expectedAnswer": "20 cm",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "b=10×sin90°/sin30°=10/0.5=20.",
+      "hint": "b=10×sin90°/sin30°=10/0.5=20."
+    },
+    {
+      "id": "mathematics-trigonometry-and-bearings-extension-q2",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Find c using cosine rule where a=6, b=8 and C=90°.",
+      "expectedAnswer": "10",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "c²=36+64−0, so c=10.",
+      "hint": "c²=36+64−0, so c=10."
+    },
+    {
+      "id": "mathematics-trigonometry-and-bearings-extension-q3",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Find triangle area where a=8 cm, b=5 cm and included angle 30°.",
+      "expectedAnswer": "10 cm²",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "½×8×5×sin30°=20×0.5=10.",
+      "hint": "½×8×5×sin30°=20×0.5=10."
+    },
+    {
+      "id": "mathematics-trigonometry-and-bearings-extension-q4",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "State the period of y = sin(2x) in degrees.",
+      "expectedAnswer": "180°",
+      "markingGuidance": "Award up to 1 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Period = 360°/2.",
+      "hint": "Period = 360°/2."
+    },
+    {
+      "id": "mathematics-trigonometry-and-bearings-extension-q5",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Solve cos x = 0 for 0° ≤ x ≤ 360°.",
+      "expectedAnswer": "90° and 270°",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Cosine is zero at the top and bottom of the unit circle.",
+      "hint": "Cosine is zero at the top and bottom of the unit circle."
+    },
+    {
+      "id": "mathematics-trigonometry-and-bearings-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which rule can be used when two sides and their included angle are known in a non-right triangle?",
+      "options": [
+        "Cosine rule",
+        "Sine rule only",
+        "Pythagoras only",
+        "Tangent ratio"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Cosine rule",
+      "hint": "Use the rule containing both sides and the included angle.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "c² = a² + b² − 2ab cos C."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions and formulae, then solve one question without help. Explain each step and check the result. Revisit any point you could not explain clearly.",
+  "selfCheckReport": {
+    "arithmeticChecked": true,
+    "workedExamplesChecked": true,
+    "practiceAnswerKeysChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionCount": 10,
+    "flashcardCount": 14,
+    "limitations": [
+      "Original learning and practice content, not an official past paper or official marking instruction.",
+      "The topic-level alignment is a draft mapping to the May 2023 National 5 Mathematics specification. A qualified reviewer must verify exact coverage, teaching depth and local course sequencing."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the Schola National 5 curriculum manifest.",
+    "Teaching explanations, worked examples, flashcards and practice questions are original Schola content.",
+    "No official past-paper questions or copyrighted commercial notes are reproduced."
+  ],
+  "curriculumAlignment": {
+    "specification": "National 5 Mathematics course specification, May 2023, version 3.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-mathematics.pdf",
+    "scopeReferences": [
+      "Basic trigonometric graphs, amplitude, vertical translation, multiple angle and phase angle",
+      "Sine, cosine and tangent for 0° to 360°, period, related angles and equations",
+      "Identities sin²x+cos²x=1 and tan x=sin x/cos x",
+      "Triangle area formula ½ab sin C",
+      "Sine and cosine rules",
+      "Bearings using trigonometry"
+    ],
+    "status": "draft_mapping_for_reviewer",
+    "specificationEdition": "May 2023, version 3.0",
+    "pageReferences": [
+      8
+    ]
+  }
+}

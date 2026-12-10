@@ -1,0 +1,220 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Computing Science",
+  "topicId": "computing-science-data-types-and-structures",
+  "topicTitle": "Data types and structures",
+  "contentId": "n5-computing-science-data-types-and-structures-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to the National 5 Computing Science course specification, May 2023 version 3.0, and January 2026 course-support mapping version 4. Qualified Computing Science teacher review remains required."
+  },
+  "learningObjectives": [
+    "Choose appropriate character, string, integer, real and Boolean data types.",
+    "Describe and use one-dimensional arrays.",
+    "Distinguish a single variable from an array.",
+    "Select suitable data types and structures for a problem."
+  ],
+  "prerequisiteKnowledge": [
+    "Use precise computing terminology.",
+    "Trace program statements in execution order.",
+    "Follow safe and responsible computing practices."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Integer",
+      "definition": "A whole number without a fractional part."
+    },
+    {
+      "term": "Real",
+      "definition": "A numeric value that can include a fractional part."
+    },
+    {
+      "term": "String",
+      "definition": "A sequence of characters."
+    },
+    {
+      "term": "Character",
+      "definition": "A single text symbol."
+    },
+    {
+      "term": "Boolean",
+      "definition": "A data type with two values, True or False."
+    },
+    {
+      "term": "1D array",
+      "definition": "A fixed sequence of elements of the same data type, accessed by index."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Choosing data types",
+      "body": "Use integer for whole-number values such as a count, real for measurements or values with decimals, string for text, character for one symbol and Boolean for a true/false condition. Choosing an appropriate type helps prevent invalid operations and makes the program clearer."
+    },
+    {
+      "heading": "Variables and assignment",
+      "body": "A variable stores a value that can change while a program runs. Assignment places a value into a variable. Identifiers should be meaningful and follow the naming rules of the language. The value and data type should match the purpose of the variable."
+    },
+    {
+      "heading": "One-dimensional arrays",
+      "body": "A 1D array stores multiple values of the same data type under one identifier. Each element is accessed using an index. The valid index range depends on the language; in Python, list indexes start at zero. Array traversal uses a loop to process each element."
+    },
+    {
+      "heading": "Selecting a structure",
+      "body": "Use a single variable for one value and a 1D array for a collection of related values. An array is useful when the program must store, search, update or calculate across several similar items, such as a list of test scores."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Choose data types for a pupil record: name, age, average score and permission flag.",
+      "steps": [
+        "Name contains several characters, so use a string.",
+        "Age is a whole number, so use an integer.",
+        "Average score may contain decimals, so use a real.",
+        "Permission is yes/no, so use a Boolean."
+      ],
+      "answer": "Permission is yes/no, so use a Boolean.",
+      "check": "String, integer, real and Boolean respectively."
+    },
+    {
+      "prompt": "Access the third item in a Python list called scores.",
+      "steps": [
+        "Python list indexes start at zero.",
+        "The first item is scores[0].",
+        "The third item is scores[2]."
+      ],
+      "answer": "The third item is scores[2].",
+      "check": "Use index 2 for the third element."
+    }
+  ],
+  "codeExamples": [],
+  "commonMistakes": [
+    {
+      "mistake": "Using a string for a numeric calculation.",
+      "correction": "Use integer or real for numeric values."
+    },
+    {
+      "mistake": "Using a real for a true/false flag.",
+      "correction": "Use Boolean for a condition with two logical states."
+    },
+    {
+      "mistake": "Forgetting that Python indexes start at zero.",
+      "correction": "The third element is at index 2."
+    },
+    {
+      "mistake": "Using separate variables for many similar values.",
+      "correction": "A 1D array stores a collection under one identifier."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Which type stores True or False?",
+      "back": "Boolean."
+    },
+    {
+      "front": "Which type stores a decimal number?",
+      "back": "Real."
+    },
+    {
+      "front": "Which type stores a sequence of characters?",
+      "back": "String."
+    },
+    {
+      "front": "What is a 1D array?",
+      "back": "A sequence of same-type elements accessed by index."
+    },
+    {
+      "front": "What is the Python index of the first list item?",
+      "back": "0."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "computing-science-data-types-and-structures-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Choose a suitable data type for a temperature that may be 18.5°C.",
+      "expectedAnswer": "Real",
+      "hint": "A real can store a fractional value.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "A real can store a fractional value."
+    },
+    {
+      "id": "computing-science-data-types-and-structures-q2-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "In Python, what is the index of the fifth item in a list?",
+      "expectedAnswer": "4",
+      "hint": "Indexes start at zero.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Indexes start at zero."
+    },
+    {
+      "id": "computing-science-data-types-and-structures-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain one advantage of using a 1D array for test scores.",
+      "expectedAnswer": "It stores multiple related values under one identifier and allows traversal/searching with a loop.",
+      "hint": "Mention collection storage and a practical benefit.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Mention collection storage and a practical benefit."
+    },
+    {
+      "id": "computing-science-data-types-and-structures-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which data type is most suitable for a yes/no value?",
+      "options": [
+        "Boolean",
+        "Real",
+        "String",
+        "Integer"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Boolean",
+      "hint": "It has two logical values.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Boolean represents True or False."
+    }
+  ],
+  "revisionPrompt": "Practise by tracing an algorithm, explaining a design choice or writing a short code/query fragment. Check syntax, data types, test cases, expected output and the requirements of the problem.",
+  "curriculumAlignment": {
+    "specification": "National 5 Computing Science Course Specification, May 2023 version 3.0; course support mapping January 2026 version 4",
+    "specificationEdition": "May 2023 version 3.0; support mapping January 2026 version 4",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/56919.html",
+    "pageReferences": [
+      5,
+      6
+    ],
+    "scopeReferences": [
+      "Software design and development",
+      "Computer systems",
+      "Database design and development",
+      "Web design and development"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 4,
+    "flashcardCount": 5,
+    "codeExampleCount": 0,
+    "limitations": [
+      "Original Schola learning and practice content, not official past-paper questions or marking instructions.",
+      "Code examples are instructional snippets and have not been executed as a complete production application.",
+      "Topic-level mapping is provisional and requires teacher review against the current specification and support mapping."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, code snippets, flashcards and questions authored for Schola.",
+    "Specification source: National 5 Computing Science Course Specification, May 2023 version 3.0; course-support mapping January 2026 version 4."
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Computing Science",
+  "topicId": "computing-science-html-css-and-javascript",
+  "topicTitle": "HTML, CSS and JavaScript",
+  "contentId": "n5-computing-science-html-css-and-javascript-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to the National 5 Computing Science course specification, May 2023 version 3.0, and January 2026 course-support mapping version 4. Qualified Computing Science teacher review remains required."
+  },
+  "learningObjectives": [
+    "Create basic HTML page structure and common elements.",
+    "Apply internal or external CSS using selectors, classes and IDs.",
+    "Use JavaScript mouse events to respond to user actions.",
+    "Use relative and absolute hyperlinks appropriately."
+  ],
+  "prerequisiteKnowledge": [
+    "Use precise computing terminology.",
+    "Trace program statements in execution order.",
+    "Follow safe and responsible computing practices."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "HTML",
+      "definition": "Markup language used to structure web content."
+    },
+    {
+      "term": "CSS",
+      "definition": "Style sheet language controlling the presentation of web pages."
+    },
+    {
+      "term": "Selector",
+      "definition": "A CSS pattern identifying which HTML elements receive styles."
+    },
+    {
+      "term": "Class",
+      "definition": "An HTML attribute used to group elements for styling or scripting."
+    },
+    {
+      "term": "ID",
+      "definition": "An HTML attribute intended to uniquely identify an element on a page."
+    },
+    {
+      "term": "Event",
+      "definition": "An action such as a mouse entering or leaving an element."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "HTML structure",
+      "body": "A basic HTML document includes html, head, title and body elements. The body contains visible content such as headings, paragraphs, div elements, links, images, audio, video and ordered or unordered lists. Use appropriate elements and descriptive alternative text for meaningful images."
+    },
+    {
+      "heading": "Hyperlinks and addressing",
+      "body": "An anchor element creates a hyperlink. Relative addressing links to a resource using a path relative to the current page; absolute addressing gives the full URL. Internal links move within a site; external links open resources on another site. Check that links point to the intended resource."
+    },
+    {
+      "heading": "CSS styling",
+      "body": "CSS can be internal in a style element or external in a linked stylesheet. Selectors target elements, classes use a dot and IDs use a hash. Properties can set font family, size, text colour, alignment and background colour. Consistent styles improve readability and visual coherence."
+    },
+    {
+      "heading": "JavaScript mouse events",
+      "body": "JavaScript can respond to mouse events such as onmouseover and onmouseout. An event handler runs code when the event occurs. Keep behaviour separate from presentation where practical, use meaningful identifiers and test that the event works with the intended element."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Create a basic HTML heading and paragraph.",
+      "steps": [
+        "Use the body element for visible content.",
+        "Add an h1 element for the main heading.",
+        "Add a p element for the paragraph."
+      ],
+      "answer": "Add a p element for the paragraph.",
+      "check": "<h1>Club News</h1>\n<p>Welcome to the club website.</p>"
+    },
+    {
+      "prompt": "Write CSS to centre text and set its colour.",
+      "steps": [
+        "Select the required element or class.",
+        "Set text-align to center.",
+        "Set color to a valid CSS colour."
+      ],
+      "answer": "Set color to a valid CSS colour.",
+      "check": " .notice { text-align: center; color: navy; }"
+    },
+    {
+      "prompt": "Describe a mouse-over interaction.",
+      "steps": [
+        "The pointer moves over an element.",
+        "The onmouseover event occurs.",
+        "The associated JavaScript handler runs and can update the page."
+      ],
+      "answer": "The associated JavaScript handler runs and can update the page.",
+      "check": "The event handler responds to the user moving the pointer over the element."
+    }
+  ],
+  "codeExamples": [
+    {
+      "title": "HTML content structure",
+      "language": "html",
+      "code": "<h1>Schola Computing</h1>\n<p>Practise your coding skills.</p>\n<a href=\"topics.html\">Open topics</a>",
+      "explanation": "The heading, paragraph and anchor create visible content and a relative link."
+    },
+    {
+      "title": "CSS class selector",
+      "language": "css",
+      "code": ".notice {\n  color: navy;\n  font-size: 18px;\n  text-align: center;\n  background-color: #eef2ff;\n}",
+      "explanation": "The class selector applies text and background styling to every element with class=\"notice\"."
+    },
+    {
+      "title": "JavaScript mouse event",
+      "language": "javascript",
+      "code": "function showMessage() {\n  document.getElementById(\"status\").textContent = \"Welcome\";\n}\n// Connect showMessage to an onmouseover event.",
+      "explanation": "The function updates the text of an element. The event handler must be connected to the intended element."
+    },
+    {
+      "title": "JavaScript mouseover and mouseout events",
+      "language": "javascript",
+      "code": "const status = document.getElementById(\"status\");\nstatus.onmouseover = function () {\n  status.textContent = \"Welcome\";\n};\nstatus.onmouseout = function () {\n  status.textContent = \"Move the pointer here\";\n};",
+      "explanation": "The first handler runs when the pointer moves over the element; the second runs when the pointer moves away. The element must exist and have the id status."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Forgetting closing HTML tags where required.",
+      "correction": "Check element structure and nesting."
+    },
+    {
+      "mistake": "Using # for a class selector.",
+      "correction": "Use a dot for a class and # for an ID."
+    },
+    {
+      "mistake": "Using a relative link as if it were a full external URL.",
+      "correction": "Choose relative or absolute addressing based on the target."
+    },
+    {
+      "mistake": "Assuming JavaScript runs without an event handler.",
+      "correction": "Connect the function to the intended event and test it."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What does HTML define?",
+      "back": "The structure and content of a web page."
+    },
+    {
+      "front": "What does CSS control?",
+      "back": "Presentation and styling."
+    },
+    {
+      "front": "How is a class selected in CSS?",
+      "back": "With a dot, such as .notice."
+    },
+    {
+      "front": "How is an ID selected in CSS?",
+      "back": "With a hash, such as #header."
+    },
+    {
+      "front": "Name two JavaScript mouse events in the course.",
+      "back": "onmouseover and onmouseout."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "computing-science-html-css-and-javascript-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Write an HTML element for a paragraph containing “Hello”.",
+      "expectedAnswer": "<p>Hello</p>",
+      "hint": "Use opening and closing paragraph tags.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Use opening and closing paragraph tags."
+    },
+    {
+      "id": "computing-science-html-css-and-javascript-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "What is the difference between a class and an ID selector?",
+      "expectedAnswer": "A class uses a dot and can apply to multiple elements; an ID uses a hash and should uniquely identify one element.",
+      "hint": "Describe selector symbols and intended use.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Describe selector symbols and intended use."
+    },
+    {
+      "id": "computing-science-html-css-and-javascript-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "What happens when onmouseover is triggered?",
+      "expectedAnswer": "The event handler associated with the element runs when the pointer moves over it.",
+      "hint": "Mention pointer entering and handler execution.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Mention pointer entering and handler execution."
+    },
+    {
+      "id": "computing-science-html-css-and-javascript-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which CSS selector targets an element with class=\"notice\"?",
+      "options": [
+        ".notice",
+        "#notice",
+        "notice()",
+        "*notice"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": ".notice",
+      "hint": "A class selector begins with a dot.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "A CSS class selector uses a dot followed by the class name."
+    }
+  ],
+  "revisionPrompt": "Practise by tracing an algorithm, explaining a design choice or writing a short code/query fragment. Check syntax, data types, test cases, expected output and the requirements of the problem.",
+  "curriculumAlignment": {
+    "specification": "National 5 Computing Science Course Specification, May 2023 version 3.0; course support mapping January 2026 version 4",
+    "specificationEdition": "May 2023 version 3.0; support mapping January 2026 version 4",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/56919.html",
+    "pageReferences": [
+      13,
+      14
+    ],
+    "scopeReferences": [
+      "Software design and development",
+      "Computer systems",
+      "Database design and development",
+      "Web design and development"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 4,
+    "flashcardCount": 5,
+    "codeExampleCount": 3,
+    "limitations": [
+      "Original Schola learning and practice content, not official past-paper questions or marking instructions.",
+      "Code examples are instructional snippets and have not been executed as a complete production application.",
+      "Topic-level mapping is provisional and requires teacher review against the current specification and support mapping."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, code snippets, flashcards and questions authored for Schola.",
+    "Specification source: National 5 Computing Science Course Specification, May 2023 version 3.0; course-support mapping January 2026 version 4."
+  ]
+}

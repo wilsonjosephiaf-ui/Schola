@@ -1,0 +1,309 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Mathematics",
+  "topicId": "mathematics-angles-and-shape-properties",
+  "topicTitle": "Angles and shape properties",
+  "contentId": "n5-maths-angles-and-shape-properties-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content mapped provisionally to the National 5 Mathematics course specification, May 2023 version 3.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Use angle facts on a straight line and around a point.",
+    "Apply angle properties in triangles and quadrilaterals.",
+    "Calculate interior and exterior angles of polygons.",
+    "Use parallel-line angle relationships."
+  ],
+  "prerequisiteKnowledge": [
+    "Confident use of arithmetic and positive/negative numbers.",
+    "Read the question carefully and record units where relevant.",
+    "Show working clearly and check answers using an alternative method where possible."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Supplementary angles",
+      "definition": "Angles that add to 180°."
+    },
+    {
+      "term": "Vertically opposite angles",
+      "definition": "Opposite angles formed by intersecting straight lines; they are equal."
+    },
+    {
+      "term": "Interior angle",
+      "definition": "An angle inside a polygon."
+    },
+    {
+      "term": "Exterior angle",
+      "definition": "An angle formed by extending a side of a polygon."
+    },
+    {
+      "term": "Regular polygon",
+      "definition": "A polygon with all sides and all interior angles equal."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Basic angle facts",
+      "body": "Angles on a straight line add to 180°. Angles around a point add to 360°. Vertically opposite angles are equal. Write the known angles into the diagram and use one fact at a time."
+    },
+    {
+      "heading": "Triangles and quadrilaterals",
+      "body": "The interior angles of a triangle add to 180°. The interior angles of a quadrilateral add to 360°. An isosceles triangle has two equal base angles; an equilateral triangle has three 60° angles."
+    },
+    {
+      "heading": "Polygons",
+      "body": "For an n-sided polygon, the sum of interior angles is (n − 2) × 180°. For a regular polygon, each interior angle is [(n − 2) × 180°] ÷ n. The exterior angles, one at each vertex, add to 360°."
+    },
+    {
+      "heading": "Parallel lines",
+      "body": "When a transversal crosses parallel lines, corresponding angles are equal, alternate angles are equal, and co-interior angles add to 180°. State the relationship used when giving a reason in a geometry solution."
+    },
+    {
+      "heading": "Circle centre, chord and perpendicular bisector",
+      "body": "The perpendicular bisector of a chord passes through the centre of the circle. A perpendicular line from the centre to a chord bisects the chord. Conversely, the line from the centre to the midpoint of a chord meets the chord at 90°. Use the right-angled triangle formed by the radius, half-chord and perpendicular distance when a length is required."
+    },
+    {
+      "heading": "Similarity and scale factors",
+      "body": "Similar shapes have equal corresponding angles and proportional corresponding sides. If the length scale factor is k, the area scale factor is k² and the volume scale factor is k³. Identify corresponding sides before calculating; a scale factor less than 1 represents an enlargement reduction."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Find the third angle of a triangle with angles 48° and 67°.",
+      "steps": [
+        "Triangle angles sum to 180°.",
+        "Third angle = 180° − 48° − 67°.",
+        "Third angle = 65°."
+      ],
+      "answer": "Third angle = 65°.",
+      "check": "Check: 48 + 67 + 65 = 180°."
+    },
+    {
+      "prompt": "Find each interior angle of a regular hexagon.",
+      "steps": [
+        "A hexagon has n = 6 sides.",
+        "Interior angle sum = (6 − 2) × 180° = 720°.",
+        "Each angle = 720° ÷ 6 = 120°."
+      ],
+      "answer": "Each angle = 720° ÷ 6 = 120°.",
+      "check": "A regular hexagon has six equal interior angles."
+    },
+    {
+      "prompt": "Two co-interior angles are (3x + 10)° and (2x + 20)°. Find x.",
+      "steps": [
+        "Co-interior angles on parallel lines add to 180°.",
+        "3x + 10 + 2x + 20 = 180.",
+        "5x = 150, so x = 30."
+      ],
+      "answer": "5x = 150, so x = 30.",
+      "check": "Angles are 100° and 80°, which sum to 180°."
+    },
+    {
+      "prompt": "A circle has radius 13 cm. The perpendicular distance from its centre to a chord is 5 cm. Find the chord length.",
+      "steps": [
+        "The perpendicular from the centre bisects the chord.",
+        "Use Pythagoras on the right triangle: half-chord² = 13² − 5² = 169 − 25 = 144.",
+        "Half-chord = 12 cm, so the full chord is 24 cm."
+      ],
+      "answer": "Half-chord = 12 cm, so the full chord is 24 cm.",
+      "check": "The full chord is twice the half-chord."
+    },
+    {
+      "prompt": "Two similar shapes have corresponding lengths 4 cm and 10 cm. Find the area scale factor from the smaller to the larger.",
+      "steps": [
+        "Length scale factor = 10 ÷ 4 = 2.5.",
+        "Area scale factor = 2.5².",
+        "Area scale factor = 6.25."
+      ],
+      "answer": "Area scale factor = 6.25.",
+      "check": "Area scales by the square of the length scale factor."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Using 360° for a triangle.",
+      "correction": "Triangle interior angles add to 180°."
+    },
+    {
+      "mistake": "Confusing interior angle sum with each regular angle.",
+      "correction": "Divide the total by the number of sides for a regular polygon."
+    },
+    {
+      "mistake": "Calling co-interior angles equal.",
+      "correction": "Co-interior angles add to 180°."
+    },
+    {
+      "mistake": "Giving an angle answer without a reason in a proof question.",
+      "correction": "Name the angle property used at each step."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Angles on a straight line?",
+      "back": "180°."
+    },
+    {
+      "front": "Angles around a point?",
+      "back": "360°."
+    },
+    {
+      "front": "Vertically opposite angles?",
+      "back": "They are equal."
+    },
+    {
+      "front": "Interior angle sum of a triangle?",
+      "back": "180°."
+    },
+    {
+      "front": "Interior angle sum of an n-sided polygon?",
+      "back": "(n − 2) × 180°."
+    },
+    {
+      "front": "Co-interior angles on parallel lines?",
+      "back": "They add to 180°."
+    },
+    {
+      "front": "What passes through the centre and bisects a chord at 90°?",
+      "back": "The perpendicular bisector of the chord."
+    },
+    {
+      "front": "What is true about corresponding angles in similar shapes?",
+      "back": "They are equal."
+    },
+    {
+      "front": "Area scale factor from length factor k?",
+      "back": "k²."
+    },
+    {
+      "front": "Volume scale factor from length factor k?",
+      "back": "k³."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "angles-and-shape-properties-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Find the missing angle on a straight line if the other is 127°.",
+      "expectedAnswer": "53°",
+      "markingGuidance": "Award up to 1 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "180°−127°=53°.",
+      "hint": "180°−127°=53°."
+    },
+    {
+      "id": "angles-and-shape-properties-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Find the sum of interior angles of an octagon.",
+      "expectedAnswer": "1080°",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "(8−2)×180°=1080°.",
+      "hint": "(8−2)×180°=1080°."
+    },
+    {
+      "id": "angles-and-shape-properties-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Find each interior angle of a regular pentagon.",
+      "expectedAnswer": "108°",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "(5−2)×180°÷5=108°.",
+      "hint": "(5−2)×180°÷5=108°."
+    },
+    {
+      "id": "angles-and-shape-properties-q4-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "One co-interior angle is 112°. Find the other.",
+      "expectedAnswer": "68°",
+      "markingGuidance": "Award up to 1 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "180°−112°=68°.",
+      "hint": "180°−112°=68°."
+    },
+    {
+      "id": "mathematics-angles-and-shape-properties-extension-q1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Similar shapes have length scale factor 3. Find the area scale factor.",
+      "expectedAnswer": "9",
+      "markingGuidance": "Award up to 1 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "3²=9.",
+      "hint": "3²=9."
+    },
+    {
+      "id": "mathematics-angles-and-shape-properties-extension-q2",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Similar solids have length scale factor 2. Find the volume scale factor.",
+      "expectedAnswer": "8",
+      "markingGuidance": "Award up to 1 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "2³=8.",
+      "hint": "2³=8."
+    },
+    {
+      "id": "mathematics-angles-and-shape-properties-extension-q3",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "A radius is 10 cm and the perpendicular distance to a chord is 6 cm. Find the chord length.",
+      "expectedAnswer": "16 cm",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Half chord=√(100−36)=8; full chord=16.",
+      "hint": "Half chord=√(100−36)=8; full chord=16."
+    },
+    {
+      "id": "mathematics-angles-and-shape-properties-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "What is each interior angle of a regular hexagon?",
+      "options": [
+        "120°",
+        "90°",
+        "135°",
+        "150°"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "120°",
+      "hint": "Find the total interior angle sum, then divide by six.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "(6 − 2) × 180° ÷ 6 = 120°."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions and formulae, then solve one question without help. Explain each step and check the result. Revisit any point you could not explain clearly.",
+  "selfCheckReport": {
+    "arithmeticChecked": true,
+    "workedExamplesChecked": true,
+    "practiceAnswerKeysChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionCount": 8,
+    "flashcardCount": 10,
+    "limitations": [
+      "Original learning and practice content, not an official past paper or official marking instruction.",
+      "The topic-level alignment is a draft mapping to the May 2023 National 5 Mathematics specification. A qualified reviewer must verify exact coverage, teaching depth and local course sequencing."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the Schola National 5 curriculum manifest.",
+    "Teaching explanations, worked examples, flashcards and practice questions are original Schola content.",
+    "No official past-paper questions or copyrighted commercial notes are reproduced."
+  ],
+  "curriculumAlignment": {
+    "specification": "National 5 Mathematics course specification, May 2023, version 3.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-mathematics.pdf",
+    "scopeReferences": [
+      "Shape properties including circles and multi-step angle reasoning",
+      "Circle relationship between centre, chord and perpendicular bisector",
+      "Similarity: interrelationship of length, area and volume scale"
+    ],
+    "status": "draft_mapping_for_reviewer",
+    "specificationEdition": "May 2023, version 3.0",
+    "pageReferences": [
+      7
+    ]
+  }
+}

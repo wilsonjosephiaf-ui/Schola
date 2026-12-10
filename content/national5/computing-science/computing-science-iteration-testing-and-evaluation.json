@@ -1,0 +1,218 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Computing Science",
+  "topicId": "computing-science-iteration-testing-and-evaluation",
+  "topicTitle": "Iteration, testing and evaluation",
+  "contentId": "n5-computing-science-iteration-testing-and-evaluation-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to the National 5 Computing Science course specification, May 2023 version 3.0, and January 2026 course-support mapping version 4. Qualified Computing Science teacher review remains required."
+  },
+  "learningObjectives": [
+    "Choose normal, extreme and exceptional test data.",
+    "Distinguish syntax, execution and logic errors.",
+    "Use trace tables to follow program execution.",
+    "Evaluate a solution for purpose, efficiency, robustness and readability."
+  ],
+  "prerequisiteKnowledge": [
+    "Use precise computing terminology.",
+    "Trace program statements in execution order.",
+    "Follow safe and responsible computing practices."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Normal test data",
+      "definition": "Valid data within the expected range."
+    },
+    {
+      "term": "Extreme test data",
+      "definition": "Valid data at or near the limits of the accepted range."
+    },
+    {
+      "term": "Exceptional test data",
+      "definition": "Invalid data outside the accepted range."
+    },
+    {
+      "term": "Syntax error",
+      "definition": "A violation of the programming language rules."
+    },
+    {
+      "term": "Execution error",
+      "definition": "An error that occurs while the program is running."
+    },
+    {
+      "term": "Logic error",
+      "definition": "The program runs but produces an incorrect result."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Test data categories",
+      "body": "Normal data is valid and typical. Extreme data is valid but at the boundary of the accepted range. Exceptional data is invalid and should be rejected or handled safely. A test table records the input, expected result, actual result and whether the test passed."
+    },
+    {
+      "heading": "Errors",
+      "body": "A syntax error breaks the language grammar, such as a missing colon. An execution error occurs while the program runs, such as dividing by zero or accessing an invalid index. A logic error allows the program to run but gives an incorrect result."
+    },
+    {
+      "heading": "Trace tables",
+      "body": "A trace table records how variable values change as each line executes. It helps identify logic errors, especially in loops and selection. Record values after each relevant statement and compare the final output with the expected result."
+    },
+    {
+      "heading": "Evaluation and improvement",
+      "body": "Evaluate fitness for purpose, accuracy, robustness, efficiency and readability. Readability can be improved with meaningful identifiers, internal comments, indentation and whitespace. Robustness includes handling invalid or unexpected inputs appropriately."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "A program accepts ages from 11 to 18. Give normal, extreme and exceptional test data.",
+      "steps": [
+        "Normal: 14.",
+        "Extreme: 11 and 18, the valid boundaries.",
+        "Exceptional: 10 or 19, outside the valid range."
+      ],
+      "answer": "Exceptional: 10 or 19, outside the valid range.",
+      "check": "Each category tests a different part of the input rule."
+    },
+    {
+      "prompt": "Classify an error: a program uses `>` where it should use `<`, so the program runs but selects the wrong branch.",
+      "steps": [
+        "The code is syntactically valid.",
+        "The program executes.",
+        "The condition produces an unintended result."
+      ],
+      "answer": "The condition produces an unintended result.",
+      "check": "This is a logic error."
+    }
+  ],
+  "codeExamples": [],
+  "commonMistakes": [
+    {
+      "mistake": "Using only normal data.",
+      "correction": "Include boundary and invalid cases."
+    },
+    {
+      "mistake": "Calling every program failure a syntax error.",
+      "correction": "Classify whether the code fails to parse, fails at runtime or gives the wrong result."
+    },
+    {
+      "mistake": "Confusing expected and actual results.",
+      "correction": "The test table should compare both."
+    },
+    {
+      "mistake": "Evaluating only speed.",
+      "correction": "Also consider accuracy, robustness, fitness for purpose and readability."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is extreme test data?",
+      "back": "Valid data at or near an accepted boundary."
+    },
+    {
+      "front": "What is exceptional test data?",
+      "back": "Invalid data outside the accepted range."
+    },
+    {
+      "front": "What is a logic error?",
+      "back": "The program runs but produces an incorrect result."
+    },
+    {
+      "front": "What does a trace table show?",
+      "back": "Variable values as statements execute."
+    },
+    {
+      "front": "Name two readability improvements.",
+      "back": "Meaningful identifiers and comments (also indentation/whitespace)."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "computing-science-iteration-testing-and-evaluation-q1-v1",
+      "type": "short-answer",
+      "marks": 3,
+      "question": "For a valid mark range 0–100, give one normal, one extreme and one exceptional value.",
+      "expectedAnswer": "Normal: 55; extreme: 0 or 100; exceptional: −1 or 101.",
+      "hint": "Correctly classify each value.",
+      "markingGuidance": "Award up to 3 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Correctly classify each value."
+    },
+    {
+      "id": "computing-science-iteration-testing-and-evaluation-q2-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "A program crashes when the user enters zero as a divisor. What type of error is this?",
+      "expectedAnswer": "Execution error",
+      "hint": "The error occurs while the program runs.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "The error occurs while the program runs."
+    },
+    {
+      "id": "computing-science-iteration-testing-and-evaluation-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Why use a trace table when testing a loop?",
+      "expectedAnswer": "It records variable changes on each iteration and helps locate logic errors.",
+      "hint": "Mention tracking values and identifying incorrect flow.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Mention tracking values and identifying incorrect flow."
+    },
+    {
+      "id": "computing-science-iteration-testing-and-evaluation-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which test data category contains invalid values?",
+      "options": [
+        "Exceptional",
+        "Normal",
+        "Extreme",
+        "Typical"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Exceptional",
+      "hint": "It is outside the accepted range.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Exceptional test data is invalid."
+    }
+  ],
+  "revisionPrompt": "Practise by tracing an algorithm, explaining a design choice or writing a short code/query fragment. Check syntax, data types, test cases, expected output and the requirements of the problem.",
+  "curriculumAlignment": {
+    "specification": "National 5 Computing Science Course Specification, May 2023 version 3.0; course support mapping January 2026 version 4",
+    "specificationEdition": "May 2023 version 3.0; support mapping January 2026 version 4",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/56919.html",
+    "pageReferences": [
+      7
+    ],
+    "scopeReferences": [
+      "Software design and development",
+      "Computer systems",
+      "Database design and development",
+      "Web design and development"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 4,
+    "flashcardCount": 5,
+    "codeExampleCount": 0,
+    "limitations": [
+      "Original Schola learning and practice content, not official past-paper questions or marking instructions.",
+      "Code examples are instructional snippets and have not been executed as a complete production application.",
+      "Topic-level mapping is provisional and requires teacher review against the current specification and support mapping."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, code snippets, flashcards and questions authored for Schola.",
+    "Specification source: National 5 Computing Science Course Specification, May 2023 version 3.0; course-support mapping January 2026 version 4."
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "English",
+  "topicId": "english-understanding-explicit-and-implicit-meaning",
+  "topicTitle": "Understanding explicit and implicit meaning",
+  "contentId": "n5-english-understanding-explicit-and-implicit-meaning-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to National 5 English course specification, September 2025 version 6.0. Qualified English teacher review remains required."
+  },
+  "learningObjectives": [
+    "Identify main ideas and relevant supporting details.",
+    "Distinguish explicit information from implied meaning.",
+    "Use evidence from a text to support an inference.",
+    "Summarise information accurately in your own words."
+  ],
+  "prerequisiteKnowledge": [
+    "Read the task carefully and identify its purpose.",
+    "Use evidence from the text or task where appropriate.",
+    "Plan, structure and proofread responses."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Explicit meaning",
+      "definition": "Information directly stated in a text."
+    },
+    {
+      "term": "Implicit meaning",
+      "definition": "Meaning suggested by details but not directly stated."
+    },
+    {
+      "term": "Inference",
+      "definition": "A reasoned conclusion drawn from evidence."
+    },
+    {
+      "term": "Context",
+      "definition": "The surrounding words, sentences and situation that shape meaning."
+    },
+    {
+      "term": "Summary",
+      "definition": "A concise account of the key points without unnecessary detail."
+    },
+    {
+      "term": "Evidence",
+      "definition": "A relevant detail or quotation from the text supporting an answer."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Reading for understanding",
+      "body": "Read the question before selecting evidence so you know what information is required. Identify the relevant sentence or section, then check that the selected detail answers the question rather than merely sharing a topic. For multi-part questions, make sure every part is addressed."
+    },
+    {
+      "heading": "Explicit information",
+      "body": "Explicit information is directly stated. To answer accurately, locate the relevant detail and use your own words where the question asks for explanation or summary. Keep the meaning precise; do not add information that the writer has not provided."
+    },
+    {
+      "heading": "Implicit meaning and inference",
+      "body": "Implicit meaning is suggested rather than directly stated. Combine clues from the text with logical reasoning. A strong inference explains what the detail suggests and identifies the evidence that supports it. Avoid guessing based on personal opinion alone."
+    },
+    {
+      "heading": "Summary and selection",
+      "body": "A summary selects only the main ideas relevant to the question. Remove repetition, examples and minor details unless they are essential. Use concise wording, preserve the original meaning and avoid copying large sections of the text."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Infer how a character feels from an original mini-passage: “Mara refreshed the bus app again. Her fingers tapped against the cold glass while the empty road stretched ahead.”",
+      "steps": [
+        "The passage does not directly name Mara’s emotion.",
+        "Refreshing the app repeatedly and tapping her fingers suggest impatience or anxiety.",
+        "The empty road reinforces uncertainty about when the bus will arrive."
+      ],
+      "answer": "The empty road reinforces uncertainty about when the bus will arrive.",
+      "check": "A supported inference is that Mara is anxious or frustrated about the delay; the repeated checking and restless tapping provide evidence."
+    },
+    {
+      "prompt": "Summarise the key information: “The community garden opened in 2018. Volunteers grow vegetables, run weekend workshops and donate surplus produce to a local food bank.”",
+      "steps": [
+        "Identify the main purpose: what the garden does.",
+        "Select the essential activities and community benefit.",
+        "Remove the opening date unless the question asks when it began."
+      ],
+      "answer": "Remove the opening date unless the question asks when it began.",
+      "check": "The garden grows food, teaches gardening skills and donates surplus produce to a local food bank."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Repeating a sentence when asked to use your own words.",
+      "correction": "Paraphrase accurately while keeping the original meaning."
+    },
+    {
+      "mistake": "Making an inference without evidence.",
+      "correction": "Link each inference to a specific word, action or detail in the text."
+    },
+    {
+      "mistake": "Including every detail in a summary.",
+      "correction": "Select only information relevant to the question."
+    },
+    {
+      "mistake": "Confusing explicit and implicit meaning.",
+      "correction": "Explicit is directly stated; implicit is suggested."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is explicit meaning?",
+      "back": "Information directly stated in a text."
+    },
+    {
+      "front": "What is implicit meaning?",
+      "back": "Meaning suggested by details rather than directly stated."
+    },
+    {
+      "front": "What makes an inference convincing?",
+      "back": "A logical explanation supported by textual evidence."
+    },
+    {
+      "front": "What should a summary include?",
+      "back": "Only the key relevant points."
+    },
+    {
+      "front": "Why read the question before selecting evidence?",
+      "back": "To identify exactly what information is required."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "english-understanding-explicit-and-implicit-meaning-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "In the phrase “the empty road stretched ahead”, what is explicitly stated?",
+      "expectedAnswer": "The road is empty.",
+      "hint": "Identify what the words state directly.",
+      "markingGuidance": "Award up to 1 mark(s) for a clear and relevant answer.",
+      "explanation": "Identify what the words state directly."
+    },
+    {
+      "id": "english-understanding-explicit-and-implicit-meaning-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "A character repeatedly checks the time and avoids eye contact. Give one possible inference and supporting evidence.",
+      "expectedAnswer": "The character may be anxious or uncomfortable; repeated checking and avoiding eye contact support this.",
+      "hint": "Make a reasonable inference and identify a clue.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Make a reasonable inference and identify a clue."
+    },
+    {
+      "id": "english-understanding-explicit-and-implicit-meaning-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain the difference between explicit and implicit meaning.",
+      "expectedAnswer": "Explicit meaning is stated directly; implicit meaning is suggested and inferred from evidence.",
+      "hint": "Define both terms clearly.",
+      "markingGuidance": "Award up to 2 mark(s) for a clear and relevant answer.",
+      "explanation": "Define both terms clearly."
+    },
+    {
+      "id": "english-understanding-explicit-and-implicit-meaning-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which statement best describes an inference?",
+      "options": [
+        "A conclusion supported by clues in a text",
+        "A fact copied word for word",
+        "A personal opinion without evidence",
+        "A list of every event"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "A conclusion supported by clues in a text",
+      "hint": "An inference goes beyond the literal wording but must be supported.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "An inference is a reasoned conclusion drawn from textual evidence."
+    },
+    {
+      "id": "english-understanding-explicit-and-implicit-meaning-extended-01",
+      "type": "extended-response",
+      "marks": 5,
+      "question": "Identify main ideas and relevant supporting details. Apply this skill to a text or speaking task you have studied. Write a developed response.",
+      "expectedAnswer": "Self-review using the criteria shown.",
+      "hint": "Plan your main point, choose precise evidence or examples, then explain their significance.",
+      "markingGuidance": "Self-review: relevance to task; clear and developed ideas; precise textual evidence or examples; explanation of effects; coherent structure and accurate language. This is not automatically marked by Schola.",
+      "explanation": "Read your response aloud or review it against the task. Check that every point is relevant, supported and explained; improve any vague statement or unsupported judgement."
+    }
+  ],
+  "revisionPrompt": "Practise one skill without notes. Support each analytical point with precise evidence, explain its significance, and review your response for relevance, clarity, structure and accuracy.",
+  "curriculumAlignment": {
+    "specification": "National 5 English course specification, September 2025 version 6.0",
+    "specificationEdition": "September 2025, version 6.0",
+    "sourceUrl": "https://www.sqa.org.uk/files_ccc/n5-course-spec-english.pdf",
+    "pageReferences": [
+      5,
+      6
+    ],
+    "scopeReferences": [
+      "Reading for understanding, analysis and evaluation",
+      "Critical reading and Scottish literature",
+      "Writing portfolio: creative or discursive writing",
+      "Spoken language performance"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning content, not official specimen questions or marking instructions.",
+      "Extended responses are saved for learner self-review; they are not automatically scored.",
+      "The Scottish set-text pack is a generic analysis framework. Learners must use the exact text selected by their centre from the current official set-text list."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original examples and practice prompts authored for Schola.",
+    "Specification source: National 5 English course specification, September 2025 version 6.0."
+  ]
+}

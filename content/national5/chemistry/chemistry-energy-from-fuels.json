@@ -1,0 +1,229 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Chemistry",
+  "topicId": "chemistry-energy-from-fuels",
+  "topicTitle": "Energy from fuels",
+  "contentId": "n5-chemistry-energy-from-fuels-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Chemistry course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Distinguish exothermic and endothermic processes.",
+    "Write equations for complete combustion of hydrocarbons and alcohols.",
+    "Use experimental temperature change to calculate heat energy.",
+    "Compare fuels using evidence and appropriate units."
+  ],
+  "prerequisiteKnowledge": [
+    "Use chemical symbols and formulae accurately.",
+    "Show working in calculations and include units.",
+    "Follow laboratory safety instructions and identify hazards."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Exothermic",
+      "definition": "A reaction or process that releases heat energy."
+    },
+    {
+      "term": "Endothermic",
+      "definition": "A reaction or process that takes in heat energy."
+    },
+    {
+      "term": "Combustion",
+      "definition": "A reaction with oxygen that releases energy."
+    },
+    {
+      "term": "Complete combustion",
+      "definition": "Combustion in plentiful oxygen producing carbon dioxide and water for hydrocarbons/alcohols."
+    },
+    {
+      "term": "Specific heat capacity",
+      "definition": "Energy needed to raise the temperature of 1 g of a substance by 1°C."
+    },
+    {
+      "term": "Temperature change",
+      "definition": "Final temperature minus initial temperature."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Energy changes",
+      "body": "An exothermic reaction releases heat energy to the surroundings, so the surroundings warm. An endothermic process takes in heat energy, so the surroundings cool. Combustion is exothermic because a fuel reacts with oxygen and releases energy."
+    },
+    {
+      "heading": "Complete combustion",
+      "body": "Hydrocarbons and alcohols burn in a plentiful supply of oxygen to produce carbon dioxide and water. Balance equations by ensuring each element has the same number of atoms on both sides. Incomplete combustion can occur when oxygen is limited, so do not use complete-combustion products for every condition."
+    },
+    {
+      "heading": "Measuring heat energy",
+      "body": "The heat energy transferred can be calculated using Eₕ = c m ΔT. Here c is the specific heat capacity, m is the mass being heated and ΔT is the temperature change. Use compatible units, for example c in J g⁻¹ °C⁻¹, mass in g and temperature change in °C, giving energy in joules."
+    },
+    {
+      "heading": "Comparing fuels",
+      "body": "Different fuels release different quantities of energy when burned. A fair comparison should use measured data and account for the mass or amount of fuel, mass of water or other substance heated, temperature change and heat loss to surroundings. Experimental results can be affected by heat loss and incomplete combustion."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Calculate heat energy when 100 g of water warms by 10°C. Use c = 4.18 J g⁻¹ °C⁻¹.",
+      "steps": [
+        "Use Eₕ = c m ΔT.",
+        "Eₕ = 4.18 × 100 × 10.",
+        "Eₕ = 4180 J."
+      ],
+      "answer": "Eₕ = 4180 J.",
+      "check": "The units combine to joules."
+    },
+    {
+      "prompt": "Write the balanced equation for complete combustion of propane.",
+      "steps": [
+        "Propane is C₃H₈. Complete combustion forms CO₂ and H₂O.",
+        "Balance carbon: 3CO₂. Balance hydrogen: 4H₂O.",
+        "The products contain 10 oxygen atoms, so use 5O₂.",
+        "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O."
+      ],
+      "answer": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.",
+      "check": "Check C=3, H=8 and O=10 on both sides."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Calling combustion endothermic.",
+      "correction": "Combustion releases heat and is exothermic."
+    },
+    {
+      "mistake": "Using initial temperature minus final temperature for ΔT.",
+      "correction": "For warming, ΔT = final temperature − initial temperature."
+    },
+    {
+      "mistake": "Using mass in kg with c in J g⁻¹ °C⁻¹.",
+      "correction": "Keep units consistent; convert kg to g if c is per gram."
+    },
+    {
+      "mistake": "Failing to balance oxygen after balancing carbon and hydrogen.",
+      "correction": "Count all oxygen atoms in products and balance O₂ last."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What does exothermic mean?",
+      "back": "Releases heat energy."
+    },
+    {
+      "front": "What does endothermic mean?",
+      "back": "Takes in heat energy."
+    },
+    {
+      "front": "Heat energy formula?",
+      "back": "Eₕ = c m ΔT."
+    },
+    {
+      "front": "Products of complete hydrocarbon combustion?",
+      "back": "Carbon dioxide and water."
+    },
+    {
+      "front": "What is ΔT?",
+      "back": "Final temperature minus initial temperature."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "chemistry-energy-from-fuels-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Calculate Eₕ for 50 g of water heated by 20°C; c=4.18 J g⁻¹ °C⁻¹.",
+      "expectedAnswer": "4180 J",
+      "hint": "4.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "4.18×50×20=4180 J."
+    },
+    {
+      "id": "chemistry-energy-from-fuels-q2-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "State the products of complete combustion of ethanol.",
+      "expectedAnswer": "Carbon dioxide and water",
+      "hint": "Complete combustion in plentiful oxygen forms CO₂ and H₂O.",
+      "markingGuidance": "Award up to 1 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Complete combustion in plentiful oxygen forms CO₂ and H₂O."
+    },
+    {
+      "id": "chemistry-energy-from-fuels-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why an experiment may measure less energy than a fuel actually releases.",
+      "expectedAnswer": "Some heat is lost to the surroundings or apparatus; combustion may also be incomplete.",
+      "hint": "Give a valid experimental limitation.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Give a valid experimental limitation."
+    },
+    {
+      "id": "chemistry-energy-from-fuels-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Write the balanced complete combustion equation for methane.",
+      "expectedAnswer": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+      "hint": "Balance C, H then O.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Balance C, H then O."
+    },
+    {
+      "id": "chemistry-energy-from-fuels-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which process is exothermic?",
+      "options": [
+        "Combustion of a fuel",
+        "Melting ice",
+        "Evaporation of water",
+        "Thermal decomposition requiring heat"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Combustion of a fuel",
+      "hint": "It releases heat energy to the surroundings.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Combustion releases heat and is exothermic."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions, formulae and reaction patterns. Work through one calculation or equation without help, include units and check atoms, charges and significant figures.",
+  "curriculumAlignment": {
+    "specification": "National 5 Chemistry, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-chemistry.pdf",
+    "pageReferences": [
+      14
+    ],
+    "scopeReferences": [
+      "Chemical changes and structure",
+      "Nature’s chemistry",
+      "Chemistry in society",
+      "Scientific inquiry and practical analysis"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "apparatusAndTechniques": [
+    "Determine heat energy experimentally using Eₕ = cmΔT; control mass and starting conditions."
+  ],
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed depth, apparatus and practical-skill coverage require review against the current specification and data booklet."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Chemistry, June 2026 version 5.0."
+  ]
+}

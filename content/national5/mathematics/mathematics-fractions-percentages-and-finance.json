@@ -1,0 +1,313 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Mathematics",
+  "topicId": "mathematics-fractions-percentages-and-finance",
+  "topicTitle": "Fractions, percentages and finance",
+  "contentId": "n5-maths-fractions-percentages-and-finance-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content mapped provisionally to the National 5 Mathematics course specification, May 2023 version 3.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Perform calculations with fractions and mixed numbers.",
+    "Convert between fractions, decimals and percentages.",
+    "Calculate percentage increases, decreases and reverse percentages.",
+    "Use simple financial calculations involving money, rates and time."
+  ],
+  "prerequisiteKnowledge": [
+    "Confident use of arithmetic and positive/negative numbers.",
+    "Read the question carefully and record units where relevant.",
+    "Show working clearly and check answers using an alternative method where possible."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Numerator",
+      "definition": "The number above the fraction bar."
+    },
+    {
+      "term": "Denominator",
+      "definition": "The non-zero number below the fraction bar."
+    },
+    {
+      "term": "Equivalent fractions",
+      "definition": "Fractions with the same value, written using different numerator and denominator pairs."
+    },
+    {
+      "term": "Percentage multiplier",
+      "definition": "A decimal multiplier used to apply a percentage change."
+    },
+    {
+      "term": "Reverse percentage",
+      "definition": "Finding the original amount before a known percentage change."
+    },
+    {
+      "term": "Simple interest",
+      "definition": "Interest calculated on the original principal only."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Fractions and equivalent forms",
+      "body": "A fraction represents part of a whole or a division. To add or subtract fractions, first express them with a common denominator. To multiply fractions, multiply numerators and denominators. To divide by a fraction, multiply by its reciprocal. Simplify the final fraction by dividing the numerator and denominator by their highest common factor."
+    },
+    {
+      "heading": "Percentages and multipliers",
+      "body": "A percentage means “out of 100”. To find p% of an amount A, calculate (p ÷ 100) × A. A percentage increase of p% uses multiplier 1 + p/100; a decrease uses 1 − p/100. Multiply the original amount by the multiplier. Keep money to the required number of decimal places."
+    },
+    {
+      "heading": "Reverse percentages",
+      "body": "If a final amount is known after a percentage change, divide by the multiplier to recover the original. For example, after a 20% reduction the final amount is 80% of the original, so divide by 0.80. Do not subtract 20% from the final amount; the percentage was calculated from the original."
+    },
+    {
+      "heading": "Financial calculations and checking",
+      "body": "For simple interest, I = P × r × t when r is expressed as a decimal and time t uses the same unit as the rate. Total amount = P + I. Check whether a rate is annual or monthly, whether the time is in years or months, and whether the question asks for interest or the final balance."
+    },
+    {
+      "heading": "Compound interest, appreciation and depreciation",
+      "body": "When interest is added to a balance and future interest is calculated on the new balance, the growth is compound. For annual rate r as a decimal over n years, A = P(1 + r)ⁿ. For depreciation at rate r, A = P(1 − r)ⁿ. The multiplier is applied once for each compounding period. Check that the rate and number of periods match; a monthly rate requires a number of months."
+    },
+    {
+      "heading": "Repeated percentage change",
+      "body": "For repeated equal percentage changes, use a multiplier raised to the number of periods rather than adding the percentage repeatedly. Appreciation increases a value; depreciation decreases it. A reverse compound calculation requires undoing the full multiplier power."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Calculate 3/4 + 2/3.",
+      "steps": [
+        "Use a common denominator of 12.",
+        "3/4 = 9/12 and 2/3 = 8/12.",
+        "Add: 9/12 + 8/12 = 17/12 = 1 5/12."
+      ],
+      "answer": "Add: 9/12 + 8/12 = 17/12 = 1 5/12.",
+      "check": "The answer is greater than 1, which is reasonable because both fractions are more than one-half."
+    },
+    {
+      "prompt": "A jacket costs £80 and is reduced by 15%. Find the sale price.",
+      "steps": [
+        "Find the multiplier for a 15% reduction: 1 − 0.15 = 0.85.",
+        "Multiply the original price by 0.85: £80 × 0.85 = £68."
+      ],
+      "answer": "Multiply the original price by 0.85: £80 × 0.85 = £68.",
+      "check": "The saving is £12, and £80 − £12 = £68."
+    },
+    {
+      "prompt": "A bill after a 20% increase is £72. Find the original bill.",
+      "steps": [
+        "A 20% increase means the final amount is 120% of the original.",
+        "Use multiplier 1.20.",
+        "Original = £72 ÷ 1.20 = £60."
+      ],
+      "answer": "Original = £72 ÷ 1.20 = £60.",
+      "check": "Check: £60 × 1.20 = £72."
+    },
+    {
+      "prompt": "£1,000 is invested at 3% compound interest per year for 2 years. Find the final amount.",
+      "steps": [
+        "Use A = P(1 + r)ⁿ.",
+        "P = 1000, r = 0.03 and n = 2.",
+        "A = 1000 × 1.03² = £1,060.90."
+      ],
+      "answer": "A = 1000 × 1.03² = £1,060.90.",
+      "check": "The first year gives £1,030; 3% of £1,030 is £30.90, giving £1,060.90."
+    },
+    {
+      "prompt": "A car worth £12,000 depreciates by 15% each year. Find its value after 2 years.",
+      "steps": [
+        "The yearly multiplier is 1 − 0.15 = 0.85.",
+        "Apply it twice: 12,000 × 0.85².",
+        "Value = £8,670."
+      ],
+      "answer": "Value = £8,670.",
+      "check": "The value falls each year; applying 15% twice to the original amount would be incorrect."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Adding fractions by adding both numerators and denominators.",
+      "correction": "Use a common denominator before adding or subtracting."
+    },
+    {
+      "mistake": "Using 0.15 as the multiplier for a 15% increase.",
+      "correction": "Use 1.15 for an increase and 0.85 for a decrease."
+    },
+    {
+      "mistake": "Subtracting 20% of the final value in a reverse-percentage problem.",
+      "correction": "Divide the final value by the original percentage multiplier."
+    },
+    {
+      "mistake": "Mixing monthly and annual interest rates.",
+      "correction": "Make the rate period and time period consistent before calculating."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "How do you divide by a fraction?",
+      "back": "Multiply by its reciprocal."
+    },
+    {
+      "front": "What is 15% as a decimal?",
+      "back": "0.15."
+    },
+    {
+      "front": "Multiplier for a 12% increase?",
+      "back": "1.12."
+    },
+    {
+      "front": "Multiplier for a 12% decrease?",
+      "back": "0.88."
+    },
+    {
+      "front": "How do you reverse a 20% increase?",
+      "back": "Divide the final amount by 1.20."
+    },
+    {
+      "front": "Simple interest formula?",
+      "back": "I = P × r × t, with r as a decimal."
+    },
+    {
+      "front": "Compound growth formula?",
+      "back": "A = P(1 + r)ⁿ."
+    },
+    {
+      "front": "Depreciation formula?",
+      "back": "A = P(1 − r)ⁿ."
+    },
+    {
+      "front": "What is P in a compound-interest formula?",
+      "back": "The starting principal or amount."
+    },
+    {
+      "front": "Why use a power on the multiplier?",
+      "back": "The same percentage change is repeated each period."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "fractions-percentages-and-finance-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Calculate 2/5 + 1/4.",
+      "expectedAnswer": "13/20",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Use denominator 20: 8/20 + 5/20 = 13/20.",
+      "hint": "Use denominator 20: 8/20 + 5/20 = 13/20."
+    },
+    {
+      "id": "fractions-percentages-and-finance-q2-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Find 18% of £250.",
+      "expectedAnswer": "£45",
+      "markingGuidance": "Award up to 1 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "0.18 × 250 = 45.",
+      "hint": "0.18 × 250 = 45."
+    },
+    {
+      "id": "fractions-percentages-and-finance-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Increase £640 by 7.5%.",
+      "expectedAnswer": "£688",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Multiplier 1.075; 640 × 1.075 = 688.",
+      "hint": "Multiplier 1.075; 640 × 1.075 = 688."
+    },
+    {
+      "id": "fractions-percentages-and-finance-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "A price after a 10% discount is £54. Find the original price.",
+      "expectedAnswer": "£60",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "£54 is 90% of the original; 54 ÷ 0.9 = 60.",
+      "hint": "£54 is 90% of the original; 54 ÷ 0.9 = 60."
+    },
+    {
+      "id": "fractions-percentages-and-finance-q5-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Find simple interest on £500 at 4% per year for 3 years.",
+      "expectedAnswer": "£60",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "I = 500 × 0.04 × 3 = £60.",
+      "hint": "I = 500 × 0.04 × 3 = £60."
+    },
+    {
+      "id": "mathematics-fractions-percentages-and-finance-extension-q1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "£800 grows by 5% compound interest for 3 years. Find the final amount.",
+      "expectedAnswer": "£926.10",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "800 × 1.05³ = £926.10.",
+      "hint": "800 × 1.05³ = £926.10."
+    },
+    {
+      "id": "mathematics-fractions-percentages-and-finance-extension-q2",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "A machine worth £5,000 depreciates by 10% annually for 2 years. Find its value.",
+      "expectedAnswer": "£4,050",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "5000 × 0.9² = 4050.",
+      "hint": "5000 × 0.9² = 4050."
+    },
+    {
+      "id": "mathematics-fractions-percentages-and-finance-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which multiplier applies a 15% decrease?",
+      "options": [
+        "0.85",
+        "1.15",
+        "0.15",
+        "0.95"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "0.85",
+      "hint": "A decrease leaves 100% − 15% of the original.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "100% − 15% = 85%, so the multiplier is 0.85."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions and formulae, then solve one question without help. Explain each step and check the result. Revisit any point you could not explain clearly.",
+  "selfCheckReport": {
+    "arithmeticChecked": true,
+    "workedExamplesChecked": true,
+    "practiceAnswerKeysChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionCount": 8,
+    "flashcardCount": 10,
+    "limitations": [
+      "Original learning and practice content, not an official past paper or official marking instruction.",
+      "The topic-level alignment is a draft mapping to the May 2023 National 5 Mathematics specification. A qualified reviewer must verify exact coverage, teaching depth and local course sequencing."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the Schola National 5 curriculum manifest.",
+    "Teaching explanations, worked examples, flashcards and practice questions are original Schola content.",
+    "No official past-paper questions or copyrighted commercial notes are reproduced."
+  ],
+  "curriculumAlignment": {
+    "specification": "National 5 Mathematics course specification, May 2023, version 3.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-mathematics.pdf",
+    "scopeReferences": [
+      "Reverse percentages",
+      "Appreciation including compound interest",
+      "Depreciation",
+      "Fraction operations including mixed numbers"
+    ],
+    "status": "draft_mapping_for_reviewer",
+    "specificationEdition": "May 2023, version 3.0",
+    "pageReferences": [
+      5
+    ]
+  }
+}

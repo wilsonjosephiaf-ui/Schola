@@ -1,0 +1,333 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Mathematics",
+  "topicId": "mathematics-quadratic-functions-and-equations",
+  "topicTitle": "Quadratic functions and equations",
+  "contentId": "n5-maths-quadratic-functions-and-equations-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content mapped provisionally to the National 5 Mathematics course specification, May 2023 version 3.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Recognise a quadratic function and its general shape.",
+    "Find roots by factorising suitable quadratic equations.",
+    "Interpret roots as x-intercepts of a graph.",
+    "Use a graph or a suitable algebraic method to solve a quadratic problem."
+  ],
+  "prerequisiteKnowledge": [
+    "Confident use of arithmetic and positive/negative numbers.",
+    "Read the question carefully and record units where relevant.",
+    "Show working clearly and check answers using an alternative method where possible."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Quadratic function",
+      "definition": "A function of the form y = ax² + bx + c, where a ≠ 0."
+    },
+    {
+      "term": "Root",
+      "definition": "A value of x that makes the quadratic equal to zero."
+    },
+    {
+      "term": "x-intercept",
+      "definition": "A point where a graph crosses or touches the x-axis."
+    },
+    {
+      "term": "Turning point",
+      "definition": "The maximum or minimum point of a quadratic graph."
+    },
+    {
+      "term": "Axis of symmetry",
+      "definition": "The vertical line through the turning point of a parabola."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Shape of a quadratic graph",
+      "body": "The graph of y = ax² + bx + c is a parabola. If a is positive, it opens upwards and has a minimum. If a is negative, it opens downwards and has a maximum. The graph is symmetric about a vertical axis through its turning point."
+    },
+    {
+      "heading": "Roots and factorisation",
+      "body": "To solve ax² + bx + c = 0, factorise where possible and use the zero-product property: if AB = 0, then A = 0 or B = 0. Each solution is a root and gives an x-intercept (x, 0)."
+    },
+    {
+      "heading": "Interpreting a graph",
+      "body": "The roots are where the graph meets the x-axis. A quadratic may have two distinct real roots, one repeated root where it touches the axis, or no real roots. Read graph scales carefully and estimate only when exact values are not available."
+    },
+    {
+      "heading": "Checking solutions",
+      "body": "Substitute each root into the original quadratic. For a contextual problem, decide whether both roots make sense; for example, a negative length or time may need to be rejected even if it solves the equation."
+    },
+    {
+      "heading": "Quadratic formula",
+      "body": "For ax² + bx + c = 0, where a ≠ 0, the solutions are x = [−b ± √(b² − 4ac)]/(2a). Identify a, b and c including their signs. Substitute using brackets, calculate the discriminant first, then evaluate both the plus and minus cases."
+    },
+    {
+      "heading": "The discriminant and nature of roots",
+      "body": "The discriminant is Δ = b² − 4ac. If Δ > 0, there are two real and distinct roots. If Δ = 0, there is one repeated real root (two equal roots). If Δ < 0, there are no real roots. This describes the real solutions of the quadratic equation."
+    },
+    {
+      "heading": "Recognising quadratic graphs",
+      "body": "The form y = k(x + p)² + q shows the turning point directly as (−p, q), and the axis of symmetry is x = −p. The sign of k determines whether the turning point is a minimum (k > 0) or maximum (k < 0). In y = (ax − m)(bx − n), set each factor to zero to identify roots."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Solve x² − 5x + 6 = 0.",
+      "steps": [
+        "Find two numbers with product 6 and sum −5: −2 and −3.",
+        "Factorise: (x − 2)(x − 3) = 0.",
+        "Set each bracket to zero: x = 2 or x = 3."
+      ],
+      "answer": "Set each bracket to zero: x = 2 or x = 3.",
+      "check": "Substitution confirms both values make the expression zero."
+    },
+    {
+      "prompt": "Find the x-intercepts of y = x² − 9.",
+      "steps": [
+        "At an x-intercept, y = 0.",
+        "Set x² − 9 = 0, so (x − 3)(x + 3) = 0.",
+        "Therefore x = 3 or x = −3."
+      ],
+      "answer": "Therefore x = 3 or x = −3.",
+      "check": "The intercepts are (3, 0) and (−3, 0)."
+    },
+    {
+      "prompt": "Describe the shape of y = −2x² + 4x + 1.",
+      "steps": [
+        "The coefficient of x² is −2, which is negative.",
+        "A negative leading coefficient means the parabola opens downwards.",
+        "It therefore has a maximum turning point."
+      ],
+      "answer": "It therefore has a maximum turning point.",
+      "check": "The graph is symmetric about a vertical line through its maximum."
+    },
+    {
+      "prompt": "Solve x² − 3x − 4 = 0 using the quadratic formula.",
+      "steps": [
+        "Here a = 1, b = −3 and c = −4.",
+        "Δ = (−3)² − 4(1)(−4) = 9 + 16 = 25.",
+        "x = [3 ± √25]/2 = [3 ± 5]/2.",
+        "Therefore x = 4 or x = −1."
+      ],
+      "answer": "Therefore x = 4 or x = −1.",
+      "check": "Substitution into x²−3x−4 gives zero for both roots."
+    },
+    {
+      "prompt": "Determine the nature of the roots of 2x² + 4x + 5 = 0.",
+      "steps": [
+        "a = 2, b = 4 and c = 5.",
+        "Δ = 4² − 4(2)(5) = 16 − 40 = −24.",
+        "The discriminant is negative, so there are no real roots."
+      ],
+      "answer": "The discriminant is negative, so there are no real roots.",
+      "check": "A negative discriminant means the graph does not meet the x-axis."
+    },
+    {
+      "prompt": "Find the turning point and axis of symmetry of y = 2(x − 3)² + 4.",
+      "steps": [
+        "Compare with y = k(x − h)² + q.",
+        "The turning point is (h, q) = (3, 4).",
+        "The axis of symmetry is x = 3; k = 2 is positive, so it is a minimum."
+      ],
+      "answer": "The axis of symmetry is x = 3; k = 2 is positive, so it is a minimum.",
+      "check": "The graph is symmetric on either side of x = 3."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Setting each term to zero separately.",
+      "correction": "Factorise first, then set each complete factor to zero."
+    },
+    {
+      "mistake": "Forgetting that y = 0 at an x-intercept.",
+      "correction": "Use y = 0 to find roots."
+    },
+    {
+      "mistake": "Giving only one root from two factors.",
+      "correction": "Solve both bracket equations."
+    },
+    {
+      "mistake": "Accepting a contextual root that cannot represent the situation.",
+      "correction": "Check units and realistic restrictions in the original context."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "General form of a quadratic?",
+      "back": "y = ax² + bx + c, with a ≠ 0."
+    },
+    {
+      "front": "What shape is a quadratic graph?",
+      "back": "A parabola."
+    },
+    {
+      "front": "When does a parabola open upwards?",
+      "back": "When the coefficient of x² is positive."
+    },
+    {
+      "front": "What are roots?",
+      "back": "Values of x for which the quadratic equals zero."
+    },
+    {
+      "front": "What is the zero-product property?",
+      "back": "If AB = 0, then A = 0 or B = 0."
+    },
+    {
+      "front": "How do you find x-intercepts?",
+      "back": "Set y = 0 and solve the quadratic."
+    },
+    {
+      "front": "Quadratic formula?",
+      "back": "x = [−b ± √(b²−4ac)]/(2a)."
+    },
+    {
+      "front": "What is the discriminant?",
+      "back": "b² − 4ac."
+    },
+    {
+      "front": "If the discriminant is positive?",
+      "back": "Two real and distinct roots."
+    },
+    {
+      "front": "If the discriminant is zero?",
+      "back": "One repeated real root."
+    },
+    {
+      "front": "If the discriminant is negative?",
+      "back": "No real roots."
+    },
+    {
+      "front": "Turning point of y=k(x−h)²+q?",
+      "back": "(h, q)."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "quadratic-functions-and-equations-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Solve x² + x − 12 = 0.",
+      "expectedAnswer": "x = 3 or x = −4",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Factorise (x+4)(x−3)=0.",
+      "hint": "Factorise (x+4)(x−3)=0."
+    },
+    {
+      "id": "quadratic-functions-and-equations-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Find the x-intercepts of y = x² − 16.",
+      "expectedAnswer": "(−4, 0) and (4, 0)",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Set y=0: (x−4)(x+4)=0.",
+      "hint": "Set y=0: (x−4)(x+4)=0."
+    },
+    {
+      "id": "quadratic-functions-and-equations-q3-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Does y = −3x² + 2 open up or down?",
+      "expectedAnswer": "Downwards",
+      "markingGuidance": "Award up to 1 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "The coefficient of x² is negative.",
+      "hint": "The coefficient of x² is negative."
+    },
+    {
+      "id": "quadratic-functions-and-equations-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Solve 2x² − 10x = 0.",
+      "expectedAnswer": "x = 0 or x = 5",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Factorise 2x(x−5)=0.",
+      "hint": "Factorise 2x(x−5)=0."
+    },
+    {
+      "id": "mathematics-quadratic-functions-and-equations-extension-q1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Find the discriminant of 3x² − 2x − 1 = 0.",
+      "expectedAnswer": "16",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Δ=(−2)²−4×3×(−1)=4+12=16.",
+      "hint": "Δ=(−2)²−4×3×(−1)=4+12=16."
+    },
+    {
+      "id": "mathematics-quadratic-functions-and-equations-extension-q2",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "How many real roots does x² + 2x + 5 = 0 have?",
+      "expectedAnswer": "No real roots",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Δ=2²−4×1×5=−16, which is negative.",
+      "hint": "Δ=2²−4×1×5=−16, which is negative."
+    },
+    {
+      "id": "mathematics-quadratic-functions-and-equations-extension-q3",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Solve x² + x − 6 = 0 using factorisation.",
+      "expectedAnswer": "x = 2 or x = −3",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "(x+3)(x−2)=0.",
+      "hint": "(x+3)(x−2)=0."
+    },
+    {
+      "id": "mathematics-quadratic-functions-and-equations-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "What does a negative discriminant tell you?",
+      "options": [
+        "There are no real roots",
+        "There are two distinct real roots",
+        "There is one repeated real root",
+        "The graph opens upwards"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "There are no real roots",
+      "hint": "The discriminant is b² − 4ac.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "If b² − 4ac < 0, the square root in the quadratic formula is not real."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions and formulae, then solve one question without help. Explain each step and check the result. Revisit any point you could not explain clearly.",
+  "selfCheckReport": {
+    "arithmeticChecked": true,
+    "workedExamplesChecked": true,
+    "practiceAnswerKeysChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionCount": 8,
+    "flashcardCount": 12,
+    "limitations": [
+      "Original learning and practice content, not an official past paper or official marking instruction.",
+      "The topic-level alignment is a draft mapping to the May 2023 National 5 Mathematics specification. A qualified reviewer must verify exact coverage, teaching depth and local course sequencing."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the Schola National 5 curriculum manifest.",
+    "Teaching explanations, worked examples, flashcards and practice questions are original Schola content.",
+    "No official past-paper questions or copyrighted commercial notes are reproduced."
+  ],
+  "curriculumAlignment": {
+    "specification": "National 5 Mathematics course specification, May 2023, version 3.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-mathematics.pdf",
+    "scopeReferences": [
+      "Quadratic formula",
+      "Discriminant and nature/number of roots",
+      "Recognise and determine equation of quadratic from graph",
+      "Sketch quadratic and identify turning point and axis of symmetry"
+    ],
+    "status": "draft_mapping_for_reviewer",
+    "specificationEdition": "May 2023, version 3.0",
+    "pageReferences": [
+      6
+    ]
+  }
+}

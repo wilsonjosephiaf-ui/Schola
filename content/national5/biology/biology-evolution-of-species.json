@@ -1,0 +1,225 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Biology",
+  "topicId": "biology-evolution-of-species",
+  "topicTitle": "Evolution of species",
+  "contentId": "n5-biology-evolution-of-species-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Biology course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Explain how mutations create new alleles.",
+    "Describe how natural selection changes allele frequency in a population.",
+    "Explain how isolation and different selection pressures can lead to speciation."
+  ],
+  "prerequisiteKnowledge": [
+    "Use accurate biological vocabulary.",
+    "Understand that biological processes involve structures, substances and changes.",
+    "Read diagrams, data and question command words carefully."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Mutation",
+      "definition": "A random change to genetic material."
+    },
+    {
+      "term": "Allele",
+      "definition": "An alternative form of a gene."
+    },
+    {
+      "term": "Variation",
+      "definition": "Differences between individuals in a population."
+    },
+    {
+      "term": "Selection pressure",
+      "definition": "An environmental factor affecting survival and reproduction."
+    },
+    {
+      "term": "Natural selection",
+      "definition": "Better-adapted individuals survive and reproduce more, passing on advantageous alleles."
+    },
+    {
+      "term": "Speciation",
+      "definition": "The formation of new species."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Mutation and variation",
+      "body": "A mutation is a random change to genetic material. Mutations may be neutral, advantageous or disadvantageous. Mutations are the source of new alleles. Environmental factors such as radiation and some chemicals can increase mutation rate."
+    },
+    {
+      "heading": "Natural selection",
+      "body": "Individuals in a population show variation. More offspring are produced than the environment can support, so there is competition and selection pressure. Individuals with characteristics better suited to the environment are more likely to survive and reproduce. They pass favourable alleles to offspring, so those alleles become more common over generations."
+    },
+    {
+      "heading": "Adaptation over generations",
+      "body": "Natural selection acts on existing variation in a population. If an allele gives a reproductive advantage in a particular environment, its frequency may increase over generations. The population becomes better adapted to that environment. Individuals do not develop advantageous inherited traits simply because they need them."
+    },
+    {
+      "heading": "Speciation",
+      "body": "A population may become separated by a geographical, ecological or behavioural isolation barrier. Mutations and selection pressures differ between the isolated groups. Over many generations, genetic differences accumulate. If the groups become sufficiently different that they can no longer interbreed to produce fertile offspring, they are considered separate species."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Explain how a favourable allele can become more common in a population.",
+      "steps": [
+        "Individuals show genetic variation, including different alleles.",
+        "A selection pressure means individuals with the favourable allele are more likely to survive and reproduce.",
+        "They pass the allele to offspring, increasing its frequency over generations."
+      ],
+      "answer": "They pass the allele to offspring, increasing its frequency over generations.",
+      "check": "Natural selection acts across generations, not because individuals choose to change."
+    },
+    {
+      "prompt": "Explain how geographical isolation may lead to speciation.",
+      "steps": [
+        "A physical barrier separates a population into groups.",
+        "Mutations and selection pressures differ in each group.",
+        "Genetic differences accumulate over many generations.",
+        "The groups may become unable to interbreed to produce fertile offspring."
+      ],
+      "answer": "The groups may become unable to interbreed to produce fertile offspring.",
+      "check": "Speciation usually occurs over many generations."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Saying individuals mutate because they need to adapt.",
+      "correction": "Mutations occur randomly; selection changes the frequency of alleles."
+    },
+    {
+      "mistake": "Saying natural selection creates mutations.",
+      "correction": "Mutations create new alleles; natural selection acts on variation."
+    },
+    {
+      "mistake": "Describing adaptation as a change during one individual’s lifetime.",
+      "correction": "Population adaptation occurs across generations through inheritance and selection."
+    },
+    {
+      "mistake": "Saying any isolated populations immediately become different species.",
+      "correction": "Speciation requires genetic divergence over many generations and reproductive isolation."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What creates new alleles?",
+      "back": "Mutation."
+    },
+    {
+      "front": "Are mutations always harmful?",
+      "back": "No; they may be neutral, advantageous or disadvantageous."
+    },
+    {
+      "front": "What is a selection pressure?",
+      "back": "An environmental factor affecting survival and reproduction."
+    },
+    {
+      "front": "How do favourable alleles spread?",
+      "back": "Survivors reproduce and pass them to offspring."
+    },
+    {
+      "front": "What is speciation?",
+      "back": "Formation of new species."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "biology-evolution-of-species-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Define mutation.",
+      "expectedAnswer": "A random change to genetic material.",
+      "hint": "Include random change and genetic material.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Include random change and genetic material."
+    },
+    {
+      "id": "biology-evolution-of-species-q2-v1",
+      "type": "short-answer",
+      "marks": 4,
+      "question": "Describe natural selection.",
+      "expectedAnswer": "Variation exists; a selection pressure favours some individuals; they survive/reproduce more and pass favourable alleles to offspring; allele frequency increases over generations.",
+      "hint": "Include variation, selection, reproduction and inheritance.",
+      "markingGuidance": "Award up to 4 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Include variation, selection, reproduction and inheritance."
+    },
+    {
+      "id": "biology-evolution-of-species-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why mutations are important for evolution.",
+      "expectedAnswer": "Mutations create new alleles and therefore new genetic variation on which natural selection can act.",
+      "hint": "Link new alleles to variation and selection.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Link new alleles to variation and selection."
+    },
+    {
+      "id": "biology-evolution-of-species-q4-v1",
+      "type": "short-answer",
+      "marks": 3,
+      "question": "State how isolation can contribute to speciation.",
+      "expectedAnswer": "Separated populations experience different mutations/selection pressures and accumulate genetic differences until they cannot produce fertile offspring together.",
+      "hint": "Mention isolation, divergence and reproductive separation.",
+      "markingGuidance": "Award up to 3 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Mention isolation, divergence and reproductive separation."
+    },
+    {
+      "id": "biology-evolution-of-species-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "What is the source of new alleles?",
+      "options": [
+        "Mutation",
+        "Natural selection",
+        "Competition",
+        "Predation"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Mutation",
+      "hint": "It is a random change in genetic material.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Mutation creates new alleles."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key terms and process sequence, then answer one question without help. Explain the biological reason for each step and check your answer against the evidence.",
+  "curriculumAlignment": {
+    "specification": "National 5 Biology, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/foi-26-27-178-2026-06-n5-course-spec-biology.pdf",
+    "pageReferences": [
+      11
+    ],
+    "scopeReferences": [
+      "Cell biology",
+      "Biology: multicellular organisms",
+      "Biology: life on Earth",
+      "Apparatus and techniques where relevant"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed scope, apparatus/technique coverage and depth require review against the current specification and course support notes."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Biology, June 2026 version 5.0."
+  ]
+}

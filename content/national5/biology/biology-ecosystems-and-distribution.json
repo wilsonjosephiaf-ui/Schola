@@ -1,0 +1,248 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Biology",
+  "topicId": "biology-ecosystems-and-distribution",
+  "topicTitle": "Ecosystems and distribution",
+  "contentId": "n5-biology-ecosystems-and-distribution-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Biology course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Use key ecological terms accurately.",
+    "Explain ecosystems, niches and competition.",
+    "Distinguish biotic and abiotic factors affecting distribution.",
+    "Describe sampling methods and limitations."
+  ],
+  "prerequisiteKnowledge": [
+    "Use accurate biological vocabulary.",
+    "Understand that biological processes involve structures, substances and changes.",
+    "Read diagrams, data and question command words carefully."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Ecosystem",
+      "definition": "A community of organisms interacting with each other and the non-living environment."
+    },
+    {
+      "term": "Biodiversity",
+      "definition": "The variety of living organisms in an area."
+    },
+    {
+      "term": "Population",
+      "definition": "All organisms of one species in an area."
+    },
+    {
+      "term": "Niche",
+      "definition": "The role of an organism in its community, including resource use and interactions."
+    },
+    {
+      "term": "Biotic factor",
+      "definition": "A living influence such as predation, disease or competition."
+    },
+    {
+      "term": "Abiotic factor",
+      "definition": "A non-living influence such as light, moisture, pH or temperature."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Ecological organisation",
+      "body": "A species is a group of organisms able to reproduce to produce fertile offspring. A population is all individuals of one species in an area. A community is all populations living and interacting in an area. An ecosystem includes the community and the non-living environment."
+    },
+    {
+      "heading": "Food relationships and niches",
+      "body": "Producers make organic material, usually by photosynthesis. Consumers obtain energy by eating other organisms. Food chains show feeding relationships; food webs show interconnected chains. A niche describes an organism’s role, including resources it needs and its interactions with other organisms."
+    },
+    {
+      "heading": "Competition and environmental factors",
+      "body": "Competition occurs when resources are limited. Intraspecific competition is between members of the same species and can involve all resources they require. Interspecific competition is between different species and may involve one or a few resources. Biotic factors include predation, disease, grazing and food availability. Abiotic factors include light, moisture, pH and temperature."
+    },
+    {
+      "heading": "Sampling and distribution",
+      "body": "Quadrats estimate abundance or frequency of organisms in a defined area. Transects sample changes across an environmental gradient. Pitfall traps sample some ground-dwelling animals. Sampling methods have limitations and sources of error; use random sampling, repeats and consistent procedures. Indicator species can suggest environmental quality or pollution levels."
+    },
+    {
+      "heading": "Field techniques and identification",
+      "body": "Measure abiotic conditions such as temperature, light intensity, soil moisture and pH using suitable meters or a thermometer. Use quadrats to estimate the abundance or frequency of plants, pitfall traps for some ground-dwelling animals and a transect line to investigate changes across a gradient. A paired-statement key identifies organisms by following choices based on observable features. Consider sources of error, ethical handling and whether the sample represents the habitat."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Classify temperature and predation as environmental factors.",
+      "steps": [
+        "Temperature is non-living, so it is abiotic.",
+        "Predation involves interactions between organisms, so it is biotic."
+      ],
+      "answer": "Predation involves interactions between organisms, so it is biotic.",
+      "check": "Abiotic means non-living; biotic means living."
+    },
+    {
+      "prompt": "Explain why random quadrat sampling is useful.",
+      "steps": [
+        "Random placement reduces the chance that the investigator chooses only convenient or visibly rich areas.",
+        "Repeats provide more data and help estimate variation.",
+        "A mean can be calculated to estimate abundance across the habitat."
+      ],
+      "answer": "A mean can be calculated to estimate abundance across the habitat.",
+      "check": "Random sampling reduces selection bias but does not remove every source of error."
+    },
+    {
+      "prompt": "A student wants to investigate how plant abundance changes from a path into a woodland. Suggest a suitable sampling method.",
+      "steps": [
+        "Lay a transect line from the path into the woodland.",
+        "Place quadrats at regular intervals along the line.",
+        "Record the number or percentage cover of the plant species in each quadrat.",
+        "Repeat transects in different locations and compare the results."
+      ],
+      "answer": "Use a transect with quadrats at regular intervals and repeat it in several locations.",
+      "check": "The method samples change along an environmental gradient and includes repeats."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Defining an ecosystem as only the organisms.",
+      "correction": "An ecosystem includes organisms and the non-living environment."
+    },
+    {
+      "mistake": "Calling temperature a biotic factor.",
+      "correction": "Temperature is abiotic because it is non-living."
+    },
+    {
+      "mistake": "Using a quadrat to sample mobile animals as if it counts all of them.",
+      "correction": "Choose a method suited to the organism; pitfall traps may sample some mobile ground animals."
+    },
+    {
+      "mistake": "Assuming one sample represents the whole habitat.",
+      "correction": "Use suitable sampling design, repeats and representative locations."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is a population?",
+      "back": "All individuals of one species in an area."
+    },
+    {
+      "front": "What is a niche?",
+      "back": "The role of an organism in its community."
+    },
+    {
+      "front": "Give one abiotic factor.",
+      "back": "Light, temperature, moisture or pH."
+    },
+    {
+      "front": "What is intraspecific competition?",
+      "back": "Competition between individuals of the same species."
+    },
+    {
+      "front": "What does a quadrat help estimate?",
+      "back": "Abundance or frequency of organisms in a defined area."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "biology-ecosystems-and-distribution-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Distinguish biotic and abiotic factors and give one example of each.",
+      "expectedAnswer": "Biotic is living (e.g. predation); abiotic is non-living (e.g. temperature).",
+      "hint": "Definition and valid example for both.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Definition and valid example for both."
+    },
+    {
+      "id": "biology-ecosystems-and-distribution-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain the difference between a population and a community.",
+      "expectedAnswer": "Population is one species in an area; community is all populations in the area.",
+      "hint": "Mention one species versus multiple populations.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Mention one species versus multiple populations."
+    },
+    {
+      "id": "biology-ecosystems-and-distribution-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State two ways to improve the reliability of quadrat sampling.",
+      "expectedAnswer": "Use random placement and repeat samples; use a consistent quadrat size and method.",
+      "hint": "Any two valid improvements.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Any two valid improvements."
+    },
+    {
+      "id": "biology-ecosystems-and-distribution-q4-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "What does an indicator species tell us?",
+      "expectedAnswer": "Its presence or absence can indicate environmental quality or pollution.",
+      "hint": "Link species occurrence to environmental conditions.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Link species occurrence to environmental conditions."
+    },
+    {
+      "id": "biology-ecosystems-and-distribution-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which is an abiotic factor?",
+      "options": [
+        "Soil moisture",
+        "Predation",
+        "Disease",
+        "Competition"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Soil moisture",
+      "hint": "Abiotic factors are non-living.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Soil moisture is a non-living environmental factor."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key terms and process sequence, then answer one question without help. Explain the biological reason for each step and check your answer against the evidence.",
+  "curriculumAlignment": {
+    "specification": "National 5 Biology, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/foi-26-27-178-2026-06-n5-course-spec-biology.pdf",
+    "pageReferences": [
+      10,
+      11,
+      12
+    ],
+    "scopeReferences": [
+      "Cell biology",
+      "Biology: multicellular organisms",
+      "Biology: life on Earth",
+      "Apparatus and techniques where relevant"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed scope, apparatus/technique coverage and depth require review against the current specification and course support notes."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Biology, June 2026 version 5.0."
+  ],
+  "apparatusAndTechniques": [
+    "Quadrat: sample plant abundance/frequency.",
+    "Pitfall trap: sample some ground-dwelling invertebrates.",
+    "Transect line: sample distribution across an environmental gradient.",
+    "Light/moisture meter, pH meter and thermometer: measure abiotic factors.",
+    "Paired-statement key: identify organisms using observable features."
+  ]
+}

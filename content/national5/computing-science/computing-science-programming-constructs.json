@@ -1,0 +1,238 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Computing Science",
+  "topicId": "computing-science-programming-constructs",
+  "topicTitle": "Programming constructs",
+  "contentId": "n5-computing-science-programming-constructs-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to the National 5 Computing Science course specification, May 2023 version 3.0, and January 2026 course-support mapping version 4. Qualified Computing Science teacher review remains required."
+  },
+  "learningObjectives": [
+    "Use assignment and arithmetic expressions.",
+    "Use sequence, selection and iteration constructs.",
+    "Use logical operators and predefined functions.",
+    "Implement input validation, running totals and array traversal."
+  ],
+  "prerequisiteKnowledge": [
+    "Use precise computing terminology.",
+    "Trace program statements in execution order.",
+    "Follow safe and responsible computing practices."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Sequence",
+      "definition": "Instructions executed in order."
+    },
+    {
+      "term": "Selection",
+      "definition": "A construct that chooses a path based on a condition."
+    },
+    {
+      "term": "Iteration",
+      "definition": "Repeating instructions using a loop."
+    },
+    {
+      "term": "Condition",
+      "definition": "An expression that evaluates to True or False."
+    },
+    {
+      "term": "Running total",
+      "definition": "A variable updated repeatedly to accumulate a sum."
+    },
+    {
+      "term": "Input validation",
+      "definition": "Checking that entered data meets specified rules."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Sequence and expressions",
+      "body": "A program executes statements in sequence unless a selection or iteration construct changes the flow. Assignment stores a value. Arithmetic operators include addition, subtraction, multiplication, division and exponentiation. String concatenation joins strings together."
+    },
+    {
+      "heading": "Selection and logical operators",
+      "body": "An IF statement selects code based on a condition. Conditions use comparison operators such as <, >, <=, >=, == and !=. Complex conditions combine tests with AND, OR and NOT. Use brackets where they improve clarity."
+    },
+    {
+      "heading": "Iteration",
+      "body": "A fixed loop repeats a known number of times. A conditional loop repeats while or until a condition changes. Avoid infinite loops by ensuring that the loop condition can eventually become false. A loop can traverse a 1D array or maintain a running total."
+    },
+    {
+      "heading": "Predefined functions and standard algorithms",
+      "body": "The course expects use of predefined functions such as random, round and length (len in Python). Input validation checks data before it is used. A running total adds values as they are processed. Array traversal visits each element in turn. Use clear identifiers and comments."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Calculate the total of the values in a list.",
+      "steps": [
+        "Set total = 0.",
+        "For each value in the list, add it to total.",
+        "After the loop, output total."
+      ],
+      "answer": "After the loop, output total.",
+      "check": "The running total contains the sum of all list elements."
+    },
+    {
+      "prompt": "Validate an age so it is between 11 and 18 inclusive.",
+      "steps": [
+        "Input age.",
+        "While age < 11 OR age > 18, ask for age again.",
+        "When the condition is false, accept the value."
+      ],
+      "answer": "When the condition is false, accept the value.",
+      "check": "The accepted range includes 11 and 18; values outside it are rejected."
+    }
+  ],
+  "codeExamples": [
+    {
+      "title": "Running total and array traversal",
+      "language": "python",
+      "code": "scores = [12, 15, 9, 18]\ntotal = 0\nfor score in scores:\n    total = total + score\nprint(total)",
+      "explanation": "The loop visits each element once and adds it to total. The output is 54."
+    },
+    {
+      "title": "Input validation with a conditional loop",
+      "language": "python",
+      "code": "age = int(input(\"Enter age: \"))\nwhile age < 11 or age > 18:\n    age = int(input(\"Enter an age from 11 to 18: \"))\nprint(\"Accepted\")",
+      "explanation": "The loop repeats while the value is outside the inclusive valid range. OR is used because either invalid condition should trigger another input."
+    },
+    {
+      "title": "Predefined functions",
+      "language": "python",
+      "code": "import random\ndice = random.randint(1, 6)\nrounded = round(3.14159, 2)\nname_length = len(\"Schola\")",
+      "explanation": "random generates a value, round rounds a numeric value to a specified number of decimal places, and len returns the number of items or characters."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Using = instead of == in a comparison.",
+      "correction": "Use the equality comparison operator in a condition."
+    },
+    {
+      "mistake": "Creating a running total without initialising it.",
+      "correction": "Set the total to zero before the loop."
+    },
+    {
+      "mistake": "Using AND when either invalid condition should trigger a retry.",
+      "correction": "For age below 11 OR above 18, use OR."
+    },
+    {
+      "mistake": "Writing a loop that never changes its condition.",
+      "correction": "Update the loop variable or condition so the loop can end."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What does selection do?",
+      "back": "Chooses a path based on a condition."
+    },
+    {
+      "front": "What does iteration do?",
+      "back": "Repeats instructions."
+    },
+    {
+      "front": "What is a running total?",
+      "back": "A variable that accumulates values in a loop."
+    },
+    {
+      "front": "What does len() return in Python?",
+      "back": "The number of items/characters in a sequence."
+    },
+    {
+      "front": "Which logical operator is true if either condition is true?",
+      "back": "OR."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "computing-science-programming-constructs-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "What is the output of `round(4.678, 1)` in Python?",
+      "expectedAnswer": "4.7",
+      "hint": "Round to one decimal place.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Round to one decimal place."
+    },
+    {
+      "id": "computing-science-programming-constructs-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Why must a running total be initialised before a loop?",
+      "expectedAnswer": "So it starts from a known value, usually zero, before values are added.",
+      "hint": "Mention initial value and accumulation.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Mention initial value and accumulation."
+    },
+    {
+      "id": "computing-science-programming-constructs-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Write a condition that is true when score is between 0 and 100 inclusive.",
+      "expectedAnswer": "score >= 0 and score <= 100",
+      "hint": "Both lower and upper limits must be satisfied.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Both lower and upper limits must be satisfied."
+    },
+    {
+      "id": "computing-science-programming-constructs-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which construct repeats a block of code?",
+      "options": [
+        "Iteration",
+        "Selection",
+        "Assignment",
+        "Concatenation"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Iteration",
+      "hint": "It uses a loop.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Iteration repeats instructions."
+    }
+  ],
+  "revisionPrompt": "Practise by tracing an algorithm, explaining a design choice or writing a short code/query fragment. Check syntax, data types, test cases, expected output and the requirements of the problem.",
+  "curriculumAlignment": {
+    "specification": "National 5 Computing Science Course Specification, May 2023 version 3.0; course support mapping January 2026 version 4",
+    "specificationEdition": "May 2023 version 3.0; support mapping January 2026 version 4",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/56919.html",
+    "pageReferences": [
+      6,
+      7
+    ],
+    "scopeReferences": [
+      "Software design and development",
+      "Computer systems",
+      "Database design and development",
+      "Web design and development"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 4,
+    "flashcardCount": 5,
+    "codeExampleCount": 1,
+    "limitations": [
+      "Original Schola learning and practice content, not official past-paper questions or marking instructions.",
+      "Code examples are instructional snippets and have not been executed as a complete production application.",
+      "Topic-level mapping is provisional and requires teacher review against the current specification and support mapping."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, code snippets, flashcards and questions authored for Schola.",
+    "Specification source: National 5 Computing Science Course Specification, May 2023 version 3.0; course-support mapping January 2026 version 4."
+  ]
+}

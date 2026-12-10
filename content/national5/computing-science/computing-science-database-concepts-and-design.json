@@ -1,0 +1,220 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Computing Science",
+  "topicId": "computing-science-database-concepts-and-design",
+  "topicTitle": "Database concepts and design",
+  "contentId": "n5-computing-science-database-concepts-and-design-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to the National 5 Computing Science course specification, May 2023 version 3.0, and January 2026 course-support mapping version 4. Qualified Computing Science teacher review remains required."
+  },
+  "learningObjectives": [
+    "Identify entities, attributes and one-to-many relationships.",
+    "Use primary and foreign keys to link tables.",
+    "Describe data dictionaries and validation rules.",
+    "Explain key UK GDPR data-protection principles."
+  ],
+  "prerequisiteKnowledge": [
+    "Use precise computing terminology.",
+    "Trace program statements in execution order.",
+    "Follow safe and responsible computing practices."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Entity",
+      "definition": "A person, place, object or event about which data is stored."
+    },
+    {
+      "term": "Attribute",
+      "definition": "A property or field describing an entity."
+    },
+    {
+      "term": "Primary key",
+      "definition": "A field that uniquely identifies each record in a table."
+    },
+    {
+      "term": "Foreign key",
+      "definition": "A field referencing a primary key in another table."
+    },
+    {
+      "term": "Referential integrity",
+      "definition": "Ensuring foreign-key values match valid records in the related table."
+    },
+    {
+      "term": "Data dictionary",
+      "definition": "Documentation describing fields, types, sizes and validation rules."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Relational database structure",
+      "body": "A relational database stores data in tables. Each table represents an entity, each row is a record and each column is an attribute. A primary key uniquely identifies each record. A foreign key links a record to a related table."
+    },
+    {
+      "heading": "Entity-relationship diagrams",
+      "body": "An entity-relationship diagram shows entities, their attributes and relationships. A one-to-many relationship means one record in the first entity can be related to many records in the second, while each record in the second relates to one record in the first."
+    },
+    {
+      "heading": "Data dictionaries and validation",
+      "body": "A data dictionary records entity and attribute names, primary and foreign keys, data type (text, number, date, time or Boolean), field size and validation. Validation rules include presence checks, restricted choice, field length and range checks. Validation checks that data meets rules; verification checks that data has been entered or copied accurately."
+    },
+    {
+      "heading": "Data protection",
+      "body": "UK GDPR principles require personal data to be processed lawfully, fairly and transparently; used for declared purposes; limited to what is needed; accurate; not kept longer than necessary; and held securely. Collect only necessary data and protect access."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Design a one-to-many relationship for customers and orders.",
+      "steps": [
+        "Create a Customer table with CustomerID as primary key.",
+        "Create an Order table with OrderID as primary key.",
+        "Add CustomerID as a foreign key in Order.",
+        "One customer can have many orders; each order belongs to one customer."
+      ],
+      "answer": "One customer can have many orders; each order belongs to one customer.",
+      "check": "The foreign key is stored on the many side of the relationship."
+    },
+    {
+      "prompt": "Choose a validation rule for a field that must contain a date after 1 January 2020.",
+      "steps": [
+        "The field type should be date.",
+        "A range check can require the date to be later than 01/01/2020.",
+        "The rule rejects dates outside the permitted range."
+      ],
+      "answer": "The rule rejects dates outside the permitted range.",
+      "check": "The data dictionary should document the field type and range validation."
+    }
+  ],
+  "codeExamples": [],
+  "commonMistakes": [
+    {
+      "mistake": "Using a foreign key as the unique identifier for its own table.",
+      "correction": "The primary key uniquely identifies the record; the foreign key references another table."
+    },
+    {
+      "mistake": "Placing the foreign key on the one side.",
+      "correction": "In a one-to-many relationship, the foreign key is normally in the many-side table."
+    },
+    {
+      "mistake": "Confusing validation and verification.",
+      "correction": "Validation checks rules; verification checks accurate transfer or entry."
+    },
+    {
+      "mistake": "Collecting unnecessary personal data.",
+      "correction": "UK GDPR requires data minimisation and purpose limitation."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What does a primary key do?",
+      "back": "Uniquely identifies each record."
+    },
+    {
+      "front": "What does a foreign key do?",
+      "back": "References a primary key in another table."
+    },
+    {
+      "front": "What is a one-to-many relationship?",
+      "back": "One record is linked to many records in another table."
+    },
+    {
+      "front": "What is a presence check?",
+      "back": "Checks that a required field is not left blank."
+    },
+    {
+      "front": "What is data minimisation?",
+      "back": "Collecting only data needed for the declared purpose."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "computing-science-database-concepts-and-design-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "In a one-to-many customer/order database, where should CustomerID be stored as a foreign key?",
+      "expectedAnswer": "In the Order table.",
+      "hint": "The foreign key is placed on the many side.",
+      "markingGuidance": "Award up to 1 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "The foreign key is placed on the many side."
+    },
+    {
+      "id": "computing-science-database-concepts-and-design-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Give two data dictionary details other than field name.",
+      "expectedAnswer": "Data type, field size, key status or validation rule.",
+      "hint": "Any two valid details.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Any two valid details."
+    },
+    {
+      "id": "computing-science-database-concepts-and-design-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Distinguish validation from verification.",
+      "expectedAnswer": "Validation checks data against rules; verification checks data was entered or copied accurately.",
+      "hint": "Define both processes.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Define both processes."
+    },
+    {
+      "id": "computing-science-database-concepts-and-design-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which field uniquely identifies each record in a table?",
+      "options": [
+        "Primary key",
+        "Foreign key",
+        "Validation rule",
+        "Attribute size"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Primary key",
+      "hint": "It must be unique for every record.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "A primary key uniquely identifies a record."
+    }
+  ],
+  "revisionPrompt": "Practise by tracing an algorithm, explaining a design choice or writing a short code/query fragment. Check syntax, data types, test cases, expected output and the requirements of the problem.",
+  "curriculumAlignment": {
+    "specification": "National 5 Computing Science Course Specification, May 2023 version 3.0; course support mapping January 2026 version 4",
+    "specificationEdition": "May 2023 version 3.0; support mapping January 2026 version 4",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/56919.html",
+    "pageReferences": [
+      10,
+      11
+    ],
+    "scopeReferences": [
+      "Software design and development",
+      "Computer systems",
+      "Database design and development",
+      "Web design and development"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 4,
+    "flashcardCount": 5,
+    "codeExampleCount": 0,
+    "limitations": [
+      "Original Schola learning and practice content, not official past-paper questions or marking instructions.",
+      "Code examples are instructional snippets and have not been executed as a complete production application.",
+      "Topic-level mapping is provisional and requires teacher review against the current specification and support mapping."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, code snippets, flashcards and questions authored for Schola.",
+    "Specification source: National 5 Computing Science Course Specification, May 2023 version 3.0; course-support mapping January 2026 version 4."
+  ]
+}

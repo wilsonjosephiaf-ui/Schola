@@ -1,0 +1,228 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Chemistry",
+  "topicId": "chemistry-plastics-and-polymers",
+  "topicTitle": "Plastics and polymers",
+  "contentId": "n5-chemistry-plastics-and-polymers-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Chemistry course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Define monomers and polymers.",
+    "Explain addition polymerisation of unsaturated monomers.",
+    "Identify repeating units in polymer structures.",
+    "Draw a polymer repeating unit from a monomer and vice versa."
+  ],
+  "prerequisiteKnowledge": [
+    "Use chemical symbols and formulae accurately.",
+    "Show working in calculations and include units.",
+    "Follow laboratory safety instructions and identify hazards."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Polymer",
+      "definition": "A long-chain molecule made by joining many monomers."
+    },
+    {
+      "term": "Monomer",
+      "definition": "A small molecule that can join with others to form a polymer."
+    },
+    {
+      "term": "Addition polymerisation",
+      "definition": "A reaction joining unsaturated monomers to form a polymer."
+    },
+    {
+      "term": "Repeating unit",
+      "definition": "The shortest section of a polymer chain that repeats to form the chain."
+    },
+    {
+      "term": "Unsaturated",
+      "definition": "Containing a carbon-carbon double bond."
+    },
+    {
+      "term": "Polyethene",
+      "definition": "An addition polymer formed from ethene."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Polymers and monomers",
+      "body": "Plastics are examples of polymers. A polymer is a long-chain molecule formed by joining a large number of small molecules called monomers. The properties of a polymer depend on its structure and the monomer(s) used."
+    },
+    {
+      "heading": "Addition polymerisation",
+      "body": "Addition polymerisation joins unsaturated monomers, usually containing a carbon-carbon double bond. The double bond opens and monomers link together to form a long chain. No small molecule is eliminated in addition polymerisation."
+    },
+    {
+      "heading": "Repeating units",
+      "body": "A repeating unit is the shortest section of the polymer chain which, if repeated, produces the complete chain apart from end groups. For an alkene monomer, change the C=C double bond to a single bond and show the continuation bonds at each end of the repeating unit."
+    },
+    {
+      "heading": "Drawing monomers and polymers",
+      "body": "Given a monomer, draw the repeating unit by opening the double bond and adding single bonds extending from each carbon. Given a polymer repeating unit, identify the two backbone atoms and restore a double bond between them to obtain the alkene monomer. Check carbon valency is four."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Draw the repeating unit formed from ethene.",
+      "steps": [
+        "Ethene is CH₂=CH₂.",
+        "Open the C=C double bond to a single bond.",
+        "Add a continuation bond at each end of the two-carbon unit.",
+        "Repeating unit: [−CH₂−CH₂−]ₙ."
+      ],
+      "answer": "Repeating unit: [−CH₂−CH₂−]ₙ.",
+      "check": "Each carbon has two hydrogens and two bonds to the chain."
+    },
+    {
+      "prompt": "Identify the monomer for a polymer repeating unit −CH₂−CHCl−.",
+      "steps": [
+        "The backbone contains two carbon atoms joined by a single bond.",
+        "Restore a double bond between the two carbon atoms.",
+        "The monomer is CH₂=CHCl (chloroethene)."
+      ],
+      "answer": "The monomer is CH₂=CHCl (chloroethene).",
+      "check": "The side group Cl remains attached to the same carbon."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Leaving the double bond in the polymer backbone.",
+      "correction": "Addition polymerisation opens the monomer C=C bond to form single bonds in the chain."
+    },
+    {
+      "mistake": "Drawing continuation bonds on only one end.",
+      "correction": "A repeating unit connects to the next unit at both ends."
+    },
+    {
+      "mistake": "Changing side groups when reconstructing the monomer.",
+      "correction": "Keep substituents attached to the same carbon when restoring the double bond."
+    },
+    {
+      "mistake": "Calling a polymer a monomer.",
+      "correction": "The monomer is the small starting molecule; the polymer is the long chain product."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is a monomer?",
+      "back": "A small molecule that joins to form a polymer."
+    },
+    {
+      "front": "What is a polymer?",
+      "back": "A long-chain molecule made from many monomers."
+    },
+    {
+      "front": "What type of bond opens in alkene addition polymerisation?",
+      "back": "The carbon-carbon double bond."
+    },
+    {
+      "front": "What is a repeating unit?",
+      "back": "The shortest section repeated along a polymer chain."
+    },
+    {
+      "front": "What polymer forms from ethene?",
+      "back": "Polyethene."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "chemistry-plastics-and-polymers-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Name the monomer used to make polypropene.",
+      "expectedAnswer": "Propene",
+      "hint": "The polymer name comes from the alkene monomer propene.",
+      "markingGuidance": "Award up to 1 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "The polymer name comes from the alkene monomer propene."
+    },
+    {
+      "id": "chemistry-plastics-and-polymers-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Describe addition polymerisation.",
+      "expectedAnswer": "Unsaturated monomers join as their C=C double bonds open, forming a long-chain polymer.",
+      "hint": "Mention unsaturated monomer, double-bond opening and chain formation.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Mention unsaturated monomer, double-bond opening and chain formation."
+    },
+    {
+      "id": "chemistry-plastics-and-polymers-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Draw or describe the repeating unit of propene, CH₂=CHCH₃.",
+      "expectedAnswer": "[−CH₂−CH(CH₃)−]ₙ",
+      "hint": "Open the double bond and keep the methyl side group attached to the second carbon.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Open the double bond and keep the methyl side group attached to the second carbon."
+    },
+    {
+      "id": "chemistry-plastics-and-polymers-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "What is the difference between a monomer and a repeating unit?",
+      "expectedAnswer": "A monomer is the starting molecule; a repeating unit is the shortest structural section repeated in the polymer.",
+      "hint": "Distinguish starting molecule from polymer segment.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Distinguish starting molecule from polymer segment."
+    },
+    {
+      "id": "chemistry-plastics-and-polymers-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which feature is required for addition polymerisation of an alkene?",
+      "options": [
+        "A carbon-carbon double bond",
+        "An ionic lattice",
+        "A metal ion",
+        "A carboxyl group"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "A carbon-carbon double bond",
+      "hint": "The double bond opens to form links in the chain.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Addition polymerisation uses unsaturated monomers with a C=C bond."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions, formulae and reaction patterns. Work through one calculation or equation without help, include units and check atoms, charges and significant figures.",
+  "curriculumAlignment": {
+    "specification": "National 5 Chemistry, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-chemistry.pdf",
+    "pageReferences": [
+      16,
+      17
+    ],
+    "scopeReferences": [
+      "Chemical changes and structure",
+      "Nature’s chemistry",
+      "Chemistry in society",
+      "Scientific inquiry and practical analysis"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "apparatusAndTechniques": [],
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed depth, apparatus and practical-skill coverage require review against the current specification and data booklet."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Chemistry, June 2026 version 5.0."
+  ]
+}

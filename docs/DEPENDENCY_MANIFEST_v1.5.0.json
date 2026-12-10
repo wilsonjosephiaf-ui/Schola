@@ -1,0 +1,19 @@
+{
+  "application": "Schola",
+  "version": "1.5.0",
+  "runtime": "Electron",
+  "packageManager": "npm",
+  "dependencies": [
+    {
+      "name": "electron",
+      "declaredRange": "^35.0.0",
+      "lockedVersion": "35.7.5"
+    },
+    {
+      "name": "electron-builder",
+      "declaredRange": "^26.0.12",
+      "lockedVersion": "26.18.0"
+    }
+  ],
+  "note": "Snapshot of direct dependencies; transitive dependencies are recorded in package-lock.json."
+}

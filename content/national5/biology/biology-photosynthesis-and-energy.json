@@ -1,0 +1,242 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Biology",
+  "topicId": "biology-photosynthesis-and-energy",
+  "topicTitle": "Photosynthesis and energy",
+  "contentId": "n5-biology-photosynthesis-and-energy-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Biology course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Describe the two stages of photosynthesis.",
+    "Explain the roles of chlorophyll, light, water and carbon dioxide.",
+    "Interpret limiting-factor graphs.",
+    "Explain how glucose is used or stored by plants."
+  ],
+  "prerequisiteKnowledge": [
+    "Use accurate biological vocabulary.",
+    "Understand that biological processes involve structures, substances and changes.",
+    "Read diagrams, data and question command words carefully."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Photosynthesis",
+      "definition": "A process that converts light energy into chemical energy stored in sugars."
+    },
+    {
+      "term": "Chlorophyll",
+      "definition": "A green pigment that absorbs light energy."
+    },
+    {
+      "term": "Light reactions",
+      "definition": "The stage where light energy is trapped and converted to chemical energy, with water split."
+    },
+    {
+      "term": "Carbon fixation",
+      "definition": "Enzyme-controlled reactions using carbon dioxide, hydrogen and ATP to produce sugar."
+    },
+    {
+      "term": "Limiting factor",
+      "definition": "A factor in shortest supply that restricts the rate of a process."
+    },
+    {
+      "term": "Starch",
+      "definition": "A storage carbohydrate made from glucose in plants."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Overview of photosynthesis",
+      "body": "Photosynthesis converts light energy into chemical energy stored in sugars. It takes place in chloroplasts. Chlorophyll absorbs light energy. The process has two linked stages: light reactions and carbon fixation."
+    },
+    {
+      "heading": "Light reactions",
+      "body": "Light energy trapped by chlorophyll is converted into chemical energy used to generate ATP. Water is split, producing hydrogen and oxygen. Oxygen diffuses out of the cell. ATP and hydrogen are used in the next stage."
+    },
+    {
+      "heading": "Carbon fixation and products",
+      "body": "Carbon fixation is a series of enzyme-controlled reactions that use hydrogen and ATP from the light reactions with carbon dioxide to produce sugar. Sugar can be used in respiration or converted into starch for storage and cellulose for cell walls."
+    },
+    {
+      "heading": "Limiting factors",
+      "body": "Carbon dioxide concentration, light intensity and temperature can limit photosynthesis. Increasing a limiting factor can increase the rate until another factor becomes limiting. Temperature affects enzyme-controlled reactions; very high temperatures can reduce the rate by affecting enzymes. Use graph axes and units carefully when interpreting results."
+    },
+    {
+      "heading": "Investigating the rate of photosynthesis",
+      "body": "The rate of photosynthesis can be estimated by measuring oxygen production over a set time or by another suitable indicator. Change one factor, such as light intensity, while controlling temperature, carbon dioxide availability and the size or amount of photosynthetic material. Repeat measurements and calculate a mean. If using lamp distance to vary light intensity, keep other conditions constant and avoid heating the sample."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "A plant is kept in darkness. Explain why photosynthesis stops.",
+      "steps": [
+        "Light is needed for chlorophyll to trap energy in the light reactions.",
+        "Without light, ATP and hydrogen are not produced by the light reactions.",
+        "Carbon fixation cannot continue at its normal rate, so sugar production stops."
+      ],
+      "answer": "Carbon fixation cannot continue at its normal rate, so sugar production stops.",
+      "check": "Respiration can still occur in darkness."
+    },
+    {
+      "prompt": "A graph shows photosynthesis rate rises with light intensity then levels off. Explain the plateau.",
+      "steps": [
+        "At low light intensity, light is a limiting factor.",
+        "As light intensity rises, the rate increases.",
+        "At the plateau, another factor such as carbon dioxide concentration or temperature limits the rate."
+      ],
+      "answer": "At the plateau, another factor such as carbon dioxide concentration or temperature limits the rate.",
+      "check": "A limiting factor is the factor currently in shortest supply."
+    },
+    {
+      "prompt": "A plant produces 24 cm³ of oxygen in 8 minutes. Calculate the mean oxygen production rate.",
+      "steps": [
+        "Rate = volume of oxygen ÷ time.",
+        "Rate = 24 cm³ ÷ 8 min.",
+        "Rate = 3 cm³ min⁻¹."
+      ],
+      "answer": "3 cm³ min⁻¹.",
+      "check": "At this mean rate, 3 × 8 = 24 cm³."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Saying photosynthesis stores energy in oxygen.",
+      "correction": "Energy is stored in sugars; oxygen is released from water splitting."
+    },
+    {
+      "mistake": "Saying carbon fixation is the light reaction.",
+      "correction": "Light reactions trap energy; carbon fixation uses ATP and hydrogen with carbon dioxide to make sugar."
+    },
+    {
+      "mistake": "Assuming increasing light always increases rate.",
+      "correction": "Another factor may become limiting, causing a plateau."
+    },
+    {
+      "mistake": "Confusing starch and cellulose roles.",
+      "correction": "Starch is storage; cellulose is structural in plant cell walls."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Where does photosynthesis occur?",
+      "back": "Chloroplasts."
+    },
+    {
+      "front": "What pigment absorbs light?",
+      "back": "Chlorophyll."
+    },
+    {
+      "front": "What gas is released when water is split?",
+      "back": "Oxygen."
+    },
+    {
+      "front": "What is the role of ATP in carbon fixation?",
+      "back": "It supplies chemical energy."
+    },
+    {
+      "front": "What is starch used for?",
+      "back": "Storage of carbohydrate."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "biology-photosynthesis-and-energy-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Name the two stages of photosynthesis.",
+      "expectedAnswer": "Light reactions and carbon fixation.",
+      "hint": "Both stages are required.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Both stages are required."
+    },
+    {
+      "id": "biology-photosynthesis-and-energy-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Describe what happens to water during the light reactions.",
+      "expectedAnswer": "Water is split, producing hydrogen and oxygen; oxygen diffuses out of the cell.",
+      "hint": "Include splitting and products.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Include splitting and products."
+    },
+    {
+      "id": "biology-photosynthesis-and-energy-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why a rise in carbon dioxide concentration may increase photosynthesis rate.",
+      "expectedAnswer": "Carbon dioxide is a raw material for carbon fixation; more available CO₂ can increase sugar production until another factor limits the rate.",
+      "hint": "Link CO₂ availability to carbon fixation and limitation.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Link CO₂ availability to carbon fixation and limitation."
+    },
+    {
+      "id": "biology-photosynthesis-and-energy-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State two ways plants use the sugar produced by photosynthesis.",
+      "expectedAnswer": "Respiration or conversion to starch for storage or cellulose for cell walls.",
+      "hint": "Any two valid uses.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Any two valid uses."
+    },
+    {
+      "id": "biology-photosynthesis-and-energy-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which gas is released during the light reactions?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Oxygen",
+      "hint": "Water is split in this stage.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Oxygen is released when water is split during the light reactions."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key terms and process sequence, then answer one question without help. Explain the biological reason for each step and check your answer against the evidence.",
+  "curriculumAlignment": {
+    "specification": "National 5 Biology, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/foi-26-27-178-2026-06-n5-course-spec-biology.pdf",
+    "pageReferences": [
+      10
+    ],
+    "scopeReferences": [
+      "Cell biology",
+      "Biology: multicellular organisms",
+      "Biology: life on Earth",
+      "Apparatus and techniques where relevant"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed scope, apparatus/technique coverage and depth require review against the current specification and course support notes."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Biology, June 2026 version 5.0."
+  ],
+  "apparatusAndTechniques": [
+    "Measure photosynthesis rate by recording oxygen production or another suitable rate indicator while controlling light intensity, carbon dioxide availability and temperature."
+  ]
+}

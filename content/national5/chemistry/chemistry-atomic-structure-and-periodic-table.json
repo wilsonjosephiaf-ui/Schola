@@ -1,0 +1,228 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Chemistry",
+  "topicId": "chemistry-atomic-structure-and-periodic-table",
+  "topicTitle": "Atomic structure and periodic table",
+  "contentId": "n5-chemistry-atomic-structure-and-periodic-table-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Chemistry course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Describe protons, neutrons and electrons and their relative charges.",
+    "Calculate numbers of subatomic particles from nuclide notation.",
+    "Write electron arrangements for the first 20 elements.",
+    "Explain how groups relate to outer electrons and chemical properties."
+  ],
+  "prerequisiteKnowledge": [
+    "Use chemical symbols and formulae accurately.",
+    "Show working in calculations and include units.",
+    "Follow laboratory safety instructions and identify hazards."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Atomic number",
+      "definition": "The number of protons in the nucleus."
+    },
+    {
+      "term": "Mass number",
+      "definition": "The total number of protons and neutrons."
+    },
+    {
+      "term": "Isotope",
+      "definition": "Atoms of the same element with the same proton number but different neutron numbers."
+    },
+    {
+      "term": "Electron arrangement",
+      "definition": "The distribution of electrons in energy levels."
+    },
+    {
+      "term": "Group",
+      "definition": "A vertical column in the periodic table."
+    },
+    {
+      "term": "Relative atomic mass",
+      "definition": "The weighted mean mass of an element’s atoms compared with the carbon-12 scale."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Subatomic particles",
+      "body": "An atom has a small dense nucleus containing protons and neutrons, with electrons in energy levels around it. A proton has charge +1, a neutron has charge 0 and an electron has charge −1. Protons and neutrons each have approximate relative mass 1; an electron has very little mass."
+    },
+    {
+      "heading": "Atomic and mass numbers",
+      "body": "Atomic number is the number of protons. In a neutral atom, electrons equal protons. Mass number is protons plus neutrons, so neutrons = mass number − atomic number. Isotopes have the same number of protons but different numbers of neutrons."
+    },
+    {
+      "heading": "Nuclide notation and electron arrangements",
+      "body": "Nuclide notation shows mass number and atomic number and may show ionic charge. Use these values to count protons, neutrons and electrons. The first 20 elements have electron arrangements filled in shells in the course pattern, for example sodium is 2,8,1 and calcium is 2,8,8,2."
+    },
+    {
+      "heading": "The periodic table",
+      "body": "Elements are arranged in increasing atomic number. Groups are vertical columns; elements in a group have the same number of outer electrons and similar chemical properties. Periods are horizontal rows and indicate the number of occupied electron shells for the main-group elements. The table helps identify metals and non-metals."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Find the number of protons, neutrons and electrons in neutral chlorine-35 (atomic number 17).",
+      "steps": [
+        "Protons = atomic number = 17.",
+        "Neutral atom: electrons = protons = 17.",
+        "Neutrons = mass number − atomic number = 35 − 17 = 18."
+      ],
+      "answer": "Neutrons = mass number − atomic number = 35 − 17 = 18.",
+      "check": "The totals give mass number 17 + 18 = 35."
+    },
+    {
+      "prompt": "Write the electron arrangement of calcium (atomic number 20).",
+      "steps": [
+        "A neutral calcium atom has 20 electrons.",
+        "Fill the first shell with 2 and the second with 8.",
+        "The remaining 10 fill the third shell with 8 and fourth with 2.",
+        "Arrangement = 2,8,8,2."
+      ],
+      "answer": "Arrangement = 2,8,8,2.",
+      "check": "The total 2 + 8 + 8 + 2 = 20 electrons."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Using mass number as the number of neutrons.",
+      "correction": "Neutrons = mass number minus atomic number."
+    },
+    {
+      "mistake": "Giving a neutral atom a different number of electrons and protons.",
+      "correction": "A neutral atom has equal numbers of protons and electrons."
+    },
+    {
+      "mistake": "Confusing groups and periods.",
+      "correction": "Groups are columns; periods are rows."
+    },
+    {
+      "mistake": "Assuming isotopes have different chemical identities.",
+      "correction": "Isotopes are the same element because they have the same proton number."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is the charge of a neutron?",
+      "back": "0; it is neutral."
+    },
+    {
+      "front": "How do you calculate neutrons?",
+      "back": "Mass number − atomic number."
+    },
+    {
+      "front": "What is an isotope?",
+      "back": "Same proton number, different neutron number."
+    },
+    {
+      "front": "What does a group indicate?",
+      "back": "Same number of outer electrons for main-group elements."
+    },
+    {
+      "front": "Electron arrangement of sodium?",
+      "back": "2,8,1."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "chemistry-atomic-structure-and-periodic-table-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "An ion has 12 protons, 10 electrons and 12 neutrons. State its charge and mass number.",
+      "expectedAnswer": "2+ charge; mass number 24",
+      "hint": "Charge = 12−10 = +2; mass number = 12+12 = 24.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Charge = 12−10 = +2; mass number = 12+12 = 24."
+    },
+    {
+      "id": "chemistry-atomic-structure-and-periodic-table-q2-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Write the electron arrangement for chlorine (atomic number 17).",
+      "expectedAnswer": "2,8,7",
+      "hint": "Place 17 electrons into shells: 2 then 8 then 7.",
+      "markingGuidance": "Award up to 1 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Place 17 electrons into shells: 2 then 8 then 7."
+    },
+    {
+      "id": "chemistry-atomic-structure-and-periodic-table-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why elements in the same group have similar chemical properties.",
+      "expectedAnswer": "They have the same number of outer-shell electrons, which influence bonding and reactions.",
+      "hint": "Link outer electrons to chemical behaviour.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Link outer electrons to chemical behaviour."
+    },
+    {
+      "id": "chemistry-atomic-structure-and-periodic-table-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Define isotopes.",
+      "expectedAnswer": "Atoms of the same element with the same number of protons but different numbers of neutrons.",
+      "hint": "Include same proton number and different neutron number.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Include same proton number and different neutron number."
+    },
+    {
+      "id": "chemistry-atomic-structure-and-periodic-table-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which subatomic particle has a negative charge?",
+      "options": [
+        "Electron",
+        "Proton",
+        "Neutron",
+        "Nucleus"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Electron",
+      "hint": "It occupies energy levels around the nucleus.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Electrons have a charge of −1."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions, formulae and reaction patterns. Work through one calculation or equation without help, include units and check atoms, charges and significant figures.",
+  "curriculumAlignment": {
+    "specification": "National 5 Chemistry, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-chemistry.pdf",
+    "pageReferences": [
+      5,
+      6
+    ],
+    "scopeReferences": [
+      "Chemical changes and structure",
+      "Nature’s chemistry",
+      "Chemistry in society",
+      "Scientific inquiry and practical analysis"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "apparatusAndTechniques": [],
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed depth, apparatus and practical-skill coverage require review against the current specification and data booklet."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Chemistry, June 2026 version 5.0."
+  ]
+}

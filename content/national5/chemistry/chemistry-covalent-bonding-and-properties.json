@@ -1,0 +1,227 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Chemistry",
+  "topicId": "chemistry-covalent-bonding-and-properties",
+  "topicTitle": "Covalent bonding and properties",
+  "contentId": "n5-chemistry-covalent-bonding-and-properties-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Chemistry course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Explain covalent bonding as attraction involving a shared pair of electrons.",
+    "Draw or interpret simple covalent bonding diagrams.",
+    "Recognise common molecular shapes.",
+    "Relate molecular and network structures to physical properties."
+  ],
+  "prerequisiteKnowledge": [
+    "Use chemical symbols and formulae accurately.",
+    "Show working in calculations and include units.",
+    "Follow laboratory safety instructions and identify hazards."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Covalent bond",
+      "definition": "A bond formed when two positive nuclei are held together by attraction to a shared pair of electrons."
+    },
+    {
+      "term": "Molecule",
+      "definition": "A discrete group of atoms joined by covalent bonds."
+    },
+    {
+      "term": "Diatomic molecule",
+      "definition": "A molecule made of two atoms."
+    },
+    {
+      "term": "Molecular substance",
+      "definition": "A substance made of separate molecules."
+    },
+    {
+      "term": "Covalent network",
+      "definition": "A giant structure of atoms joined by covalent bonds."
+    },
+    {
+      "term": "Isomer",
+      "definition": "A compound with the same molecular formula as another but a different structural formula."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "How covalent bonds form",
+      "body": "Covalent bonds form between non-metal atoms. A shared pair of electrons is attracted by both positive nuclei, holding the atoms together. Atoms may share one, two or three pairs, forming single, double or triple covalent bonds. Diagrams show the outer electrons involved in bonding."
+    },
+    {
+      "heading": "Diatomic elements and molecular shapes",
+      "body": "Seven elements exist as diatomic molecules: H₂, N₂, O₂, F₂, Cl₂, Br₂ and I₂. The shape of a simple molecule depends on the number and arrangement of bonds around the central atom. Common shapes include linear, angular, trigonal pyramidal and tetrahedral. Typical examples are CO₂ linear, H₂O angular, NH₃ trigonal pyramidal and CH₄ tetrahedral."
+    },
+    {
+      "heading": "Molecular substances",
+      "body": "Molecular substances have strong covalent bonds within each molecule but weak attractions between molecules. Relatively little energy is needed to overcome the attractions between molecules, so melting and boiling points are usually low. They do not conduct electricity because they lack mobile charged particles."
+    },
+    {
+      "heading": "Covalent network structures",
+      "body": "Covalent network substances contain a giant network of strong covalent bonds. Many have very high melting and boiling points because many strong bonds must be broken. They are insoluble and generally do not conduct electricity because there are no freely moving charged particles."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Explain why a simple molecular substance often has a low boiling point.",
+      "steps": [
+        "Covalent bonds within each molecule are strong.",
+        "When the substance boils, attractions between separate molecules are overcome.",
+        "These intermolecular attractions are relatively weak, so less energy is needed."
+      ],
+      "answer": "These intermolecular attractions are relatively weak, so less energy is needed.",
+      "check": "Boiling does not usually break the covalent bonds within each molecule."
+    },
+    {
+      "prompt": "Identify the shape of methane, CH₄.",
+      "steps": [
+        "Carbon is the central atom.",
+        "It forms four single covalent bonds to four hydrogen atoms.",
+        "The four bonds arrange in a tetrahedral shape."
+      ],
+      "answer": "The four bonds arrange in a tetrahedral shape.",
+      "check": "Four bonding directions around the central atom give a tetrahedral molecule."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Saying the covalent bond itself is weak in a molecular substance.",
+      "correction": "The covalent bonds within molecules are strong; attractions between molecules are weak."
+    },
+    {
+      "mistake": "Saying all covalent substances have low melting points.",
+      "correction": "Giant covalent networks have very high melting points."
+    },
+    {
+      "mistake": "Including noble gases in the seven diatomic elements.",
+      "correction": "The seven diatomic elements are H₂, N₂, O₂, F₂, Cl₂, Br₂ and I₂."
+    },
+    {
+      "mistake": "Confusing molecular and network structures.",
+      "correction": "Molecular substances contain separate molecules; network substances are one giant covalent structure."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Which atoms usually form covalent bonds?",
+      "back": "Non-metal atoms."
+    },
+    {
+      "front": "What is shared in a covalent bond?",
+      "back": "A pair of electrons."
+    },
+    {
+      "front": "Shape of methane?",
+      "back": "Tetrahedral."
+    },
+    {
+      "front": "Why do molecular substances often have low boiling points?",
+      "back": "Weak attractions between molecules are overcome."
+    },
+    {
+      "front": "Do covalent networks usually conduct electricity?",
+      "back": "No, because they lack mobile charged particles."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "chemistry-covalent-bonding-and-properties-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Name the seven diatomic elements.",
+      "expectedAnswer": "H₂, N₂, O₂, F₂, Cl₂, Br₂ and I₂.",
+      "hint": "All seven are required for full marks.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "All seven are required for full marks."
+    },
+    {
+      "id": "chemistry-covalent-bonding-and-properties-q2-v1",
+      "type": "short-answer",
+      "marks": 3,
+      "question": "Explain the difference between molecular and covalent network structures.",
+      "expectedAnswer": "Molecular substances contain separate molecules with weak attractions between them; networks contain a giant structure of strong covalent bonds.",
+      "hint": "Describe the structural difference and bonding.",
+      "markingGuidance": "Award up to 3 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Describe the structural difference and bonding."
+    },
+    {
+      "id": "chemistry-covalent-bonding-and-properties-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State the shape of a water molecule and of methane.",
+      "expectedAnswer": "Water is angular; methane is tetrahedral.",
+      "hint": "Both shapes required.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Both shapes required."
+    },
+    {
+      "id": "chemistry-covalent-bonding-and-properties-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why a covalent network has a high melting point.",
+      "expectedAnswer": "Many strong covalent bonds throughout the giant structure must be broken, requiring substantial energy.",
+      "hint": "Link giant network and strong bonds.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Link giant network and strong bonds."
+    },
+    {
+      "id": "chemistry-covalent-bonding-and-properties-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which molecule has a tetrahedral shape?",
+      "options": [
+        "CH₄",
+        "CO₂",
+        "H₂O",
+        "NH₃"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "CH₄",
+      "hint": "The central atom has four bonding pairs.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Methane has four bonding pairs arranged tetrahedrally."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions, formulae and reaction patterns. Work through one calculation or equation without help, include units and check atoms, charges and significant figures.",
+  "curriculumAlignment": {
+    "specification": "National 5 Chemistry, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-chemistry.pdf",
+    "pageReferences": [
+      6,
+      7
+    ],
+    "scopeReferences": [
+      "Chemical changes and structure",
+      "Nature’s chemistry",
+      "Chemistry in society",
+      "Scientific inquiry and practical analysis"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "apparatusAndTechniques": [],
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed depth, apparatus and practical-skill coverage require review against the current specification and data booklet."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Chemistry, June 2026 version 5.0."
+  ]
+}

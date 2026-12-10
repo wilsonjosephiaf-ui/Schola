@@ -1,0 +1,219 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Computing Science",
+  "topicId": "computing-science-web-testing-and-evaluation",
+  "topicTitle": "Web testing and evaluation",
+  "contentId": "n5-computing-science-web-testing-and-evaluation-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to the National 5 Computing Science course specification, May 2023 version 3.0, and January 2026 course-support mapping version 4. Qualified Computing Science teacher review remains required."
+  },
+  "learningObjectives": [
+    "Test links, navigation, media and consistency across web pages.",
+    "Compare a finished website with its wireframe and user requirements.",
+    "Identify usability and accessibility improvements.",
+    "Evaluate fitness for purpose."
+  ],
+  "prerequisiteKnowledge": [
+    "Use precise computing terminology.",
+    "Trace program statements in execution order.",
+    "Follow safe and responsible computing practices."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Functional test",
+      "definition": "A test checking that a feature works as intended."
+    },
+    {
+      "term": "Usability",
+      "definition": "How easily users can complete tasks."
+    },
+    {
+      "term": "Accessibility",
+      "definition": "How usable a system is for people with different needs and abilities."
+    },
+    {
+      "term": "Compatibility",
+      "definition": "How well a website works across browsers, devices and screen sizes."
+    },
+    {
+      "term": "Prototype",
+      "definition": "An early model used to test design ideas."
+    },
+    {
+      "term": "Fitness for purpose",
+      "definition": "How well a solution meets its intended requirements."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Functional website testing",
+      "body": "Test that internal and external links open the correct pages, navigation works, and text, images, audio and video display or play correctly. Test forms and interactive elements using normal, extreme and invalid input where appropriate."
+    },
+    {
+      "heading": "Comparing with the design",
+      "body": "Check the implemented pages against the wireframe: layout, navigation, relative positioning of media, readability and consistency. Record differences and decide whether they are errors or justified improvements based on user feedback."
+    },
+    {
+      "heading": "Usability and accessibility",
+      "body": "Use clear headings, readable contrast, descriptive link text, alternative text for meaningful images and controls that can be used with a keyboard. Check that the layout remains understandable on different screen sizes and that media does not obscure content."
+    },
+    {
+      "heading": "Evaluation",
+      "body": "Evaluate fitness for purpose by considering whether user requirements are met, outputs are accurate, navigation is clear and the site is consistent. Use test results and user feedback as evidence. Recommend specific improvements rather than vague statements."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Create a test plan for a website navigation menu.",
+      "steps": [
+        "Test every menu link and confirm it opens the intended page.",
+        "Test links from each page, not only the home page.",
+        "Test keyboard access and focus visibility.",
+        "Record expected and actual results and fix failures."
+      ],
+      "answer": "Record expected and actual results and fix failures.",
+      "check": "A complete test checks correct destinations, consistent navigation and keyboard usability."
+    },
+    {
+      "prompt": "A video works on a desktop but not on a phone. Identify the issue and a test.",
+      "steps": [
+        "The website may have a compatibility or responsive-layout issue.",
+        "Test the video on different browsers and screen sizes.",
+        "Check the media format, controls and layout."
+      ],
+      "answer": "Check the media format, controls and layout.",
+      "check": "The evaluation should identify the affected users and recommend a compatible media solution."
+    }
+  ],
+  "codeExamples": [],
+  "commonMistakes": [
+    {
+      "mistake": "Testing only the home page.",
+      "correction": "Test every page and every navigation path."
+    },
+    {
+      "mistake": "Checking that a link looks clickable but not opening it.",
+      "correction": "Activate each link and verify the destination."
+    },
+    {
+      "mistake": "Evaluating without evidence.",
+      "correction": "Use recorded test results and user feedback."
+    },
+    {
+      "mistake": "Ignoring small screens or keyboard access.",
+      "correction": "Test different devices and input methods."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is a functional test?",
+      "back": "A test that checks a feature works as intended."
+    },
+    {
+      "front": "What is compatibility?",
+      "back": "How well a site works across browsers and devices."
+    },
+    {
+      "front": "What should a wireframe comparison check?",
+      "back": "Layout, navigation, media placement and readability."
+    },
+    {
+      "front": "What is accessibility?",
+      "back": "How usable a site is for people with different needs."
+    },
+    {
+      "front": "What supports a strong evaluation?",
+      "back": "Evidence from testing and user feedback."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "computing-science-web-testing-and-evaluation-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Give two tests for a website navigation menu.",
+      "expectedAnswer": "Check every link opens the correct page; check keyboard navigation/focus; check consistency across pages.",
+      "hint": "Any two valid tests.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Any two valid tests."
+    },
+    {
+      "id": "computing-science-web-testing-and-evaluation-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Why test a website on different screen sizes?",
+      "expectedAnswer": "To check the layout remains usable and content/media display correctly on different devices.",
+      "hint": "Link to compatibility and responsive layout.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Link to compatibility and responsive layout."
+    },
+    {
+      "id": "computing-science-web-testing-and-evaluation-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Give one evidence-based improvement after user testing.",
+      "expectedAnswer": "For example, enlarge low-contrast text or clarify an unclear navigation label based on observed user difficulty.",
+      "hint": "State a specific change linked to evidence.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "State a specific change linked to evidence."
+    },
+    {
+      "id": "computing-science-web-testing-and-evaluation-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which test checks that an internal link opens the intended page?",
+      "options": [
+        "Functional test",
+        "Colour test only",
+        "Compression test",
+        "Encryption test"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Functional test",
+      "hint": "It checks a feature behaves as required.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "A functional test verifies that a link works correctly."
+    }
+  ],
+  "revisionPrompt": "Practise by tracing an algorithm, explaining a design choice or writing a short code/query fragment. Check syntax, data types, test cases, expected output and the requirements of the problem.",
+  "curriculumAlignment": {
+    "specification": "National 5 Computing Science Course Specification, May 2023 version 3.0; course support mapping January 2026 version 4",
+    "specificationEdition": "May 2023 version 3.0; support mapping January 2026 version 4",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/56919.html",
+    "pageReferences": [
+      14
+    ],
+    "scopeReferences": [
+      "Software design and development",
+      "Computer systems",
+      "Database design and development",
+      "Web design and development"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 4,
+    "flashcardCount": 5,
+    "codeExampleCount": 0,
+    "limitations": [
+      "Original Schola learning and practice content, not official past-paper questions or marking instructions.",
+      "Code examples are instructional snippets and have not been executed as a complete production application.",
+      "Topic-level mapping is provisional and requires teacher review against the current specification and support mapping."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, code snippets, flashcards and questions authored for Schola.",
+    "Specification source: National 5 Computing Science Course Specification, May 2023 version 3.0; course-support mapping January 2026 version 4."
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Computing Science",
+  "topicId": "computing-science-development-process-and-analysis",
+  "topicTitle": "Development process and analysis",
+  "contentId": "n5-computing-science-development-process-and-analysis-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola learning content provisionally mapped to the National 5 Computing Science course specification, May 2023 version 3.0, and January 2026 course-support mapping version 4. Qualified Computing Science teacher review remains required."
+  },
+  "learningObjectives": [
+    "Describe an iterative development process.",
+    "Analyse a problem in terms of inputs, processes and outputs.",
+    "Identify functional requirements and intended users.",
+    "Evaluate a solution against its purpose."
+  ],
+  "prerequisiteKnowledge": [
+    "Use precise computing terminology.",
+    "Trace program statements in execution order.",
+    "Follow safe and responsible computing practices."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Analysis",
+      "definition": "Identifying the problem, user needs and functional requirements."
+    },
+    {
+      "term": "Input",
+      "definition": "Data entered into a system."
+    },
+    {
+      "term": "Process",
+      "definition": "An operation performed on data."
+    },
+    {
+      "term": "Output",
+      "definition": "Information produced by a system."
+    },
+    {
+      "term": "Iteration",
+      "definition": "Repeating development stages to improve a solution."
+    },
+    {
+      "term": "Evaluation",
+      "definition": "Judging how well a solution meets its requirements."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Development process",
+      "body": "A software solution is developed through analysis, design, implementation, testing, documentation and evaluation. The process is iterative: testing or feedback may reveal a problem that requires a return to an earlier stage. Iteration allows improvements to be made throughout development."
+    },
+    {
+      "heading": "Analysis: IPO",
+      "body": "Analyse a problem by identifying inputs, processes and outputs. Inputs are the data supplied by users or other systems. Processes are calculations, decisions or transformations. Outputs are the results presented or stored. Functional requirements state what the system must do."
+    },
+    {
+      "heading": "Design and implementation",
+      "body": "Design describes how the solution will work before coding begins. It may use a structure diagram, flowchart or pseudocode. Implementation translates the design into a high-level programming language. Meaningful identifiers, comments, indentation and whitespace improve readability."
+    },
+    {
+      "heading": "Testing and evaluation",
+      "body": "Testing checks whether the solution works with normal, extreme and exceptional data. Errors may be syntax errors, execution errors or logic errors. Evaluation considers fitness for purpose, accuracy, robustness, efficiency and readability. Documentation helps users and future developers understand the solution."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Analyse a library-book loan system using IPO.",
+      "steps": [
+        "Inputs: member ID, book ID and loan date.",
+        "Processes: check membership, check availability, create loan record and calculate due date.",
+        "Outputs: confirmation, due date and updated book availability."
+      ],
+      "answer": "Outputs: confirmation, due date and updated book availability.",
+      "check": "The analysis separates data entering the system, operations and results."
+    },
+    {
+      "prompt": "A user reports that a program works for most inputs but fails when a value is zero. Identify the development response.",
+      "steps": [
+        "Reproduce the problem with a test case containing zero.",
+        "Identify whether the failure is a syntax, execution or logic error.",
+        "Correct the design or code, then retest normal, extreme and exceptional values."
+      ],
+      "answer": "Correct the design or code, then retest normal, extreme and exceptional values.",
+      "check": "Use testing feedback to return to implementation or design, then repeat the test cycle."
+    }
+  ],
+  "codeExamples": [],
+  "commonMistakes": [
+    {
+      "mistake": "Starting to code before understanding the problem.",
+      "correction": "Analyse user needs and functional requirements first."
+    },
+    {
+      "mistake": "Treating testing as the final stage only.",
+      "correction": "Testing is repeated throughout iterative development."
+    },
+    {
+      "mistake": "Confusing input with process.",
+      "correction": "Input is data supplied; process is what the system does with it."
+    },
+    {
+      "mistake": "Evaluating only appearance.",
+      "correction": "Check fitness for purpose, accuracy, robustness, efficiency and readability."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What does IPO stand for?",
+      "back": "Input, process, output."
+    },
+    {
+      "front": "What is iteration?",
+      "back": "Repeating development stages to improve a solution."
+    },
+    {
+      "front": "Name three development stages.",
+      "back": "Analysis, design, implementation, testing, documentation, evaluation (any three)."
+    },
+    {
+      "front": "What is a functional requirement?",
+      "back": "A statement of what the system must do."
+    },
+    {
+      "front": "What is robustness?",
+      "back": "The ability to handle unexpected or invalid conditions appropriately."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "computing-science-development-process-and-analysis-q1-v1",
+      "type": "short-answer",
+      "marks": 3,
+      "question": "Identify one input, one process and one output for a calculator.",
+      "expectedAnswer": "Input: numbers/operator; process: perform calculation; output: result.",
+      "hint": "One valid example of each IPO element.",
+      "markingGuidance": "Award up to 3 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "One valid example of each IPO element."
+    },
+    {
+      "id": "computing-science-development-process-and-analysis-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Why is software development iterative?",
+      "expectedAnswer": "Testing and feedback can identify changes needed, so earlier stages may be revisited to improve the solution.",
+      "hint": "Mention feedback and revisiting stages.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "Mention feedback and revisiting stages."
+    },
+    {
+      "id": "computing-science-development-process-and-analysis-q3-v1",
+      "type": "short-answer",
+      "marks": 3,
+      "question": "Name the three common categories of program error.",
+      "expectedAnswer": "Syntax, execution and logic errors.",
+      "hint": "All three required.",
+      "markingGuidance": "Award up to 3 mark(s) for accurate terminology, code interpretation or explanation.",
+      "explanation": "All three required."
+    },
+    {
+      "id": "computing-science-development-process-and-analysis-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which development stage identifies user needs and functional requirements?",
+      "options": [
+        "Analysis",
+        "Implementation",
+        "Documentation",
+        "Evaluation"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Analysis",
+      "hint": "It occurs before the detailed design and coding.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Analysis identifies the problem and requirements."
+    }
+  ],
+  "revisionPrompt": "Practise by tracing an algorithm, explaining a design choice or writing a short code/query fragment. Check syntax, data types, test cases, expected output and the requirements of the problem.",
+  "curriculumAlignment": {
+    "specification": "National 5 Computing Science Course Specification, May 2023 version 3.0; course support mapping January 2026 version 4",
+    "specificationEdition": "May 2023 version 3.0; support mapping January 2026 version 4",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/56919.html",
+    "pageReferences": [
+      4,
+      5
+    ],
+    "scopeReferences": [
+      "Software design and development",
+      "Computer systems",
+      "Database design and development",
+      "Web design and development"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 4,
+    "flashcardCount": 5,
+    "codeExampleCount": 0,
+    "limitations": [
+      "Original Schola learning and practice content, not official past-paper questions or marking instructions.",
+      "Code examples are instructional snippets and have not been executed as a complete production application.",
+      "Topic-level mapping is provisional and requires teacher review against the current specification and support mapping."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, code snippets, flashcards and questions authored for Schola.",
+    "Specification source: National 5 Computing Science Course Specification, May 2023 version 3.0; course-support mapping January 2026 version 4."
+  ]
+}

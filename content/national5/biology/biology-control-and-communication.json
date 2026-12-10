@@ -1,0 +1,224 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Biology",
+  "topicId": "biology-control-and-communication",
+  "topicTitle": "Control and communication",
+  "contentId": "n5-biology-control-and-communication-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Biology course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Describe the organisation of the nervous system and roles of neuron types.",
+    "Explain how a reflex arc produces a rapid response.",
+    "Describe hormonal control and blood glucose regulation."
+  ],
+  "prerequisiteKnowledge": [
+    "Use accurate biological vocabulary.",
+    "Understand that biological processes involve structures, substances and changes.",
+    "Read diagrams, data and question command words carefully."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "CNS",
+      "definition": "The central nervous system: brain and spinal cord."
+    },
+    {
+      "term": "Sensory neuron",
+      "definition": "Carries impulses from receptors towards the CNS."
+    },
+    {
+      "term": "Interneuron",
+      "definition": "Connects neurons within the CNS."
+    },
+    {
+      "term": "Motor neuron",
+      "definition": "Carries impulses from the CNS to an effector."
+    },
+    {
+      "term": "Synapse",
+      "definition": "A junction where chemicals transfer a signal between neurons."
+    },
+    {
+      "term": "Hormone",
+      "definition": "A chemical messenger released by an endocrine gland into the bloodstream."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Nervous system",
+      "body": "The nervous system includes the central nervous system (brain and spinal cord) and other nerves. Receptors detect stimuli. Electrical impulses travel along neurons. Sensory neurons carry information towards the CNS, interneurons connect neurons within the CNS and motor neurons carry impulses to effectors such as muscles or glands."
+    },
+    {
+      "heading": "Brain and synapses",
+      "body": "The cerebrum is involved in conscious thought, memory and voluntary actions. The cerebellum coordinates movement and balance. The medulla controls automatic functions such as breathing and heart rate. At a synapse, chemicals are released from one neuron and diffuse across the gap to receptors on the next cell."
+    },
+    {
+      "heading": "Reflex arc",
+      "body": "A reflex is a rapid, automatic response that helps protect the body. A stimulus is detected by a receptor. An impulse travels along a sensory neuron to the CNS, through an interneuron, then along a motor neuron to an effector. The effector produces the response. Reflexes can occur without conscious decision-making."
+    },
+    {
+      "heading": "Hormonal control and blood glucose",
+      "body": "Endocrine glands release hormones into the blood. A hormone affects target cells with complementary receptors. The pancreas detects blood glucose changes. Insulin promotes uptake of glucose and conversion to glycogen, mainly in liver and muscle cells, lowering blood glucose. Glucagon promotes breakdown of glycogen to glucose in the liver, raising blood glucose."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Trace a reflex response when a person touches a hot surface.",
+      "steps": [
+        "Receptors in the skin detect the heat/pain stimulus.",
+        "A sensory neuron carries an impulse to the CNS; an interneuron passes it to a motor neuron.",
+        "The motor neuron carries the impulse to a muscle, which contracts and withdraws the hand."
+      ],
+      "answer": "The motor neuron carries the impulse to a muscle, which contracts and withdraws the hand.",
+      "check": "The response is rapid and automatic, reducing injury."
+    },
+    {
+      "prompt": "Explain how insulin lowers blood glucose.",
+      "steps": [
+        "The pancreas releases insulin when blood glucose is high.",
+        "Insulin binds to receptors on target cells and promotes glucose uptake.",
+        "Glucose can be converted to glycogen in the liver and muscles, lowering blood glucose."
+      ],
+      "answer": "Glucose can be converted to glycogen in the liver and muscles, lowering blood glucose.",
+      "check": "Glucagon has the opposite overall effect."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Mixing up sensory and motor neurons.",
+      "correction": "Sensory neurons carry impulses towards the CNS; motor neurons carry impulses away to effectors."
+    },
+    {
+      "mistake": "Saying synapses use electrical impulses across the gap.",
+      "correction": "Chemical messengers cross the synaptic gap."
+    },
+    {
+      "mistake": "Saying insulin raises blood glucose.",
+      "correction": "Insulin lowers blood glucose; glucagon raises it."
+    },
+    {
+      "mistake": "Confusing cerebellum and medulla.",
+      "correction": "Cerebellum coordinates movement; medulla controls automatic functions such as breathing."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What makes up the CNS?",
+      "back": "Brain and spinal cord."
+    },
+    {
+      "front": "Which neuron carries impulses from a receptor?",
+      "back": "Sensory neuron."
+    },
+    {
+      "front": "What crosses a synapse?",
+      "back": "Chemical messenger."
+    },
+    {
+      "front": "Which hormone lowers blood glucose?",
+      "back": "Insulin."
+    },
+    {
+      "front": "Which hormone raises blood glucose?",
+      "back": "Glucagon."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "biology-control-and-communication-q1-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Name the three main neuron types.",
+      "expectedAnswer": "Sensory, interneuron and motor.",
+      "hint": "All three are required.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "All three are required."
+    },
+    {
+      "id": "biology-control-and-communication-q2-v1",
+      "type": "short-answer",
+      "marks": 3,
+      "question": "Describe the pathway in a reflex arc.",
+      "expectedAnswer": "Receptor → sensory neuron → interneuron in CNS → motor neuron → effector.",
+      "hint": "Give the pathway in the correct order.",
+      "markingGuidance": "Award up to 3 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Give the pathway in the correct order."
+    },
+    {
+      "id": "biology-control-and-communication-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain how glucagon affects blood glucose.",
+      "expectedAnswer": "It promotes glycogen breakdown in the liver to release glucose, increasing blood glucose.",
+      "hint": "Include liver, glycogen breakdown and glucose release.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "Include liver, glycogen breakdown and glucose release."
+    },
+    {
+      "id": "biology-control-and-communication-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "State one function of the cerebellum and one function of the medulla.",
+      "expectedAnswer": "Cerebellum coordinates movement/balance; medulla controls automatic functions such as breathing/heart rate.",
+      "hint": "One accurate function for each.",
+      "markingGuidance": "Award up to 2 mark(s) for accurate biological knowledge and a clear explanation.",
+      "explanation": "One accurate function for each."
+    },
+    {
+      "id": "biology-control-and-communication-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which hormone lowers blood glucose concentration?",
+      "options": [
+        "Insulin",
+        "Glucagon",
+        "Adrenaline",
+        "Oestrogen"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "Insulin",
+      "hint": "It promotes glucose uptake and glycogen formation.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Insulin lowers blood glucose."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key terms and process sequence, then answer one question without help. Explain the biological reason for each step and check your answer against the evidence.",
+  "curriculumAlignment": {
+    "specification": "National 5 Biology, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/foi-26-27-178-2026-06-n5-course-spec-biology.pdf",
+    "pageReferences": [
+      7
+    ],
+    "scopeReferences": [
+      "Cell biology",
+      "Biology: multicellular organisms",
+      "Biology: life on Earth",
+      "Apparatus and techniques where relevant"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed scope, apparatus/technique coverage and depth require review against the current specification and course support notes."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Biology, June 2026 version 5.0."
+  ]
+}

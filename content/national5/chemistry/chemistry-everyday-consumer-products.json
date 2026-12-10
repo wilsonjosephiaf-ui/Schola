@@ -1,0 +1,227 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Chemistry",
+  "topicId": "chemistry-everyday-consumer-products",
+  "topicTitle": "Everyday consumer products",
+  "contentId": "n5-chemistry-everyday-consumer-products-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content provisionally mapped to the National 5 Chemistry course specification, June 2026 version 5.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Identify alcohol and carboxylic acid functional groups.",
+    "Use general formulae and name simple straight-chain compounds.",
+    "Describe uses and solubility trends of alcohols and carboxylic acids.",
+    "Explain reactions of carboxylic acids with bases and metals."
+  ],
+  "prerequisiteKnowledge": [
+    "Use chemical symbols and formulae accurately.",
+    "Show working in calculations and include units.",
+    "Follow laboratory safety instructions and identify hazards."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Alcohol",
+      "definition": "An organic molecule containing a hydroxyl (—OH) functional group."
+    },
+    {
+      "term": "Carboxylic acid",
+      "definition": "An organic acid containing a carboxyl (—COOH) functional group."
+    },
+    {
+      "term": "Functional group",
+      "definition": "An atom or group of atoms responsible for characteristic reactions."
+    },
+    {
+      "term": "Miscible",
+      "definition": "Able to mix completely with another liquid."
+    },
+    {
+      "term": "Solvent",
+      "definition": "A liquid that dissolves another substance."
+    },
+    {
+      "term": "Salt",
+      "definition": "An ionic compound formed in reactions such as acid-base neutralisation."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Alcohols",
+      "body": "Alcohols contain the hydroxyl functional group —OH. Saturated straight-chain alcohols have general formula CₙH₂ₙ₊₁OH. They are used as fuels and solvents. Methanol, ethanol and propanol are miscible with water; solubility decreases as the carbon chain becomes longer. Melting and boiling points generally increase with molecular size."
+    },
+    {
+      "heading": "Carboxylic acids",
+      "body": "Carboxylic acids contain the —COOH functional group and have general formula CₙH₂ₙ₊₁COOH for saturated straight-chain members. Ethanoic acid, CH₃COOH, is found in vinegar. Small carboxylic acids are miscible with water; solubility decreases as chain length increases. Their melting and boiling points generally increase with molecular size."
+    },
+    {
+      "heading": "Uses and naming",
+      "body": "Alcohols are used as fuels because they are flammable and can burn with clean flames; they are also useful solvents. Carboxylic acids are used in preservatives and medicines; salts of long-chain carboxylic acids are used in soaps. Systematic names identify the carbon chain and position of the hydroxyl group where needed. Carboxylic acids are named with the -oic acid ending."
+    },
+    {
+      "heading": "Reactions of carboxylic acids",
+      "body": "Carboxylic acids form acidic solutions with pH below 7. Like other acids, they react with metals, metal oxides, hydroxides and carbonates to form salts. The salt name is based on the metal or positive ion and the carboxylate ion. For example, ethanoic acid forms ethanoate salts."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Write the molecular formula of propanol using the alcohol general formula.",
+      "steps": [
+        "Alcohols use CₙH₂ₙ₊₁OH.",
+        "For propanol, n = 3.",
+        "Formula = C₃H₇OH."
+      ],
+      "answer": "Formula = C₃H₇OH.",
+      "check": "There are three carbon atoms and seven hydrogen atoms before the hydroxyl group."
+    },
+    {
+      "prompt": "Explain why ethanol mixes with water but a longer-chain alcohol may be less soluble.",
+      "steps": [
+        "Small alcohols such as ethanol are miscible with water.",
+        "As the carbon chain becomes longer, the non-polar hydrocarbon part becomes a larger proportion of the molecule.",
+        "Solubility in water generally decreases as chain length increases."
+      ],
+      "answer": "Solubility in water generally decreases as chain length increases.",
+      "check": "This is a trend; it does not mean all longer alcohols are completely insoluble."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Confusing —OH with —COOH.",
+      "correction": "Alcohols contain —OH; carboxylic acids contain —COOH."
+    },
+    {
+      "mistake": "Using CₙH₂ₙ₊₂ for alcohols.",
+      "correction": "Saturated straight-chain alcohols use CₙH₂ₙ₊₁OH."
+    },
+    {
+      "mistake": "Saying all alcohols are equally soluble in water.",
+      "correction": "Solubility decreases as the carbon chain increases."
+    },
+    {
+      "mistake": "Naming the salt without the acid-derived ending.",
+      "correction": "Carboxylic acid salts use the corresponding carboxylate name, such as ethanoate."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is the alcohol functional group?",
+      "back": "—OH."
+    },
+    {
+      "front": "What is the carboxylic acid functional group?",
+      "back": "—COOH."
+    },
+    {
+      "front": "Formula of ethanoic acid?",
+      "back": "CH₃COOH."
+    },
+    {
+      "front": "General formula of straight-chain alcohols?",
+      "back": "CₙH₂ₙ₊₁OH."
+    },
+    {
+      "front": "What happens to alcohol solubility as chain length increases?",
+      "back": "It generally decreases."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "chemistry-everyday-consumer-products-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Identify the functional group in CH₃CH₂OH.",
+      "expectedAnswer": "Hydroxyl (—OH).",
+      "hint": "Alcohols contain —OH.",
+      "markingGuidance": "Award up to 1 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Alcohols contain —OH."
+    },
+    {
+      "id": "chemistry-everyday-consumer-products-q2-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Write the general formula for a saturated straight-chain carboxylic acid.",
+      "expectedAnswer": "CₙH₂ₙ₊₁COOH",
+      "hint": "Use the carboxylic acid general formula.",
+      "markingGuidance": "Award up to 1 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Use the carboxylic acid general formula."
+    },
+    {
+      "id": "chemistry-everyday-consumer-products-q3-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Explain why methanol and ethanol are miscible with water but larger alcohols become less soluble.",
+      "expectedAnswer": "As the hydrocarbon chain grows, the non-polar part becomes a larger proportion, reducing solubility in water.",
+      "hint": "Link chain size to decreasing water solubility.",
+      "markingGuidance": "Award up to 2 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Link chain size to decreasing water solubility."
+    },
+    {
+      "id": "chemistry-everyday-consumer-products-q4-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Name the acid present in vinegar.",
+      "expectedAnswer": "Ethanoic acid",
+      "hint": "Vinegar is a solution of CH₃COOH.",
+      "markingGuidance": "Award up to 1 mark(s) for a correct chemical statement, calculation or explanation.",
+      "explanation": "Vinegar is a solution of CH₃COOH."
+    },
+    {
+      "id": "chemistry-everyday-consumer-products-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which functional group identifies a carboxylic acid?",
+      "options": [
+        "—COOH",
+        "—OH",
+        "C=C",
+        "—NH₂"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "—COOH",
+      "hint": "It contains both carbonyl and hydroxyl parts.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "Carboxylic acids contain the —COOH group."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions, formulae and reaction patterns. Work through one calculation or equation without help, include units and check atoms, charges and significant figures.",
+  "curriculumAlignment": {
+    "specification": "National 5 Chemistry, SCQF Level 5 Course Specification, June 2026 version 5.0",
+    "specificationEdition": "June 2026, version 5.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-chemistry.pdf",
+    "pageReferences": [
+      13,
+      14
+    ],
+    "scopeReferences": [
+      "Chemical changes and structure",
+      "Nature’s chemistry",
+      "Chemistry in society",
+      "Scientific inquiry and practical analysis"
+    ],
+    "status": "draft_mapping_for_reviewer"
+  },
+  "apparatusAndTechniques": [],
+  "selfCheckReport": {
+    "workedExamplesChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionAnswerKeysChecked": true,
+    "questionCount": 5,
+    "flashcardCount": 5,
+    "limitations": [
+      "Original Schola learning and practice material, not an official past paper or official marking instruction.",
+      "Topic-level mapping is provisional; detailed depth, apparatus and practical-skill coverage require review against the current specification and data booklet."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the existing Schola National 5 curriculum manifest.",
+    "Original explanations, examples, flashcards and questions authored for Schola.",
+    "Specification source: Qualifications Scotland National 5 Chemistry, June 2026 version 5.0."
+  ]
+}

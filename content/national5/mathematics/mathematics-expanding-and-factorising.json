@@ -1,0 +1,340 @@
+{
+  "contentPackVersion": 1,
+  "qualification": "Scottish National 5",
+  "subject": "Mathematics",
+  "topicId": "mathematics-expanding-and-factorising",
+  "topicTitle": "Expanding and factorising",
+  "contentId": "n5-maths-expanding-and-factorising-v1",
+  "contentVersion": "1.0.0",
+  "language": "en-GB",
+  "authorship": {
+    "type": "original-authored-learning-content",
+    "createdFor": "Schola",
+    "reviewStatus": "draft",
+    "officialSpecificationVerified": false,
+    "reviewNote": "Original Schola teaching content mapped provisionally to the National 5 Mathematics course specification, May 2023 version 3.0. Qualified subject review remains required."
+  },
+  "learningObjectives": [
+    "Expand a bracket by multiplying every term inside it.",
+    "Expand products of two linear brackets.",
+    "Factorise an expression by taking out a common factor.",
+    "Factorise suitable monic quadratic expressions.",
+    "Check expansions and factorisations by reversing the operation."
+  ],
+  "prerequisiteKnowledge": [
+    "Confident use of arithmetic and positive/negative numbers.",
+    "Read the question carefully and record units where relevant.",
+    "Show working clearly and check answers using an alternative method where possible."
+  ],
+  "keyVocabulary": [
+    {
+      "term": "Expand",
+      "definition": "Remove brackets by multiplying terms."
+    },
+    {
+      "term": "Factorise",
+      "definition": "Rewrite an expression as a product of factors."
+    },
+    {
+      "term": "Common factor",
+      "definition": "A factor shared by every term."
+    },
+    {
+      "term": "Term",
+      "definition": "A part of an expression separated by plus or minus signs."
+    },
+    {
+      "term": "Coefficient",
+      "definition": "The numerical factor multiplying a variable."
+    },
+    {
+      "term": "Quadratic",
+      "definition": "An expression whose highest power of the variable is 2."
+    }
+  ],
+  "teachingSections": [
+    {
+      "heading": "Expanding one bracket",
+      "body": "Use the distributive law: a(b + c) = ab + ac. Multiply the term outside the bracket by every term inside. Keep track of negative signs. For example, 3(2x − 5) = 6x − 15."
+    },
+    {
+      "heading": "Expanding two brackets",
+      "body": "Multiply every term in the first bracket by every term in the second bracket, then collect like terms. For (x + a)(x + b), the result is x² + (a + b)x + ab. Do not omit either cross-product."
+    },
+    {
+      "heading": "Factorising by a common factor",
+      "body": "Find the greatest factor shared by all terms and place it outside a bracket. For 6x² + 9x, the common factor is 3x, giving 3x(2x + 3). Check by expanding."
+    },
+    {
+      "heading": "Factorising quadratics",
+      "body": "For x² + bx + c, look for two numbers whose product is c and whose sum is b. Write them as the constants in two brackets. For non-monic quadratics, a more careful splitting method may be needed; check the course method taught by your teacher. Verify by expanding the answer."
+    },
+    {
+      "heading": "Difference of two squares",
+      "body": "The identity a² − b² = (a − b)(a + b) is useful when an expression is the difference of two perfect squares. It is not a sum-of-squares identity over the real numbers. Factorise the numerical or algebraic square terms before applying the pattern."
+    },
+    {
+      "heading": "Non-unitary quadratic coefficients",
+      "body": "For ax² + bx + c, where a is not 1, look for two factors of ac whose sum is b. Split the middle term using those factors, then factorise by grouping. Always expand the proposed factors to verify every coefficient."
+    },
+    {
+      "heading": "Expanding a linear bracket by a quadratic",
+      "body": "Use the distributive law for every term: (ax + b)(cx² + dx + e) produces three products from ax and three from b. Collect like powers of x only after all products are written."
+    }
+  ],
+  "workedExamples": [
+    {
+      "prompt": "Expand 4(3x − 2).",
+      "steps": [
+        "Multiply 4 by 3x to get 12x.",
+        "Multiply 4 by −2 to get −8.",
+        "Write the result: 12x − 8."
+      ],
+      "answer": "Write the result: 12x − 8.",
+      "check": "Expanding reverses factorising; 4(3x − 2) expands back to 12x − 8."
+    },
+    {
+      "prompt": "Expand (x + 4)(x − 3).",
+      "steps": [
+        "x × x = x².",
+        "x × (−3) = −3x and 4 × x = 4x.",
+        "4 × (−3) = −12.",
+        "Collect like terms: x² + x − 12."
+      ],
+      "answer": "Collect like terms: x² + x − 12.",
+      "check": "The middle terms −3x + 4x combine to x."
+    },
+    {
+      "prompt": "Factorise x² + 7x + 12.",
+      "steps": [
+        "Find two numbers that multiply to 12 and add to 7: 3 and 4.",
+        "Write one bracket for each number: (x + 3)(x + 4).",
+        "Expand to check: x² + 4x + 3x + 12 = x² + 7x + 12."
+      ],
+      "answer": "Expand to check: x² + 4x + 3x + 12 = x² + 7x + 12.",
+      "check": "The expansion matches the original expression."
+    },
+    {
+      "prompt": "Factorise 9x² − 25.",
+      "steps": [
+        "Recognise 9x² = (3x)² and 25 = 5².",
+        "Apply a² − b² = (a − b)(a + b).",
+        "The factorisation is (3x − 5)(3x + 5)."
+      ],
+      "answer": "The factorisation is (3x − 5)(3x + 5).",
+      "check": "Expanding gives 9x² − 25 because the cross terms cancel."
+    },
+    {
+      "prompt": "Factorise 2x² + 7x + 3.",
+      "steps": [
+        "Multiply the x² coefficient by the constant: 2 × 3 = 6.",
+        "Find factors of 6 that add to 7: 6 and 1. Split: 2x² + 6x + x + 3.",
+        "Group: 2x(x + 3) + 1(x + 3).",
+        "Factorise: (2x + 1)(x + 3)."
+      ],
+      "answer": "Factorise: (2x + 1)(x + 3).",
+      "check": "Expanding gives 2x² + 6x + x + 3 = 2x² + 7x + 3."
+    },
+    {
+      "prompt": "Expand (2x + 1)(x² − 3x + 4).",
+      "steps": [
+        "Multiply 2x by each term: 2x³ − 6x² + 8x.",
+        "Multiply 1 by each term: x² − 3x + 4.",
+        "Collect like terms: 2x³ − 5x² + 5x + 4."
+      ],
+      "answer": "Collect like terms: 2x³ − 5x² + 5x + 4.",
+      "check": "The result includes a cubic term because x is multiplied by x²."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "mistake": "Multiplying only the first term inside a bracket.",
+      "correction": "Multiply every term inside the bracket."
+    },
+    {
+      "mistake": "Losing a negative sign during expansion.",
+      "correction": "Write each product on a separate line before collecting terms."
+    },
+    {
+      "mistake": "Choosing factors with the correct product but wrong sum.",
+      "correction": "Check both the product and the sum of the two numbers."
+    },
+    {
+      "mistake": "Stopping factorising before taking out the highest common factor.",
+      "correction": "Check whether the terms share a larger factor."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Expand a(b + c).",
+      "back": "ab + ac."
+    },
+    {
+      "front": "What does factorise mean?",
+      "back": "Write an expression as a product of factors."
+    },
+    {
+      "front": "Expand (x + 2)(x + 5).",
+      "back": "x² + 7x + 10."
+    },
+    {
+      "front": "Factorise x² + 5x + 6.",
+      "back": "(x + 2)(x + 3)."
+    },
+    {
+      "front": "How can you check a factorisation?",
+      "back": "Expand the factors and compare with the original."
+    },
+    {
+      "front": "What is the common factor of 8x² and 12x?",
+      "back": "4x."
+    },
+    {
+      "front": "Difference of two squares identity?",
+      "back": "a² − b² = (a − b)(a + b)."
+    },
+    {
+      "front": "Factorise 4x² − 49.",
+      "back": "(2x − 7)(2x + 7)."
+    },
+    {
+      "front": "What is the first step for a non-monic quadratic?",
+      "back": "Multiply the x² coefficient by the constant."
+    },
+    {
+      "front": "Why expand a factorised answer to check?",
+      "back": "To confirm every original term and coefficient returns."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "expanding-and-factorising-q1-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Expand 5(2x − 3).",
+      "expectedAnswer": "10x − 15",
+      "markingGuidance": "Award up to 1 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Multiply 5 by both terms.",
+      "hint": "Multiply 5 by both terms."
+    },
+    {
+      "id": "expanding-and-factorising-q2-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Expand (x + 6)(x − 2).",
+      "expectedAnswer": "x² + 4x − 12",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Products: x², −2x, 6x, −12; collect to x² + 4x − 12.",
+      "hint": "Products: x², −2x, 6x, −12; collect to x² + 4x − 12."
+    },
+    {
+      "id": "expanding-and-factorising-q3-v1",
+      "type": "short-answer",
+      "marks": 1,
+      "question": "Factorise 10x + 15.",
+      "expectedAnswer": "5(2x + 3)",
+      "markingGuidance": "Award up to 1 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Take out the highest common factor 5.",
+      "hint": "Take out the highest common factor 5."
+    },
+    {
+      "id": "expanding-and-factorising-q4-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Factorise x² − x − 12.",
+      "expectedAnswer": "(x − 4)(x + 3)",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "The pair −4 and 3 has product −12 and sum −1.",
+      "hint": "The pair −4 and 3 has product −12 and sum −1."
+    },
+    {
+      "id": "expanding-and-factorising-q5-v1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Expand (2x − 1)(x + 3).",
+      "expectedAnswer": "2x² + 5x − 3",
+      "markingGuidance": "Award up to 2 mark(s) for a correct method and answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Products are 2x², 6x, −x, −3; collect 6x − x = 5x.",
+      "hint": "Products are 2x², 6x, −x, −3; collect 6x − x = 5x."
+    },
+    {
+      "id": "mathematics-expanding-and-factorising-extension-q1",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Factorise 25y² − 16.",
+      "expectedAnswer": "(5y − 4)(5y + 4)",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Difference of squares: (5y)²−4².",
+      "hint": "Difference of squares: (5y)²−4²."
+    },
+    {
+      "id": "mathematics-expanding-and-factorising-extension-q2",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Factorise 3x² + 11x + 6.",
+      "expectedAnswer": "(3x + 2)(x + 3)",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "3×6=18; 9+2=11; split and group.",
+      "hint": "3×6=18; 9+2=11; split and group."
+    },
+    {
+      "id": "mathematics-expanding-and-factorising-extension-q3",
+      "type": "short-answer",
+      "marks": 2,
+      "question": "Expand (x − 2)(x² + 3x + 1).",
+      "expectedAnswer": "x³ + x² − 5x − 2",
+      "markingGuidance": "Award up to 2 mark(s) for a valid method and correct answer. Accept equivalent mathematically correct forms.",
+      "explanation": "Multiply each term and collect: x³+3x²+x−2x²−6x−2.",
+      "hint": "Multiply each term and collect: x³+3x²+x−2x²−6x−2."
+    },
+    {
+      "id": "mathematics-expanding-and-factorising-mcq-01",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which is the correct factorisation of x² − 25?",
+      "options": [
+        "(x − 5)(x + 5)",
+        "(x − 25)(x + 1)",
+        "(x − 5)²",
+        "(x + 5)²"
+      ],
+      "correctOptionIndex": 0,
+      "expectedAnswer": "(x − 5)(x + 5)",
+      "hint": "Recognise a difference of two squares.",
+      "markingGuidance": "Award 1 mark for selecting the correct option.",
+      "explanation": "x² − 25 = x² − 5² = (x − 5)(x + 5)."
+    }
+  ],
+  "revisionPrompt": "Close the notes. Recall the key definitions and formulae, then solve one question without help. Explain each step and check the result. Revisit any point you could not explain clearly.",
+  "selfCheckReport": {
+    "arithmeticChecked": true,
+    "workedExamplesChecked": true,
+    "practiceAnswerKeysChecked": true,
+    "flashcardAnswersChecked": true,
+    "questionCount": 9,
+    "flashcardCount": 10,
+    "limitations": [
+      "Original learning and practice content, not an official past paper or official marking instruction.",
+      "The topic-level alignment is a draft mapping to the May 2023 National 5 Mathematics specification. A qualified reviewer must verify exact coverage, teaching depth and local course sequencing."
+    ]
+  },
+  "sourceNotes": [
+    "Stable topic ID and title preserved from the Schola National 5 curriculum manifest.",
+    "Teaching explanations, worked examples, flashcards and practice questions are original Schola content.",
+    "No official past-paper questions or copyrighted commercial notes are reproduced."
+  ],
+  "curriculumAlignment": {
+    "specification": "National 5 Mathematics course specification, May 2023, version 3.0",
+    "sourceUrl": "https://www.sqa.org.uk/sqa/files_ccc/n5-course-spec-mathematics.pdf",
+    "scopeReferences": [
+      "Expanding brackets including linear by quadratic",
+      "Factorising common factors and difference of squares",
+      "Factorising trinomials with unitary and non-unitary x² coefficients"
+    ],
+    "status": "draft_mapping_for_reviewer",
+    "specificationEdition": "May 2023, version 3.0",
+    "pageReferences": [
+      5
+    ]
+  }
+}
